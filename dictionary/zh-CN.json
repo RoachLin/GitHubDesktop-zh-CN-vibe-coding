@@ -1,0 +1,4865 @@
+{
+  "main-process/menu/build-default-menu.ts": {
+    "copy": {
+      "default branch": "默认分支",
+      "&Remove…": "移除(&R)…",
+      "&Remove": "移除(&R)",
+      "View &pull request on GitHub": "在 GitHub 上查看拉取请求(&P)",
+      "Create &pull request": "创建拉取请求(&P)",
+      "Force P&ush…": "强制推送(&U)…",
+      "Force P&ush": "强制推送(&U)",
+      "P&ush": "推送(&U)",
+      "H&ide stashed changes": "隐藏已暂存的更改(&I)",
+      "Sho&w stashed changes": "显示已暂存的更改(&W)"
+    },
+    "prop:label": {
+      "&File": "文件(&F)",
+      "New &repository…": "新建仓库(&R)…",
+      "Add &local repository…": "添加本地仓库(&L)…",
+      "Clo&ne repository…": "克隆仓库(&N)…",
+      "&Options…": "设置(&O)…",
+      "E&xit": "退出(&X)",
+      "&Edit": "编辑(&E)",
+      "&Undo": "撤销(&U)",
+      "&Redo": "重做(&R)",
+      "Cu&t": "剪切(&T)",
+      "&Copy": "复制(&C)",
+      "&Paste": "粘贴(&P)",
+      "Select &all": "全选(&A)",
+      "&Find": "查找(&F)",
+      "&View": "查看(&V)",
+      "&Changes": "更改(&C)",
+      "&History": "历史记录(&H)",
+      "Repository &list": "仓库列表(&L)",
+      "&Branches list": "分支列表(&B)",
+      "Wor&ktrees list": "工作树列表(&K)",
+      "Go to &Summary": "转到提交摘要(&S)",
+      "Hide": "隐藏",
+      "Show": "显示",
+      " Toggle Chan&ges Filter": "切换更改筛选(&G)",
+      "Toggle &full screen": "切换全屏(&F)",
+      "Reset zoom": "重置缩放",
+      "Zoom in": "放大",
+      "Zoom out": "缩小",
+      "Expand active resizable": "扩大当前面板",
+      "Contract active resizable": "缩小当前面板",
+      "&Reload": "重新加载(&R)",
+      "&Toggle developer tools": "切换开发者工具(&T)",
+      "&Repository": "仓库(&R)",
+      "Pu&ll": "拉取(&L)",
+      "&Fetch": "获取(&F)",
+      "&View on GitHub": "在 GitHub 上查看(&V)",
+      "O&pen in {0}": "在 {0} 中打开(&P)",
+      "Show in E&xplorer": "在文件资源管理器中显示(&X)",
+      "&Open in {0}": "在 {0} 中打开(&O)",
+      "Open in GitHub &Copilot": "在 GitHub Copilot 中打开(&C)",
+      "Open &with…": "打开方式(&W)…",
+      "Create &issue on GitHub": "在 GitHub 上创建议题(&I)",
+      "New work&tree…": "新建工作树(&T)…",
+      "Repository &settings…": "仓库设置(&S)…",
+      "New &branch…": "新建分支(&B)…",
+      "&Rename…": "重命名(&R)…",
+      "&Delete…": "删除(&D)…",
+      "Discard all changes…": "放弃所有更改…",
+      "&Stash all changes…": "暂存所有更改(&S)…",
+      "&Stash all changes": "暂存所有更改(&S)",
+      "&Update from {0}": "从 {0} 更新(&U)",
+      "&Compare to branch": "与分支比较(&C)",
+      "&Merge into current branch…": "合并到当前分支(&M)…",
+      "Squas&h and merge into current branch…": "压缩并合并到当前分支(&H)…",
+      "R&ebase current branch…": "变基当前分支(&E)…",
+      "Compare on &GitHub": "在 GitHub 上比较(&G)",
+      "View branch on GitHub": "在 GitHub 上查看分支",
+      "Preview pull request": "预览拉取请求",
+      "&Branch": "分支(&B)",
+      "Report issue…": "报告问题…",
+      "&Contact GitHub support…": "联系 GitHub 支持(&C)…",
+      "Show User Guides": "查看用户指南",
+      "Show keyboard shortcuts": "查看键盘快捷键",
+      "S&how logs in Explorer": "在文件资源管理器中显示日志(&H)",
+      "&Help": "帮助(&H)",
+      "&About GitHub Desktop": "关于 GitHub Desktop(&A)"
+    },
+    "fragment": {
+      "shell": "终端",
+      "external editor": "外部编辑器"
+    }
+  },
+  "main-process/menu/build-spell-check-menu.ts": {
+    "copy": {
+      "Set spellcheck to English": "将拼写检查设为英语",
+      "Set spellcheck to system language": "将拼写检查设为系统语言"
+    },
+    "prop:label": {
+      "Add to dictionary": "添加到词典"
+    }
+  },
+  "lib/ci-checks/ci-checks.ts": {
+    "copy": {
+      "In progress": "进行中",
+      "Action required": "需要操作",
+      "Canceled": "已取消",
+      "Timed out": "已超时",
+      "Failed": "失败",
+      "Neutral": "中立",
+      "Successful": "成功",
+      "Skipped": "已跳过",
+      "Marked as stale": "已标记为过期",
+      "in": "用时",
+      "after": "耗时",
+      "Code scanning results": "代码扫描结果"
+    }
+  },
+  "lib/copilot-error.ts": {
+    "prop:title": {
+      "Quota exceeded": "已超出配额",
+      "Session quota exceeded": "已超出会话配额",
+      "Copilot billing not configured": "尚未配置 Copilot 计费",
+      "Copilot billing issue": "Copilot 计费问题"
+    },
+    "copy": {
+      "You have reached your GitHub Copilot usage limit.": "你已达到 GitHub Copilot 的用量上限。",
+      "You have reached your GitHub Copilot session limit.": "你已达到 GitHub Copilot 的会话上限。",
+      "You can try again in {0} {1}.": "请在 {0} {1}后重试。",
+      "You can try again after {0}.": "请在 {0} 后重试。",
+      "Open GitHub Copilot settings": "打开 GitHub Copilot 设置",
+      "GitHub Copilot billing is not configured for this account.": "此账户尚未配置 GitHub Copilot 计费。",
+      "GitHub Copilot returned a billing error.": "GitHub Copilot 返回了计费错误。"
+    },
+    "fragment": {
+      "second": "秒",
+      "seconds": "秒"
+    }
+  },
+  "lib/format-relative.ts": {
+    "copy": {
+      "en-US": "zh-CN"
+    }
+  },
+  "ui/diff/diff-helpers.tsx": {
+    "copy": {
+      "Context": "上下文",
+      "Hunk": "差异块",
+      "Added": "已添加",
+      "Deleted": "已删除",
+      "Modified": "已修改"
+    }
+  },
+  "ui/lib/context-menu.ts": {
+    "copy": {
+      "Recycle Bin": "回收站",
+      "Copy relative paths": "复制相对路径",
+      "Open in shell": "在终端中打开",
+      "Copy file path": "复制文件路径",
+      "Copy paths": "复制路径",
+      "Copy relative file path": "复制相对文件路径",
+      "Show in Explorer": "在文件资源管理器中显示",
+      "Open in external editor": "在外部编辑器中打开",
+      "Open with default program": "使用默认程序打开"
+    }
+  },
+  "ui/notifications/pull-request-review-helpers.ts": {
+    "copy": {
+      "requested changes on": "请求更改"
+    }
+  },
+  "ui/resizable/resizable.tsx": {
+    "copy": {
+      "Increase": "增大",
+      "Decrease": "减小",
+      "{0} width {1}. Set to {2}%": "{0} 宽度 {1}。设置为 {2}%"
+    },
+    "prop:aria-label": {
+      "Resize handle": "调整大小控件"
+    }
+  },
+  "ui/repositories-list/repository-list-item.tsx": {
+    "copy": {
+      "The currently checked out branch is": "当前检出的分支",
+      " {0} behind ": " {0} 落后于 ",
+      " {0} ahead of ": " {0} 领先于 ",
+      "its tracked branch.": "其跟踪分支。",
+      "{0} commit{1}": "{0} 个提交{1}"
+    },
+    "prop:tooltip": {
+      "There are uncommitted changes in this repository": "此仓库存在未提交的更改"
+    },
+    "fragment": {
+      "s": ""
+    }
+  },
+  "ui/repositories-list/repository-list-item-context-menu.ts": {
+    "copy": {
+      "Open in {0}": "在 {0} 中打开"
+    },
+    "prop:label": {
+      "Copy repo name": "复制仓库名称",
+      "Copy repo path": "复制仓库路径",
+      "View on GitHub": "在 GitHub 上查看",
+      "Remove…": "移除…",
+      "Remove": "移除",
+      "Create": "创建",
+      "Change": "更改",
+      "Remove alias": "移除别名",
+      "Show worktrees": "显示工作树",
+      "New worktree…": "新建工作树…",
+      "@{0} (Signed out)": "@{0}（已退出登录）",
+      "Account": "账户",
+      "Repository settings…": "仓库设置…",
+      " alias": "别名"
+    }
+  },
+  "ui/lib/text-box.tsx": {
+    "prop:aria-label": {
+      "Clear": "清除"
+    },
+    "prop:message": {
+      "Input cleared": "输入已清除"
+    }
+  },
+  "ui/lib/section-filter-list.tsx": {
+    "prop:placeholder": {
+      "Filter": "筛选"
+    }
+  },
+  "ui/repositories-list/repositories-list.tsx": {
+    "copy": {
+      "The currently checked out branch is": "当前检出的分支",
+      " {0} behind ": " {0} 落后于 ",
+      " {0} ahead of ": " {0} 领先于 ",
+      "its tracked branch.": "其跟踪分支。",
+      "There are uncommitted changes in this repository.": "此仓库存在未提交的更改。",
+      "Unassociated": "未关联",
+      "Other": "其他",
+      "Recent": "最近使用",
+      "Unknown repository group kind {0}": "未知仓库分组类型 {0}"
+    },
+    "jsx": {
+      "Full Name: ": "完整名称：",
+      "Add": "添加",
+      "Sorry, I can't find that repository": "未找到此仓库",
+      "Path: ": "路径：",
+      "ProTip! Press": "提示：按",
+      "to quickly add a local repository, and": "快速添加本地仓库，按",
+      "to clone from anywhere within the app": "即可在应用的任意位置克隆仓库"
+    },
+    "prop:label": {
+      "Clone repository…": "克隆仓库…",
+      "Create new repository…": "创建新仓库…",
+      "Add existing repository…": "添加现有仓库…"
+    }
+  },
+  "ui/relative-time.tsx": {
+    "copy": {
+      "just now": "刚刚"
+    }
+  },
+  "ui/changes/undo-commit.tsx": {
+    "copy": {
+      "Undo is disabled while the repository is being updated": "更新仓库时无法撤销"
+    },
+    "prop:aria-label": {
+      "Undo commit": "撤销提交"
+    },
+    "jsx": {
+      "Undo": "撤销",
+      "Committed ": "已提交 "
+    }
+  },
+  "ui/autocompletion/autocompleting-text-input.tsx": {
+    "copy": {
+      "1 suggestion": "1 条建议",
+      "The regex ({0}) returned from {1} isn't global, but it should be!": "正则表达式 {0} 由 {1} 返回，应启用全局匹配。",
+      "{0} suggestions": "{0} 条建议"
+    }
+  },
+  "ui/lib/avatar.tsx": {
+    "copy": {
+      "Avatar for {0}": "以下用户的头像：{0}",
+      "Avatar for unknown user": "未知用户的头像",
+      "Avatar token missing": "缺少头像令牌",
+      "Unknown user": "未知用户"
+    }
+  },
+  "ui/autocompletion/user-autocompletion-provider.tsx": {
+    "jsx": {
+      "Search for user": "搜索用户"
+    }
+  },
+  "ui/lib/open-file.ts": {
+    "prop:message": {
+      "Unable to open file {0} in an external program. Please check you have a program associated with this file extension": "无法打开文件 {0} 于外部程序中。请确认已为此文件类型设置关联程序"
+    }
+  },
+  "ui/lib/author-input/author-handle.tsx": {
+    "copy": {
+      "press backspace or delete to remove": "按退格键或 Delete 键移除",
+      "user not found": "未找到用户",
+      "Could not find user with username {0}": "未找到用户名为以下内容的用户：{0}",
+      "Searching for @{0}": "正在搜索 @{0}"
+    },
+    "prop:aria-label": {
+      "Remove {0}": "移除 {0}"
+    }
+  },
+  "ui/lib/author-input/author-input.tsx": {
+    "copy": {
+      "Removed {0}": "已移除 {0}",
+      "Added {0}": "已添加 {0}",
+      "Error: user {0} not found": "错误：找不到用户 {0}"
+    },
+    "jsx": {
+      "Co-Authors ": "共同作者 "
+    },
+    "prop:placeholder": {
+      "@username": "@用户名"
+    }
+  },
+  "ui/dialog/header.tsx": {
+    "prop:aria-label": {
+      "Close": "关闭"
+    }
+  },
+  "ui/dialog/ok-cancel-button-group.tsx": {
+    "jsx": {
+      "Ok": "确定",
+      "Cancel": "取消"
+    }
+  },
+  "ui/dialog/default-dialog-footer.tsx": {
+    "copy": {
+      "Close": "关闭"
+    }
+  },
+  "ui/repository-rules/repo-rules-failure-list.tsx": {
+    "copy": {
+      ", but you can bypass {0}. Proceed with caution!": "，但你可以跳过 {0}。请谨慎操作！",
+      "Bypassed": "已跳过"
+    },
+    "jsx": {
+      "View all rulesets for this branch.": "查看此分支的所有规则集。",
+      " fails ": "违反了 ",
+      " rule": " 条规则",
+      "rules": "规则"
+    },
+    "fragment": {
+      "it": "该规则",
+      "them": "这些规则",
+      "s": ""
+    }
+  },
+  "ui/changes/commit-message-avatar.tsx": {
+    "copy": {
+      "View commit author information": "查看提交作者信息",
+      "Commit may be misattributed. View warning.": "提交可能归属于错误的作者。查看警告。",
+      "Email address is disallowed. View warning.": "不允许使用此邮箱。查看警告。",
+      "local": "本地",
+      "global": "全局",
+      "for your repository": "用于你的仓库",
+      "repository settings": "仓库设置",
+      "git options": "Git 设置",
+      "Open git settings": "打开 Git 设置",
+      " for {0}": "，适用于 {0}",
+      "Unknown user": "未知用户",
+      "This commit will be misattributed": "此提交将归属于错误的作者",
+      "This email address is disallowed": "不允许使用此邮箱",
+      "Edit account identity": "编辑账户的提交身份"
+    },
+    "jsx": {
+      "Email: {0}": "邮箱：{0}",
+      "You can update your ": "你可以修改",
+      " git configuration ": " Git 配置",
+      " in your ": "，入口位于",
+      "You can also set an email local to this repository from the": "也可以在此仓库中单独设置提交邮箱，入口位于",
+      "repository settings": "仓库设置",
+      "The email in your global Git config (": "全局 Git 配置中的邮箱（",
+      "You can": "你可以",
+      " also": "还可以",
+      " choose an email local to this repository from the": "为此仓库单独选择提交邮箱，入口位于",
+      "Ignore": "忽略",
+      "Update email": "更新邮箱",
+      " doesn't match your GitHub": "与 GitHub",
+      "account": "账户不匹配",
+      "Learn more": "了解更多",
+      "Committing as ": "提交作者：",
+      "Committing with ": "提交邮箱：",
+      "Email: ": "邮箱：",
+      "The email in your account's managed commit identity (": "账户提交身份中设置的邮箱（",
+      "GitHub Desktop uses the saved identity for this repository's assigned account @": "GitHub Desktop 使用为此仓库指定的账户所保存的提交身份。账户为 @",
+      "This account is signed out. GitHub Desktop continues using the saved identity. Sign in to check whether this email is attributed to this account on GitHub.": "此账户已退出登录。GitHub Desktop 会继续使用已保存的提交身份。登录后可检查 GitHub 是否将此邮箱归属于该账户。",
+      "Edit this identity in": "编辑此提交身份，请前往",
+      " > Git": " > Git",
+      ". Changes also apply to other repositories assigned to this account.": "。更改也适用于指定了此账户的其他仓库。",
+      " on ": "，服务器为 "
+    },
+    "prop:label": {
+      "Your Account Emails": "你的账户邮箱"
+    },
+    "prop:ariaLabel": {
+      "Learn more about commit attribution": "了解提交归属"
+    }
+  },
+  "ui/repository-settings/remote.tsx": {
+    "prop:placeholder": {
+      "Remote URL": "远程 URL"
+    },
+    "prop:label": {
+      "Primary remote repository ({0}) URL": "主远程仓库（{0}）的网址"
+    }
+  },
+  "ui/repository-settings/git-ignore.tsx": {
+    "jsx": {
+      "Editing ": "正在编辑 ",
+      ". This file specifies intentionally untracked files that Git should ignore. Files already tracked by Git are not affected.": "。此文件指定 Git 应忽略的未跟踪文件，已被 Git 跟踪的文件不受影响。",
+      "Learn more about gitignore files": "了解 gitignore 文件"
+    },
+    "prop:ariaLabel": {
+      "Ignored files": "忽略的文件"
+    },
+    "prop:placeholder": {
+      "Ignored files": "忽略的文件"
+    }
+  },
+  "ui/repository-settings/no-remote.tsx": {
+    "copy": {
+      "Publish": "发布"
+    },
+    "jsx": {
+      "Learn more about remote repositories.": "了解远程仓库。",
+      "Publish your repository to GitHub. Need help?": "将仓库发布到 GitHub。需要帮助吗？"
+    }
+  },
+  "ui/repository-settings/fork-settings.tsx": {
+    "copy": {
+      "To contribute to the parent repository": "为上游仓库贡献代码",
+      "For my own purposes": "用于自己的项目",
+      "Unknown fork contribution target: {0}": "未知的 Fork 贡献目标：{0}"
+    },
+    "jsx": {
+      "I'll be using this fork…": "我将使用此 Fork…"
+    }
+  },
+  "ui/lib/git-email-not-found-warning.tsx": {
+    "prop:ariaLabel": {
+      "Learn more about commit attribution": "了解提交归属"
+    },
+    "jsx": {
+      "Learn more.": "了解更多。"
+    },
+    "copy": {
+      "Your commits will be wrongly attributed. ": "你的提交将归属于错误的作者。",
+      "This email address {0} {1}. {2}": "此邮箱{0}{1}。{2}",
+      "either of your GitHub.com nor GitHub Enterprise accounts": "你的 GitHub.com 或 GitHub Enterprise 账户",
+      "your {0} account": "你的 {0} 账户"
+    },
+    "fragment": {
+      "matches": "匹配",
+      "does not match": "不匹配"
+    }
+  },
+  "ui/lib/git-config-user-form.tsx": {
+    "copy": {
+      "Other": "其他",
+      "Email": "邮箱"
+    },
+    "prop:label": {
+      "Name": "名称",
+      "Email": "邮箱"
+    },
+    "jsx": {
+      "(GitHub.com)": "（GitHub.com）",
+      "(GitHub Enterprise)": "（GitHub Enterprise）"
+    }
+  },
+  "ui/repository-settings/git-config.tsx": {
+    "copy": {
+      "Global": "全局",
+      "Local": "本地",
+      "Use my global Git config": "使用全局 Git 配置",
+      "Use a local Git config": "使用本地 Git 配置",
+      "Unknown git config location: {0}": "未知的 Git 配置位置：{0}"
+    },
+    "jsx": {
+      "For this repository I wish to": "对于此仓库，我希望",
+      "GitHub Desktop manages this repository's commit identity": "GitHub Desktop 管理此仓库的提交身份",
+      "Sign in to this repository's account once to initialize its commit identity.": "请先登录此仓库使用的账户，以初始化其提交身份。",
+      "Edit this account's identity in": "要编辑此账户的提交身份，请前往",
+      " > Git. External applications continue using the repository's existing Git configuration.": " > Git。外部应用仍会使用此仓库现有的 Git 配置。"
+    }
+  },
+  "ui/lib/identifier-rules.ts": {
+    "copy": {
+      "Name is invalid, it consists only of disallowed characters.": "名称无效，仅包含不允许使用的字符。"
+    }
+  },
+  "ui/repository-settings/repository-settings.tsx": {
+    "prop:title": {
+      "Repository settings": "仓库设置"
+    },
+    "jsx": {
+      "Remote": "远程",
+      "Ignored files": "忽略的文件",
+      "Git config": "Git 配置",
+      "Fork behavior": "Fork 仓库行为",
+      "None (unassigned)": "无（未分配）",
+      " (signed out)": "（已退出登录）",
+      "The account used for GitHub API requests and HTTPS authentication.": "用于 GitHub API 请求和 HTTPS 身份验证的账户。",
+      " This also selects the commit identity used by GitHub Desktop.": "此选项也决定 GitHub Desktop 使用的提交身份。",
+      " This does not change your Git author name or email.": "此选项不会更改你的 Git 作者姓名或邮箱。"
+    },
+    "copy": {
+      "Save": "保存",
+      "Could not read root .gitignore: {0}": "无法读取根目录的 .gitignore：{0}",
+      "Unknown tab type: {0}": "未知选项卡类型：{0}",
+      "Failed saving the repository account: {0}": "保存仓库账户失败：{0}",
+      "Failed setting the remote URL: {0}": "设置远程仓库 URL 失败：{0}",
+      "Failed saving the .gitignore file: {0}": "保存 .gitignore 文件失败：{0}",
+      "Failed updating Git identity: {0}": "更新 Git 身份失败：{0}"
+    },
+    "prop:label": {
+      "Account": "账户"
+    }
+  },
+  "ui/toolbar/push-pull-button-dropdown.tsx": {
+    "prop:title": {
+      "Fetch {0}": "获取 {0}",
+      "Force push {0}": "强制推送 {0}"
+    },
+    "prop:description": {
+      "Fetch the latest changes from {0}": "从 {0} 获取最新更改"
+    },
+    "jsx": {
+      "Warning:": "警告：",
+      " A force push will rewrite history on the remote. Any collaborators working on this branch will need to reset their own local branch to match the history of the remote.": " 强制推送会改写远程仓库的历史记录。在此分支上工作的所有协作者都需要重置自己的本地分支，使其与远程历史记录一致。",
+      "Overwrite any changes on ": "覆盖 ",
+      " with your local changes": " 上的所有更改，使用本地版本"
+    }
+  },
+  "ui/toolbar/push-pull-button.tsx": {
+    "jsx": {
+      "Last fetched ": "上次获取："
+    },
+    "copy": {
+      "Never fetched": "尚未获取过",
+      "{0} complete": "{0} 已完成",
+      "Rebase in progress": "正在变基",
+      "Cannot publish detached HEAD": "无法发布分离 HEAD",
+      "Publish this branch to GitHub": "将此分支发布到 GitHub",
+      "Publish this branch to the remote": "将此分支发布到远程",
+      "Fetch {0}": "获取 {0}",
+      "Pull {0} with rebase": "拉取 {0} 并变基",
+      "Pull {0}": "从 {0} 拉取"
+    },
+    "prop:ariaLabel": {
+      "Push, pull, fetch options": "推送、拉取与获取选项"
+    },
+    "prop:description": {
+      "Push pull button": "推送与拉取按钮",
+      "Finish or cancel before syncing": "请先完成或取消提交，再进行同步",
+      "Hang on…": "请稍候…",
+      "Publish this repository to GitHub": "将此仓库发布到 GitHub"
+    },
+    "prop:title": {
+      "Local commit run": "正在本地创建提交",
+      "Publish repository": "发布仓库",
+      "Publish branch": "发布分支",
+      "Push {0}": "推送到 {0}",
+      "Force push {0}": "强制推送 {0}"
+    },
+    "fragment": {
+      "Pull, push, or fetch": "拉取、推送或获取",
+      "Hang on…": "请稍候…"
+    }
+  },
+  "ui/branches/push-branch-commits.tsx": {
+    "jsx": {
+      "Your branch must be published before opening a pull request.": "创建拉取请求前，需要先发布分支。",
+      "You have ": "你有 ",
+      "Would you like to publish ": "是否立即发布 ",
+      " now and open a pull request?": " 并创建拉取请求？",
+      " that haven't been pushed to the remote yet.": " 尚未推送到远程仓库。",
+      "Would you like to push your changes to": "创建拉取请求前，是否将更改推送到",
+      " before creating your pull request?": "？"
+    },
+    "copy": {
+      "local commit": "本地提交",
+      "Publish branch?": "发布分支？",
+      "Push local changes?": "推送本地更改？",
+      "Publish branch": "发布分支",
+      "Push commits": "推送提交",
+      "{0} {1}s": "{0} {1}"
+    },
+    "prop:cancelButtonText": {
+      "Create without pushing": "创建但不推送"
+    }
+  },
+  "ui/branches/no-branches.tsx": {
+    "jsx": {
+      "Sorry, I can't find that branch": "未找到此分支",
+      "Do you want to create a new branch instead?": "是否创建一个新分支？",
+      "Create new branch": "创建新分支",
+      "ProTip! Press": "提示：按",
+      "to quickly create a new branch from anywhere within the app": "即可在应用的任意位置快速创建分支"
+    }
+  },
+  "ui/branches/branch-list-item-context-menu.tsx": {
+    "prop:label": {
+      "Rename…": "重命名…",
+      "Copy branch name": "复制分支名称",
+      "View Branch on GitHub": "在 GitHub 上查看分支",
+      "View Pull Request on GitHub": "在 GitHub 上查看拉取请求",
+      "Checkout in new worktree…": "在新工作树中检出…",
+      "Delete…": "删除…"
+    }
+  },
+  "ui/branches/branch-list.tsx": {
+    "jsx": {
+      "Full Name: ": "完整名称：",
+      "Last Modified: ": "最后修改：",
+      "New branch": "新建分支"
+    },
+    "copy": {
+      "Default branch": "默认分支",
+      "Recent branches": "最近使用的分支",
+      "Other branches": "其他分支",
+      "Unknown identifier: {0}": "未知标识符：{0}"
+    }
+  },
+  "ui/branches/ci-status.tsx": {
+    "prop:title": {
+      "Checks: {0}": "检查：{0}"
+    }
+  },
+  "ui/branches/pull-request-list-item.tsx": {
+    "copy": {
+      "#{0} opened {1} by {2}": "#{0} 创建于 {1} 作者：{2}",
+      "{0} • Draft": "{0} • 草稿"
+    }
+  },
+  "ui/branches/no-pull-requests.tsx": {
+    "jsx": {
+      "Sorry, I can't find that pull request!": "未找到此拉取请求！",
+      "Hang tight": "请稍候",
+      "You're all set!": "一切就绪！",
+      "Loading pull requests as fast as I can!": "正在加载拉取请求！",
+      "create a new branch": "创建新分支",
+      "create a pull request": "创建拉取请求",
+      "No open pull requests in ": "没有待处理的拉取请求，所在仓库为 ",
+      "Would you like to": "是否要",
+      "and get going on your next project?": "并开始下一个项目？",
+      "from the current branch?": "，使用当前分支？"
+    }
+  },
+  "ui/branches/pull-request-list.tsx": {
+    "copy": {
+      "Hang Tight. Loading pull requests as fast as I can!": "请稍候，正在加载拉取请求！",
+      "{0} pull request{1} found": "找到 {0} 个拉取请求{1}",
+      "Pull requests in {0}": "拉取请求所在仓库：{0}",
+      "Refresh the list of pull requests": "刷新拉取请求列表",
+      "#{0} opened {1} by {2}": "#{0} 创建于 {1} 作者：{2}"
+    },
+    "jsx": {
+      "Pull requests in ": "拉取请求所在仓库："
+    },
+    "fragment": {
+      "s": ""
+    }
+  },
+  "ui/branches/pull-request-list-item-context-menu.tsx": {
+    "prop:label": {
+      "View Pull Request on GitHub": "在 GitHub 上查看拉取请求",
+      "Checkout in new worktree…": "在新工作树中检出…"
+    }
+  },
+  "ui/pull-request-quick-view.tsx": {
+    "jsx": {
+      "Review requested": "已请求审查",
+      "View on GitHub": "在 GitHub 上查看",
+      "Draft": "草稿",
+      "Open": "打开"
+    },
+    "copy": {
+      "_No description provided._": "_未提供描述。_"
+    },
+    "prop:title": {
+      "Pull request markdown body": "拉取请求 Markdown 正文"
+    }
+  },
+  "ui/branches/branches-container.tsx": {
+    "prop:tooltip": {
+      "Choose a branch to merge into {0}": "选择要合并到以下分支的分支：{0}"
+    },
+    "jsx": {
+      "Choose a branch to merge into ": "选择要合并到以下分支的分支：",
+      "Branches": "分支",
+      "Pull requests": "拉取请求",
+      "New branch": "新建分支"
+    },
+    "copy": {
+      "a new branch": "新分支"
+    }
+  },
+  "ui/check-runs/ci-check-run-actions-job-step-item.tsx": {
+    "prop:tooltip": {
+      "View {0} on GitHub": "查看 {0} 于 GitHub"
+    },
+    "prop:ariaLabel": {
+      "View {0} on GitHub": "查看 {0} 于 GitHub"
+    }
+  },
+  "ui/check-runs/ci-check-run-step-list-header.tsx": {
+    "copy": {
+      "Re-run {0}": "重新运行 {0}",
+      "View {0} on GitHub": "查看 {0} 于 GitHub"
+    }
+  },
+  "ui/check-runs/ci-check-re-run-button.tsx": {
+    "prop:label": {
+      "Re-run failed checks": "重新运行失败的检查",
+      "Re-run all checks": "重新运行所有检查"
+    },
+    "jsx": {
+      "Re-run ": "重新运行 "
+    },
+    "copy": {
+      "Re-run Checks": "重新运行检查"
+    }
+  },
+  "ui/check-runs/ci-check-run-popover.tsx": {
+    "jsx": {
+      "Stand By": "请稍候",
+      "Check runs incoming!": "正在加载检查任务！",
+      "Checks Summary": "检查摘要",
+      "Some checks haven't completed yet": "部分检查尚未完成",
+      "All checks have failed": "所有检查均已失败",
+      "All checks have passed": "所有检查均已通过",
+      "Some checks were not successful": "部分检查未成功"
+    },
+    "copy": {
+      "Completeness indicator. {0} completed, {1} in progress, {2} queued.": "进度：已完成 {0} 项，正在进行 {1} 项，排队中 {2} 项。"
+    }
+  },
+  "ui/toolbar/branch-dropdown.tsx": {
+    "copy": {
+      "Current branch": "当前分支",
+      "Current branch is {0}": "当前分支为 {0}",
+      "On {0}": "位于 {0}",
+      "Currently on a detached HEAD": "当前处于分离 HEAD 状态",
+      "Detached HEAD": "分离 HEAD",
+      "Checking out {0}": "正在检出 {0}",
+      "Rebasing branch": "正在变基分支",
+      "Rebasing {0}": "正在变基 {0}",
+      "Unknown tip state: {0}": "未知分支顶端状态：{0}"
+    },
+    "prop:description": {
+      "Current branch dropdown button": "当前分支下拉按钮"
+    }
+  },
+  "ui/worktrees/worktree-list-item.tsx": {
+    "jsx": {
+      "(missing)": "（已缺失）",
+      "Name: ": "名称：",
+      " (missing)": "（缺失）",
+      "Path: ": "路径：",
+      "Branch: ": "分支：",
+      "Commit: ": "提交："
+    }
+  },
+  "ui/worktrees/worktree-list.tsx": {
+    "copy": {
+      "Main {0}": "主{0}",
+      "Linked {0}s": "关联{0}",
+      "worktree": "工作树"
+    },
+    "jsx": {
+      "New worktree": "新建工作树",
+      "No worktrees found": "未找到工作树"
+    }
+  },
+  "ui/worktrees/worktree-list-item-context-menu.ts": {
+    "prop:label": {
+      "Rename…": "重命名…",
+      "Copy worktree name": "复制工作树名称",
+      "Copy worktree path": "复制工作树路径",
+      "Delete…": "删除…"
+    }
+  },
+  "ui/toolbar/worktree-dropdown.tsx": {
+    "prop:label": {
+      "New worktree…": "新建工作树…"
+    },
+    "prop:description": {
+      "Current worktree": "当前工作树",
+      "Current worktree dropdown button": "当前工作树下拉按钮"
+    },
+    "prop:tooltip": {
+      "Current worktree is {0}": "当前工作树为 {0}"
+    }
+  },
+  "ui/toolbar/revert-progress.tsx": {
+    "copy": {
+      "Hang on…": "请稍候…"
+    },
+    "prop:description": {
+      "Revert progress button": "还原进度按钮"
+    },
+    "prop:title": {
+      "Reverting…": "正在还原…"
+    }
+  },
+  "ui/app-menu/app-menu-bar.tsx": {
+    "prop:aria-label": {
+      "Application menu": "应用菜单"
+    }
+  },
+  "ui/changes/copilot-commit-panel.tsx": {
+    "file-count": {
+      "file": "文件",
+      "files": "文件"
+    },
+    "jsx": {
+      "Commit run stopped": "提交任务已停止",
+      "Recovery needs attention before you can continue.": "请先处理恢复问题，再继续操作。",
+      "Refresh the repository before continuing.": "请刷新仓库后再继续。",
+      "Open Details for more information.": "打开“详细信息”查看原因。",
+      "Finishing repository refresh…": "正在完成仓库刷新…",
+      "Some selected changes moved or changed. Review and reselect them.": "部分所选更改已移动或发生变化。请检查并重新选择。",
+      "Retry rollback": "重试回滚",
+      "Retry refresh": "重新刷新",
+      "Dismiss": "关闭",
+      "Details": "详细信息",
+      "Cancel": "取消",
+      "Copilot is on it…": "Copilot 正在处理…",
+      "Create an empty commit": "创建空提交",
+      "Create one commit without file changes or Copilot analysis.": "直接创建一个空提交，无需更改文件或使用 Copilot 分析。",
+      "Let Copilot write your commits": "让 Copilot 帮你创建提交",
+      "Grouping your changes into one or more commits and writing a message for each.": "正在将更改分成一个或多个提交，并为每个提交撰写提交信息。"
+    },
+    "copy": {
+      "Cancelling the commit run…": "正在取消提交任务…",
+      "Waiting for your consent": "等待你确认",
+      "Preparing selected changes…": "正在准备所选更改…",
+      "Freezing selected changes…": "正在保存所选更改的快照…",
+      "Planning selected changes…": "正在规划如何拆分所选更改…",
+      "Writing one message for all selected changes…": "正在为所有选中的更改编写一条提交信息…",
+      "Checking the complete commit plan…": "正在检查完整的提交计划…",
+      "Creating commit {0} of {1}: {2}": "正在创建提交 {0} / {1}: {2}",
+      "Undoing commits from this run…": "正在撤销本次任务创建的提交…",
+      "Refreshing selected changes…": "正在刷新所选更改…",
+      "Finalizing local commits…": "正在完成本地提交…",
+      "Refreshing local commits…": "正在刷新本地提交…",
+      "Commit run stopped: {0}": "提交任务已停止：{0}",
+      "Select the changes you want to commit and Copilot will group them into one or more commits and write a message for each.": "选择要提交的更改，Copilot 会将其分成一个或多个提交，并为每个提交撰写提交信息。",
+      "Copilot will group the {0} selected {1} into one or more commits and write a message for each.": "Copilot 会将选中的 {0} 个{1}分成一个或多个提交，并为每个提交撰写提交信息。",
+      "Unknown assisted commit run state": "未知的辅助提交状态"
+    },
+    "prop:aria-label": {
+      "Animate Copilot": "播放 Copilot 动画"
+    },
+    "prop:message": {
+      "Copilot is grouping your changes into one or more commits": "Copilot 正在将更改分成一个或多个提交"
+    }
+  },
+  "ui/changes/commit-message.tsx": {
+    "prop:label": {
+      "Commit": "提交",
+      "Commit with Copilot": "使用 Copilot 提交",
+      "Generate commit message with Copilot": "使用 Copilot 生成提交信息",
+      "Disable commit spellcheck": "关闭提交信息拼写检查",
+      "Enable commit spellcheck": "开启提交信息拼写检查",
+      "Push after committing": "提交后推送",
+      "Bypass Commit hooks": "跳过提交钩子",
+      "Add Signed-off-by trailer": "添加 Signed-off-by 声明",
+      "Allow empty commit": "允许空提交",
+      "Summary": "摘要"
+    },
+    "prop:description": {
+      "Write the commit summary and description yourself.": "手动填写提交摘要和说明。",
+      "Copilot groups the selected changes into one or more commits and writes a message for each.": "Copilot 会将所选更改分成一个或多个提交，并为每个提交撰写提交信息。"
+    },
+    "copy": {
+      "Committed Just now - {0} (Sha: {1})": "刚刚提交 - {0} (Sha: {1})",
+      "The commit author email": "提交作者邮箱",
+      "Remove co-authors": "移除共同作者",
+      "Add co-authors": "添加共同作者",
+      "Generate commit message with Copilot": "使用 Copilot 生成提交信息",
+      ". Files must be selected to generate a commit message.": "。请先选择文件，再生成提交信息。",
+      "Cancel generating commit details": "取消生成提交详情",
+      "Generating commit details…": "正在生成提交详情…",
+      "Configure commit options": "配置提交选项",
+      "This commit message": "此提交信息",
+      "Amending": "正在修订",
+      "Amend": "修订",
+      "Committing": "正在提交",
+      "{0} {1}to ": "{0} {1}到 ",
+      "{0} to {1}": "{0} 到 {1}",
+      "{0} last commit": "{0} 上次提交",
+      "A commit summary is required to commit": "请填写提交摘要",
+      "Committing changes…": "正在提交更改…",
+      "Select one or more files to commit": "请选择要提交的文件",
+      "{0} with Copilot": "{0}（使用 Copilot）",
+      "Your commit author email does not meet this repository's rules.": "你的提交作者邮箱不符合此仓库的规则。",
+      "Choose how to commit": "选择提交方式",
+      "Great commit summaries contain fewer than 50 characters. Place extra information in the description field.": "好的提交摘要应少于 50 个字符。请在描述栏填写补充信息。",
+      "Warning": "警告",
+      ", but you can bypass them": "，但你可以跳过这些规则",
+      "Error": "错误",
+      "Optimizing repository…": "正在优化仓库…",
+      "{0} hook running…": "{0} 钩子正在运行…",
+      "{0} hook finished": "{0} 钩子已完成",
+      "{0} hook failed": "{0} 钩子执行失败",
+      "Commit summary": "提交摘要",
+      "Commit description": "提交描述",
+      "Unknown hook status: {0}": "未知钩子状态：{0}"
+    },
+    "jsx": {
+      "Your commit author email does not meet this repository's rules.": "你的提交作者邮箱不符合此仓库的规则。",
+      " You can bypass these rules.": "你可以绕过这些规则。",
+      "Update author email": "更新作者邮箱",
+      "New": "新建",
+      "most recent commit": "最近一次提交",
+      "Stop amending": "停止修订",
+      "create a fork": "创建 Fork",
+      "switch branches": "切换分支",
+      "one or more rules": "一条或多条规则",
+      ", but you can bypass them. Proceed with caution!": "，但你可以跳过这些规则。请谨慎操作！",
+      "One or more rules": "一条或多条规则",
+      "Learn more about commit signing.": "了解提交签名。",
+      "Commit message rule failures": "提交信息不符合规则",
+      " with Copilot": "（使用 Copilot）",
+      "Generating commit details…": "正在生成提交详情…",
+      "Great commit summaries contain fewer than 50 characters": "好的提交摘要应少于 50 个字符",
+      "Place extra information in the description field.": "请在描述栏填写补充信息。",
+      "Description": "描述",
+      "Your changes will modify your ": "此次更改将修改你的",
+      "to make these changes as a new commit.": "以将这些更改作为新提交。",
+      "You don't have write access to ": "你没有以下位置的写入权限：",
+      ". Want to": "。是否要",
+      " is a protected branch. Want to": " 是受保护的分支。是否要",
+      "The branch name ": "分支名称 ",
+      " fails": "违反",
+      "that ": "，",
+      "would": "可能会",
+      "will": "将",
+      " prevent it from being published": "阻止发布此分支",
+      "apply to the branch ": "适用于分支 ",
+      " that require signed commits": "，要求对提交进行签名",
+      " that": "，",
+      " prevent pushing": "阻止推送"
+    },
+    "prop:message": {
+      "Generating commit details…": "正在生成提交详情…"
+    },
+    "prop:ariaLabel": {
+      "Open Summary Length Info": "查看摘要长度说明"
+    },
+    "prop:aria-label": {
+      "{0}: Commit message fails repository rules{1}. View details.": "{0}：提交信息不符合仓库规则{1}。查看详情。",
+      "Create commit": "创建提交"
+    },
+    "prop:tooltip": {
+      "Show commit progress": "显示提交进度"
+    },
+    "prop:placeholder": {
+      "Description": "描述"
+    },
+    "fragment": {
+      "Commit": "提交",
+      "files": "个文件",
+      "file": "个文件"
+    },
+    "dialog-error": {
+      "The selected changes or commit options changed. Review your selection and try again.": "所选更改或提交选项发生了变化。请检查选择后重试。"
+    }
+  },
+  "ui/changes/changed-file.tsx": {
+    "copy": {
+      "partially included": "部分已包含",
+      "not included": "未包含"
+    }
+  },
+  "ui/changes/continue-rebase.tsx": {
+    "copy": {
+      "Continue rebase": "继续变基",
+      "Resolve all conflicts before continuing": "请先解决所有冲突，再继续"
+    },
+    "jsx": {
+      "Untracked files will be excluded": "未跟踪的文件将被排除",
+      "Rebasing": "正在变基",
+      "Continue rebase": "继续变基"
+    }
+  },
+  "ui/stashing/stash-diff-header.tsx": {
+    "jsx": {
+      "Stashed changes": "已暂存的更改",
+      "Restore": "恢复",
+      " will move your stashed files to the Changes list.": "会将已暂存的文件移至“更改”列表。"
+    },
+    "copy": {
+      "Restore": "恢复"
+    },
+    "prop:cancelButtonText": {
+      "Discard": "放弃"
+    }
+  },
+  "ui/diff/image-diffs/two-up.tsx": {
+    "jsx": {
+      "Deleted": "已删除",
+      "Added": "已添加",
+      "No size difference": "尺寸未变化",
+      "Size:": "大小：",
+      "Diff:": "差异：",
+      "px | ": " 像素 ｜ "
+    }
+  },
+  "ui/diff/image-diffs/modified-image-diff.tsx": {
+    "jsx": {
+      "Swipe": "滑动比较",
+      "Onion Skin": "叠加比较",
+      "Difference": "差异比较",
+      "2-up": "并排显示"
+    },
+    "copy": {
+      "Unknown diff type: {0}": "未知差异类型：{0}"
+    }
+  },
+  "ui/diff/image-diffs/new-image-diff.tsx": {
+    "jsx": {
+      "Added": "已添加"
+    }
+  },
+  "ui/diff/image-diffs/deleted-image-diff.tsx": {
+    "jsx": {
+      "Deleted": "已删除"
+    }
+  },
+  "ui/diff/binary-file.tsx": {
+    "jsx": {
+      "This binary file has changed.": "此二进制文件已更改。"
+    }
+  },
+  "ui/diff/whitespace-hint-popover.tsx": {
+    "jsx": {
+      "Show whitespace changes?": "显示空白字符更改？",
+      "Selecting lines is disabled when hiding whitespace changes.": "隐藏空白字符更改时，无法选择单行。"
+    },
+    "copy": {
+      "Yes": "是"
+    },
+    "prop:cancelButtonText": {
+      "No": "否"
+    }
+  },
+  "ui/diff/side-by-side-diff-row.tsx": {
+    "jsx": {
+      " No newline at end of file": " 文件末尾没有换行",
+      " to ": " 到 ",
+      "Line ": "行 ",
+      "Lines ": "行 ",
+      "added": "新增",
+      "deleted": "删除",
+      "modified": "修改",
+      " added": " 已添加",
+      " deleted": " 已删除"
+    },
+    "prop:title": {
+      "Expand Up": "向上展开",
+      "Expand Down": "向下展开",
+      "Expand All": "全部展开"
+    }
+  },
+  "ui/diff/diff-search-input.tsx": {
+    "prop:placeholder": {
+      "Search…": "搜索…"
+    }
+  },
+  "ui/diff/diff-contents-warning.tsx": {
+    "jsx": {
+      "This diff contains bidirectional Unicode text that may be interpreted or compiled differently than what appears below. To review, open the file in an editor that reveals hidden Unicode characters.": "此差异包含双向 Unicode 文本，实际解释或编译结果可能与显示内容不同。请使用能够显示隐藏 Unicode 字符的编辑器查看。",
+      "Learn more about bidirectional Unicode characters": "了解双向 Unicode 字符",
+      "This file uses '": "此文件使用“",
+      "' line endings, but": "”换行符，但",
+      "Git is configured to convert them": "Git 已配置为转换它们",
+      "to '": "为“",
+      "' the next time the file is checked out.": "”（在下次检出文件时）。"
+    }
+  },
+  "ui/diff/side-by-side-diff.tsx": {
+    "copy": {
+      "Expanded": "已展开",
+      "Discard {0} line{1}{2}": "放弃{0}的行{1}{2}",
+      "No results for \"{0}\"": "未找到以下内容：“{0}\"",
+      "Result 1 of {0} for \"{1}\"": "第 1 条结果，共 {0} 条，搜索词“{1}”",
+      "Result {0} of {1} for \"{2}\"": "第 {0} 条结果，共 {1} 条，搜索词“{2}”",
+      "Invalid range type: {0}": "无效的范围类型：{0}",
+      "No results": "没有结果",
+      "Invalid line type: {0}": "无效的行类型：{0}",
+      "No oldLineNumber for {0}": "{0} 缺少原行号",
+      "No newLineNumber for {0}": "{0} 缺少新行号",
+      "Unexpected null line": "遇到意外的空行",
+      "Unknown row type {0}": "未知行类型 {0}",
+      "added": "新增",
+      "removed": "删除",
+      "modified": "修改"
+    },
+    "prop:label": {
+      "Copy": "复制",
+      "Select all": "全选",
+      "Expand whole file": "展开整个文件",
+      "Collapse expanded lines": "收起已展开的行"
+    },
+    "fragment": {
+      "s": ""
+    }
+  },
+  "ui/copy-button.tsx": {
+    "copy": {
+      "Copied!": "已复制！"
+    }
+  },
+  "ui/diff/submodule-diff.tsx": {
+    "jsx": {
+      "Submodule changes": "子模块更改",
+      "This is a submodule based on the repository": "此子模块基于仓库",
+      "This submodule changed its commit from": "此子模块的提交从",
+      " to": " 更改为",
+      "This submodule ": "此子模块",
+      " added pointing at commit": "添加，指向提交",
+      " removed while it was pointing at commit": "移除，移除前指向提交",
+      "This submodule has ": "此子模块有",
+      " changes. Those changes must be committed inside of the submodule before they can be part of the parent repository.": "更改。必须先在子模块内提交这些更改，才能将其纳入父仓库。"
+    },
+    "copy": {
+      "has been": "已",
+      " This change can be committed to the parent repository.": " 此更改可以提交到父仓库。",
+      "modified and untracked": "已修改及未跟踪",
+      "was": "曾被",
+      "previous": "原",
+      "new": "新",
+      "untracked": "未跟踪的",
+      "modified": "已修改的"
+    },
+    "prop:ariaLabel": {
+      "Copy the full{0} SHA": "复制完整的{0} SHA"
+    },
+    "prop:title": {
+      "Open this submodule on GitHub Desktop": "在 GitHub Desktop 中打开此子模块"
+    },
+    "prop:description": {
+      "You can open this submodule on GitHub Desktop as a normal repository to manage and commit any changes in it.": "你可以在 GitHub Desktop 中将此子模块作为普通仓库打开，管理并提交其中的更改。"
+    },
+    "prop:buttonText": {
+      "Open repository": "打开仓库"
+    }
+  },
+  "ui/diff/index.tsx": {
+    "jsx": {
+      "The diff is too large to be displayed by default.": "差异过大，默认不予显示。",
+      "You can try to show it anyway, but performance may be negatively impacted.": "你仍可尝试显示，但可能影响性能。",
+      "Show diff": "显示差异",
+      "The diff is too large to be displayed.": "差异过大，无法显示。",
+      "The file is empty": "文件为空",
+      "The file was renamed but not changed": "文件已重命名，内容未更改",
+      "The file is in conflict and must be resolved via the command line.": "此文件存在冲突，必须通过命令行解决。",
+      "Only whitespace changes found": "只有空白字符更改",
+      "No content changes found": "内容未更改",
+      "The file was renamed and includes changes.": "文件已重命名，内容也有变化。"
+    },
+    "copy": {
+      "Unsupported diff type: {0}": "不支持的差异类型：{0}"
+    }
+  },
+  "ui/stashing/stash-diff-viewer.tsx": {
+    "prop:description": {
+      "Stash file list": "暂存文件列表"
+    }
+  },
+  "ui/lib/augmented-filter-list.tsx": {
+    "prop:placeholder": {
+      "Filter": "筛选"
+    }
+  },
+  "ui/changes/filter-changes-logic.ts": {
+    "copy": {
+      "Included in commit": "包含在提交中",
+      "Excluded from commit": "不包含在提交中",
+      "New files": "新文件",
+      "Modified files": "已修改的文件",
+      "Deleted files": "已删除的文件",
+      "Sorry, I can't find any changed files matching the following filters: {0}": "没有符合以下筛选条件的更改文件：{0}",
+      "{0} and {1}": "{0} 和 {1}",
+      "{0}, and {1}": "{0} 和 {1}"
+    }
+  },
+  "ui/changes/changes-list-filter-options.tsx": {
+    "jsx": {
+      "Filter Options": "筛选选项",
+      "Clear filters": "清除筛选"
+    },
+    "prop:aria-label": {
+      "Close": "关闭"
+    },
+    "prop:label": {
+      "Included in commit ({0})": "包含在提交中（{0}）",
+      "Excluded from commit ({0})": "不包含在提交中（{0}）",
+      "New files ({0})": "新文件（{0}）",
+      "Modified files ({0})": "已修改的文件（{0}）",
+      "Deleted files ({0})": "已删除的文件（{0}）"
+    },
+    "copy": {
+      "Filter Options ": "筛选选项 ",
+      "({0} applied)": "（已应用 {0} 项）"
+    }
+  },
+  "ui/changes/filter-changes-list.tsx": {
+    "copy": {
+      "This submodule change cannot be added to a commit in this repository because it contains changes that have not been committed.": "此子模块包含未提交的更改，无法将其更改添加到当前仓库的提交。",
+      "Only changes that have been committed within the submodule will be added to this repository. You need to commit any other modified or untracked changes in the submodule before including them in this repository.": "只有已在子模块中提交的更改才能添加到当前仓库。请先在子模块中提交其他已修改或未跟踪的文件。",
+      "Discard changes": "放弃更改",
+      "Discard {0} selected changes": "放弃所选的 {0} 项更改",
+      "Summary (required)": "摘要（必填）",
+      "{0}\n    {1} changed file{2}": "{0}\n    {1} 个已更改的文件{2}",
+      "{0} changed file{1}": "{0} 个已更改的文件{1}"
+    },
+    "prop:label": {
+      "Discard all changes…": "放弃所有更改…",
+      "Stash all changes…": "暂存所有更改…",
+      "Stash all changes": "暂存所有更改",
+      "Open in {0}": "在 {0} 中打开",
+      "Ignore file (add to .gitignore)": "忽略文件（添加到 .gitignore）",
+      "Ignore folder (add to .gitignore)": "忽略文件夹（添加到 .gitignore）",
+      "Ignore {0} selected files (add to .gitignore)": "忽略 {0} 个所选文件（添加到 .gitignore）",
+      "Ignore all {0} files (add to .gitignore)": "忽略所有 {0} 文件（添加到 .gitignore）",
+      "Include selected files": "包含所选文件",
+      "Exclude selected files": "排除所选文件"
+    },
+    "jsx": {
+      "Stashed Changes": "已暂存的更改",
+      "Warning:": "警告：",
+      "Hidden changes will be committed. ": "隐藏的更改也将被提交。",
+      "Adjust the filters to see all ": "调整筛选条件以查看全部",
+      "changes": "更改",
+      "No files match your current filters": "没有符合当前筛选条件的文件",
+      "Clear filters": "清除筛选"
+    },
+    "prop:placeholder": {
+      "Filter": "筛选"
+    }
+  },
+  "ui/diff/diff-options.tsx": {
+    "copy": {
+      "Diff Options": "差异选项"
+    },
+    "jsx": {
+      "Diff Options": "差异选项",
+      "Diff display": "差异显示",
+      "Split": "分栏视图",
+      "Whitespace": "空白字符",
+      "Interacting with individual lines or hunks will be disabled while hiding whitespace.": "隐藏空白字符更改时，无法选择单行或差异块。"
+    },
+    "prop:label": {
+      "Unified": "统一视图",
+      "Hide whitespace changes": "隐藏空白字符更改"
+    }
+  },
+  "ui/suggested-actions/dropdown-suggested-action.tsx": {
+    "copy": {
+      "Suggested actions for this branch": "此分支的建议操作"
+    }
+  },
+  "ui/changes/no-changes.tsx": {
+    "copy": {
+      "Explorer": "文件资源管理器",
+      "View the files of your repository in {0}": "在以下程序中查看仓库文件：{0}",
+      "Open the repository page on GitHub in your browser": "在浏览器中打开 GitHub 仓库页面",
+      "Open the repository in your external editor": "在外部编辑器中打开仓库",
+      "Pull {0} {1} from the {2} remote": "拉取 {0} {1}（来自远程仓库 {2}）",
+      "Pull {0}": "从 {0} 拉取",
+      "1 local commit": "1 个本地提交",
+      "{0} local commits": "{0} 个本地提交",
+      "You have {0} waiting to be pushed to {1}.": "你有 {0} 等待推送到 {1}.",
+      "Push {0} to the {1} remote": "将 {0} 推送到远程仓库 {1}",
+      "Push {0}": "推送到 {0}",
+      "commits": "提交",
+      "tags": "标签",
+      "1 tag": "1 个标签",
+      "{0} tags": "{0} 个标签"
+    },
+    "jsx": {
+      " menu or": " 菜单，或按",
+      "Select your editor in": "在此处选择编辑器：",
+      "Options": "设置",
+      "You have ": "你有 ",
+      "When a stash exists, access it at the bottom of the Changes tab to the left.": "有已暂存的更改时，可在左侧“更改”选项卡底部查看。",
+      "to GitHub": "到 GitHub",
+      "open a pull request, ": "创建拉取请求，",
+      "the remote": "远程仓库",
+      "No local changes": "没有本地更改",
+      "There are no uncommitted changes in this repository. Here are some friendly suggestions for what to do next.": "此仓库没有未提交的更改。你可以尝试以下操作。",
+      "change": "项更改",
+      " in progress that you have not yet committed.": "尚未提交。",
+      "Always available in the toolbar for local repositories or": "本地仓库可随时通过工具栏执行此操作，也可按",
+      "The current branch (": "当前分支（",
+      ") hasn't been published to the remote yet. By publishing it ": "）尚未发布到远程仓库。发布",
+      " you can share it, ": " 后，即可分享该分支，",
+      "and collaborate with others.": "与他人协作。",
+      "Always available in the toolbar or": "可随时通过工具栏执行此操作，也可按",
+      ") has": "）有",
+      "a commit": "一个提交",
+      "commits": "多个提交",
+      " on": "位于",
+      " that": "，本机",
+      "does not": "尚未",
+      "do not": "尚未",
+      " exist on your machine.": "获取。",
+      "Always available in the toolbar when there are remote changes or": "远程仓库有更改时，可通过工具栏执行此操作，也可按",
+      "Always available in the toolbar when there are local commits waiting to be pushed or ": "有待推送的本地提交时，可通过工具栏执行此操作，也可按 ",
+      ") is already published to GitHub. Create a pull request to propose and collaborate on your changes.": "）已发布到 GitHub。创建拉取请求，提出更改并与他人协作。",
+      ") is already published to GitHub. Preview the changes this pull request will have before proposing your changes.": "）已发布到 GitHub。提出更改前，请预览此拉取请求包含的更改。",
+      "changes": "项更改"
+    },
+    "prop:title": {
+      "View your stashed changes": "查看已暂存的更改",
+      "Publish your repository to GitHub": "将仓库发布到 GitHub",
+      "Publish your branch": "发布分支",
+      "Create a Pull Request from your current branch": "从当前分支创建拉取请求",
+      "Preview the Pull Request from your current branch": "预览当前分支的拉取请求"
+    },
+    "prop:buttonText": {
+      "View stash": "查看暂存内容",
+      "Publish repository": "发布仓库",
+      "Publish branch": "发布分支"
+    },
+    "prop:description": {
+      "This repository is currently only available on your local machine. By publishing it on GitHub you can share it, and collaborate with others.": "此仓库目前只保存在本机。发布到 GitHub 后即可分享并与他人协作。"
+    },
+    "prop:label": {
+      "Create Pull Request": "创建拉取请求",
+      "Preview Pull Request": "预览拉取请求"
+    },
+    "fragment": {
+      "commit": "个提交",
+      "commits": "个提交",
+      " and ": "和",
+      "the remote": "远程仓库"
+    }
+  },
+  "ui/history/commit-list-item.tsx": {
+    "copy": {
+      "Empty commit message": "空提交信息"
+    }
+  },
+  "ui/drag-elements/commit-drag-element.tsx": {
+    "jsx": {
+      "Copy to": "复制到",
+      "Squash ": "压缩合并 ",
+      "Move {0} here": "将 {0} 移至此处",
+      " commits": " 个提交",
+      "'Insert here'": "“插入到此处”"
+    },
+    "copy": {
+      "Unknown drop target type: {0}": "未知放置目标类型：{0}",
+      "commit": "个提交",
+      "commits": "个提交"
+    }
+  },
+  "ui/history/commit-list.tsx": {
+    "copy": {
+      "before commit {0}": "在以下提交之前：{0}",
+      "after commit {0}": "在以下提交之后：{0}",
+      "Press Enter to insert the selected commit{0} {1} or Escape to cancel.": "按 Enter 插入所选提交{0} {1}，或按 Esc 取消。",
+      "Use the Up and Down arrow keys to choose a new location for the selected commit{0}, then press Enter to confirm or Escape to cancel.": "使用上下方向键为所选提交选择新位置{0}，然后按 Enter 确认或 Esc 取消。",
+      "This commit has not been pushed to the remote repository": "此提交尚未推送到远程仓库",
+      "This commit has {0} tag{1} to push": "此提交有 {0} 个标签{1}待推送",
+      "View on GitHub": "在 GitHub 上查看",
+      "View on GitHub Enterprise": "在 GitHub Enterprise 上查看",
+      "Copy tags": "复制标签",
+      "Copy tag": "复制标签",
+      "Unknown user": "未知用户",
+      "Unknown drag element type: {0}": "未知拖动元素类型：{0}"
+    },
+    "jsx": {
+      "No commits to list": "没有可显示的提交",
+      "Reorder commits": "重新排列提交",
+      "Date: ": "日期：",
+      "Press ": "按 ",
+      " to confirm.": " 确认。",
+      "Use ": "使用 ",
+      " to choose a new location.": " 选择新位置。"
+    },
+    "prop:ariaLabel": {
+      "Commits": "提交"
+    },
+    "prop:label": {
+      "Amend commit…": "修订提交…",
+      "Undo commit…": "撤销提交…",
+      "Reset to commit…": "重置到此提交…",
+      "Checkout commit": "检出提交",
+      "Reorder commit": "重新排列提交",
+      "Revert changes in commit": "还原此提交的更改",
+      "Create branch from commit": "从此提交创建分支",
+      "Create Tag…": "创建标签…",
+      "Cherry-pick commit…": "选取提交…",
+      "Copy SHA": "复制 SHA",
+      "Delete tag {0}": "删除标签 {0}",
+      "Delete tag…": "删除标签…",
+      "Cherry-pick {0} commits…": "选取 {0} 个提交…",
+      "Squash {0} commits…": "压缩合并 {0} 个提交…",
+      "Reorder {0} commits…": "重新排列 {0} 个提交…"
+    },
+    "fragment": {
+      "s": ""
+    }
+  },
+  "ui/history/unreachable-commits-dialog.tsx": {
+    "jsx": {
+      "Unreachable": "不可达",
+      "Reachable": "可达",
+      "Learn more about unreachable commits.": "了解不可达提交。",
+      "You will": "本次选择",
+      "not": "不",
+      "see changes from the following ": "包含以下",
+      " because": "的更改，因为",
+      "in the ancestry path of the most recent commit in your selection.": "位于所选最新提交的祖先路径中。"
+    },
+    "prop:title": {
+      "Commit reachability": "提交可达性"
+    },
+    "copy": {
+      "commits": "提交",
+      "commit": "提交",
+      "they're": "它们",
+      "it's": "它"
+    }
+  },
+  "ui/history/expandable-commit-summary.tsx": {
+    "copy": {
+      "Empty commit message": "空提交信息",
+      "Unknown user": "未知用户",
+      "commits": "提交",
+      "commit": "提交"
+    },
+    "prop:tooltip": {
+      "Collapse": "收起",
+      "Expand": "展开"
+    },
+    "prop:ariaLabel": {
+      "Collapse commit details": "收起提交详情",
+      "Expand commit details": "展开提交详情",
+      "Copy the full SHA": "复制完整 SHA"
+    },
+    "jsx": {
+      " added lines": " 行新增",
+      " removed lines": " 行删除",
+      " unreachable ": " 个不可达的",
+      "not included.": "未计入。",
+      "Showing changes from": "正在显示以下范围的更改"
+    }
+  },
+  "ui/history/selected-commits.tsx": {
+    "copy": {
+      "No file selected": "未选择文件",
+      "Open in {0}": "在 {0} 中打开",
+      "View on GitHub": "在 GitHub 上查看",
+      "View on GitHub Enterprise": "在 GitHub Enterprise 上查看",
+      "file": "文件",
+      "files": "文件"
+    },
+    "jsx": {
+      "No files in commit": "提交中没有文件",
+      "Unable to display diff when multiple non-consecutive selected.": "选择多个不连续的提交时，无法显示差异。",
+      "You can:": "你可以：",
+      "Select a single commit or a range of consecutive commits to view a diff.": "选择单个提交或一组连续提交来查看差异。",
+      "Drag the commits to the branch menu to cherry-pick them.": "将提交拖到分支菜单，即可将其选取到目标分支。",
+      "Drag the commits to squash or reorder them.": "拖动提交以压缩合并或重新排列。",
+      "Right click on multiple commits to see options.": "右键点击多个提交来查看选项。",
+      "No commit selected": "未选中提交",
+      " changed ": " 个已更改的"
+    },
+    "prop:description": {
+      "Selected commit file list": "所选提交的文件列表"
+    },
+    "prop:label": {
+      "File does not exist on disk": "磁盘上不存在此文件"
+    }
+  },
+  "ui/lib/update-branch.ts": {
+    "prop:label": {
+      "Create a merge commit": "创建合并提交",
+      "Squash and merge": "压缩并合并",
+      "Rebase": "变基"
+    },
+    "prop:description": {
+      "The commits from the selected branch will be added to the current branch via a merge commit.": "通过合并提交，将所选分支的提交添加到当前分支。",
+      "The commits in the selected branch will be combined into one commit in the current branch.": "将所选分支的提交合并为一个提交，并添加到当前分支。",
+      "The commits from the selected branch will be rebased and added to the current branch.": "将所选分支的提交变基后添加到当前分支。"
+    }
+  },
+  "ui/history/merge-call-to-action-with-conflicts.tsx": {
+    "copy": {
+      "Merge options": "合并选项",
+      "commit": "个提交",
+      "commits": "个提交",
+      "file": "文件",
+      "files": "文件"
+    },
+    "jsx": {
+      " by applying its ": "，应用其 ",
+      " on top of ": " 到以下分支之上：",
+      " from ": "，来源：",
+      " into ": " 到 ",
+      "Unable to start rebase. Check you have chosen a valid branch.": "无法开始变基。请确认所选分支有效。",
+      "Unable to merge unrelated histories in this repository": "无法合并此仓库中不相关的历史",
+      " {0} conflicted {1}": " {0} 个冲突{1}",
+      " when merging ": "，在合并以下分支时：",
+      "Checking for ability to ": "正在检查能否自动",
+      "automatically…": "…",
+      "This will update ": "将更新 ",
+      "This will merge": "将合并",
+      "There will be": "将有"
+    }
+  },
+  "ui/history/compare.tsx": {
+    "copy": {
+      "Select branch to compare…": "选择要比较的分支…",
+      "No branches to compare": "没有可比较的分支",
+      "Squash {0} Commits": "压缩合并 {0} 个提交",
+      "No history": "没有历史记录"
+    },
+    "prop:ariaLabel": {
+      "Branch filter": "筛选分支"
+    },
+    "jsx": {
+      "Behind ({0})": "落后（{0}）",
+      "Ahead ({0})": "领先（{0}）",
+      "The compared branch (": "比较分支（",
+      ") is up to date with your branch": "）与当前分支相比已是最新",
+      "Your branch is up to date with the compared branch (": "当前分支已包含比较分支的所有更改（"
+    },
+    "dialog-error": {
+      "Unable to reorder. Reordering replays all commits up to the last one required for the reorder. A merge commit cannot exist among those commits.": "无法重新排列。重新排列时必须依次重放提交，直到最后一个需要重新排列的提交。在此范围内不能包含合并提交。",
+      "Unable to squash. Squashing replays all commits up to the last one required for the squash. A merge commit cannot exist among those commits.": "无法压缩合并。压缩合并时必须依次重放提交，直到最后一个需要压缩合并的提交。在此范围内不能包含合并提交。"
+    }
+  },
+  "ui/tutorial/tutorial-panel.tsx": {
+    "jsx": {
+      "Get started": "开始使用",
+      "I have an editor": "我已有编辑器",
+      "A branch allows you to work on different versions of a repository at one time. Create a\n                branch by going into the branch menu in the top bar and\n              clicking \"New branch\".": "分支让你同时处理仓库的不同版本。在顶部的分支菜单中点击“新建分支”，即可创建分支。",
+      "Open editor": "打开编辑器",
+      "A commit allows you to save sets of changes. In the “summary“ field in the bottom left, write a short message that describes the changes you made. When you’re done, click the blue Commit button to finish.": "提交可保存一组更改。在左下角“摘要”栏简要描述更改，然后点击蓝色的提交按钮完成。",
+      "Publishing will “push”, or upload, your commits to this branch of your repository on GitHub. Publish using the third button in the top bar.": "发布会将提交推送或上传到 GitHub 仓库的当前分支。点击顶部第三个按钮即可发布。",
+      "A pull request allows you to propose changes to the code. By opening one, you’re requesting that someone review and merge them. Since this is a demo repository, this pull request will be private.": "拉取请求用于提议代码更改，并请求他人审查和合并。此处是演示仓库，因此拉取请求不会公开。",
+      "Open pull request": "打开拉取请求",
+      "Exit tutorial": "退出教程",
+      "Skip": "跳过",
+      "Your default editor is": "你的默认编辑器是",
+      ". You can change your preferred editor in": "。如需更换编辑器，请前往",
+      "It doesn’t look like you have a text editor installed. We can recommend": "似乎尚未安装文本编辑器。推荐使用",
+      " or ": " 或 ",
+      ", but feel free to use any.": "，也可使用你喜欢的其他编辑器。",
+      "Open this repository in your preferred text editor. Edit the": "使用你喜欢的文本编辑器打开此仓库。编辑 ",
+      "file, save it, and come back.": " 文件，保存后返回这里。"
+    },
+    "prop:alt": {
+      "Partially checked check list": "部分完成的检查清单"
+    },
+    "copy": {
+      "Install a text editor": "安装文本编辑器",
+      "Create a branch": "创建分支",
+      "Edit a file": "编辑文件",
+      "Make a commit": "创建提交",
+      "Publish to GitHub": "发布到 GitHub",
+      "Open a pull request": "创建拉取请求"
+    },
+    "prop:title": {
+      "Open the {0} website": "打开 {0} 网站",
+      "Open the Atom website": "打开 Atom 网站"
+    }
+  },
+  "ui/tutorial/welcome.tsx": {
+    "jsx": {
+      "Welcome to GitHub Desktop": "欢迎使用 GitHub Desktop",
+      "Use this tutorial to get comfortable with Git, GitHub, and GitHub Desktop.": "通过本教程熟悉 Git、GitHub 和 GitHub Desktop。",
+      " is the version control system.": " 是一个版本控制系统。",
+      " is where you store your code and collaborate with others.": " 可用于存储代码并与他人协作。",
+      " helps you work with GitHub locally.": " 可帮助你在本地使用 GitHub。"
+    },
+    "prop:alt": {
+      "Html syntax icon": "HTML 语法图标",
+      "People with discussion bubbles overhead": "正在交谈的人",
+      "Server stack with cloud": "云端服务器"
+    }
+  },
+  "ui/tutorial/done.tsx": {
+    "jsx": {
+      "You're done!": "你已完成！",
+      "You’ve learned the basics on how to use GitHub Desktop. Here are some suggestions for what to do next.": "你已学会 GitHub Desktop 的基本用法。接下来可以尝试以下操作。"
+    },
+    "prop:title": {
+      "Explore projects on GitHub": "探索 GitHub 上的项目",
+      "Create a new repository": "创建新仓库",
+      "Add a local repository": "添加本地仓库"
+    },
+    "prop:description": {
+      "Contribute to a project that interests you": "参与感兴趣的项目",
+      "Get started on a brand new project": "开始一个全新项目",
+      "Work on an existing project in GitHub Desktop": "在 GitHub Desktop 中处理现有项目"
+    },
+    "prop:buttonText": {
+      "Open in browser": "在浏览器中打开",
+      "Create repository": "创建仓库",
+      "Add repository": "添加仓库"
+    },
+    "prop:alt": {
+      "Hands clapping": "鼓掌"
+    }
+  },
+  "ui/tutorial/confirm-exit-tutorial.tsx": {
+    "prop:title": {
+      "Exit tutorial": "退出教程"
+    },
+    "jsx": {
+      "Are you sure you want to leave the tutorial? This will bring you back to the home screen.": "确定要退出教程吗？此操作将返回主界面。"
+    },
+    "copy": {
+      "Exit tutorial": "退出教程"
+    }
+  },
+  "ui/repository.tsx": {
+    "jsx": {
+      "Changes": "更改",
+      "History": "历史记录"
+    },
+    "prop:description": {
+      "Repository sidebar": "仓库侧边栏"
+    },
+    "copy": {
+      "Unknown repository section": "未知仓库分区"
+    }
+  },
+  "ui/lib/ref-name-text-box.tsx": {
+    "copy": {
+      "Error: {0} is not a valid name.": "错误：{0} 不是有效名称。",
+      "Warning: Will be {0} as {1}. Spaces and invalid characters have been replaced by hyphens.": "警告：将被 {0} 为 {1}。空格和无效字符已替换为连字符。"
+    },
+    "jsx": {
+      " is not a valid name.": " 不是有效名称。",
+      "Spaces and invalid characters have been replaced by hyphens.": "空格和无效字符已替换为连字符。",
+      "Will be ": "将",
+      "created": "创建",
+      " as": "为"
+    }
+  },
+  "ui/rename-branch/rename-branch-dialog.tsx": {
+    "prop:title": {
+      "Rename branch": "重命名分支"
+    },
+    "prop:label": {
+      "Name": "名称"
+    },
+    "copy": {
+      "Rename {0}": "重命名 {0}"
+    }
+  },
+  "ui/delete-branch/delete-branch-dialog.tsx": {
+    "prop:title": {
+      "Delete branch": "删除分支"
+    },
+    "jsx": {
+      "This action cannot be undone.": "此操作无法撤销。",
+      "The branch also exists on the remote, do you wish to delete it there as well?": "远程也存在此分支，是否一并删除？",
+      "Delete branch ": "删除分支 "
+    },
+    "copy": {
+      "Delete": "删除"
+    },
+    "prop:label": {
+      "Yes, delete this branch on the remote": "是，同时删除远程分支"
+    }
+  },
+  "ui/delete-branch/delete-remote-branch-dialog.tsx": {
+    "prop:title": {
+      "Delete remote branch": "删除远程分支"
+    },
+    "jsx": {
+      "This action cannot be undone.": "此操作无法撤销。",
+      "This branch does not exist locally. Deleting it may impact others collaborating on this branch.": "本地不存在此分支。删除它可能影响在此分支上协作的其他人。",
+      "Delete remote branch ": "删除远程分支 "
+    },
+    "copy": {
+      "Delete": "删除"
+    }
+  },
+  "ui/discard-changes/discard-changes-dialog.tsx": {
+    "copy": {
+      "Discard all changes": "放弃所有更改",
+      "Discard changes": "放弃更改",
+      "Confirm discard all changes": "确认放弃所有更改",
+      "Confirm discard changes": "确认放弃更改"
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    },
+    "jsx": {
+      "Are you sure you want to discard all changes to:": "确定要放弃以下文件的所有更改吗：",
+      "Are you sure you want to discard all ": "确定要放弃全部 ",
+      " changed files?": " 个文件的更改吗？",
+      "Changes can be restored by retrieving them from the ": "如需恢复更改，可从以下位置找回文件："
+    }
+  },
+  "ui/lib/authentication-form.tsx": {
+    "copy": {
+      "Your browser will redirect you back to GitHub Desktop once you've signed in. If your browser asks for your permission to launch GitHub Desktop please allow it to.": "登录后，浏览器会返回 GitHub Desktop。如浏览器请求启动 GitHub Desktop，请允许。"
+    },
+    "jsx": {
+      "Sign in using your browser": "使用浏览器登录"
+    }
+  },
+  "ui/welcome/start.tsx": {
+    "prop:aria-label": {
+      "Welcome to GitHub Desktop": "欢迎使用 GitHub Desktop"
+    },
+    "jsx": {
+      "GitHub Desktop is a seamless way to contribute to projects on GitHub and GitHub Enterprise. Sign in below to get started with your existing projects.": "GitHub Desktop 让你轻松参与 GitHub 和 GitHub Enterprise 上的项目。登录后即可开始处理现有项目。",
+      "Cancel": "取消",
+      "Sign in to GitHub Enterprise": "登录 GitHub Enterprise",
+      "Create your free account.": "创建免费账户。",
+      "Skip this step": "跳过此步骤",
+      "Terms of Service": "服务条款",
+      "GitHub Privacy Statement.": "GitHub 隐私声明。",
+      "Learn more about user metrics.": "了解用户使用统计。",
+      "Welcome to ": "欢迎使用 ",
+      "Sign in to GitHub.com": "登录 GitHub.com",
+      "New to GitHub?": "第一次使用 GitHub？",
+      "By creating an account, you agree to the": "创建账户即表示你同意",
+      ". For more information about GitHub's privacy practices, see the": "。如需了解 GitHub 如何保护隐私，请参阅",
+      "GitHub Desktop sends usage metrics to improve the product and inform feature decisions.": "GitHub Desktop 会发送使用情况统计数据，用于改进产品并帮助决定开发哪些功能。"
+    }
+  },
+  "ui/lib/enterprise-server-entry.tsx": {
+    "prop:label": {
+      "Enterprise address": "企业版地址"
+    },
+    "jsx": {
+      " Continue": " 继续"
+    }
+  },
+  "ui/lib/enterprise-server-confirmation.tsx": {
+    "jsx": {
+      "Git is requesting permission to sign in to this server:": "Git 正在请求登录以下服务器的权限：",
+      "Only continue if you recognize and trust this server.": "仅在你认识并信任此服务器时继续。",
+      "Confirm this address appears in your browser. Otherwise, cancel and contact your repository administrator.": "请确认浏览器中显示的是此地址；否则请取消并联系仓库管理员。"
+    }
+  },
+  "ui/welcome/sign-in-enterprise.tsx": {
+    "prop:aria-label": {
+      "Sign in to your GitHub Enterprise": "登录 GitHub Enterprise"
+    },
+    "jsx": {
+      "Sign in to your GitHub Enterprise": "登录 GitHub Enterprise",
+      "Cancel": "取消"
+    }
+  },
+  "ui/lib/config-lock-file-exists.tsx": {
+    "jsx": {
+      "delete the lock file": "删除锁文件",
+      "Failed to update Git configuration file. A lock file already exists at": "无法更新 Git 配置文件。此处已有锁文件：",
+      "This can happen if another tool is currently modifying the Git configuration or if a Git process has terminated earlier without cleaning up the lock file. Do you want to": "可能有其他工具正在修改 Git 配置，也可能是之前的 Git 进程退出时没有清理锁文件。是否要",
+      "and try again?": "并重试？"
+    }
+  },
+  "ui/lib/configure-git-user.tsx": {
+    "copy": {
+      "Fix all the things": "修复所有问题"
+    },
+    "prop:label": {
+      "Use my GitHub{0} account name and email address": "使用我的 GitHub{0} 账户名称和邮箱",
+      "Configure manually": "手动配置",
+      "Email": "邮箱",
+      "Name": "名称"
+    },
+    "prop:placeholder": {
+      "Your Name": "你的姓名"
+    },
+    "jsx": {
+      "Save": "保存",
+      "Example commit": "示例提交"
+    }
+  },
+  "ui/welcome/configure-git.tsx": {
+    "prop:aria-label": {
+      "Configure Git": "配置 Git"
+    },
+    "jsx": {
+      "Configure Git": "配置 Git",
+      "This is used to identify the commits you create. Anyone will be able to see this information if you publish commits.": "这些信息用于标识你创建的提交。发布提交后，任何人都能看到这些信息。",
+      "Cancel": "取消"
+    },
+    "copy": {
+      "Finish": "完成"
+    }
+  },
+  "ui/welcome/welcome.tsx": {
+    "copy": {
+      "Start": "开始",
+      "Unknown welcome step: {0}": "未知的欢迎页面步骤：{0}"
+    }
+  },
+  "ui/banners/banner.tsx": {
+    "prop:aria-label": {
+      "Dismiss this message": "关闭此消息"
+    }
+  },
+  "ui/banners/update-available.tsx": {
+    "jsx": {
+      "restart GitHub Desktop": "重启 GitHub Desktop",
+      "what's new": "新增功能",
+      "important updates": "重要更新",
+      "An optimized version of GitHub Desktop is available for your": "GitHub Desktop 已推出针对以下架构优化的版本：",
+      " machine and will be installed at the next launch or": "。将在下次启动时安装，也可选择",
+      "now.": "立即安装。",
+      "Exciting new features have been added": "新功能已上线",
+      ". See": "。查看",
+      " or": " 或",
+      "dismiss": "关闭提示",
+      "This version of GitHub Desktop is missing": "此版本的 GitHub Desktop 缺少",
+      ". Please": "。请",
+      "now to install pending updates.": "以立即安装待处理的更新。",
+      "An updated version of GitHub Desktop is available and will be installed at the next launch. See": "GitHub Desktop 有新版本，将在下次启动时安装。查看"
+    },
+    "copy": {
+      " with GitHub Desktop {0}": "，使用 GitHub Desktop {0}"
+    }
+  },
+  "ui/banners/merge-conflicts-banner.tsx": {
+    "jsx": {
+      "View conflicts": "查看冲突",
+      "Resolve conflicts and commit to merge into": "解决冲突并提交，以合并到"
+    }
+  },
+  "ui/banners/success-banner.tsx": {
+    "jsx": {
+      "Undo": "撤销"
+    }
+  },
+  "ui/banners/successful-merge.tsx": {
+    "jsx": {
+      "Successfully merged ": "已成功合并 ",
+      " into ": " 到 ",
+      "Successfully merged into ": "已成功合并到 "
+    }
+  },
+  "ui/banners/rebase-conflicts-banner.tsx": {
+    "jsx": {
+      "View conflicts": "查看冲突",
+      "Resolve conflicts to continue rebasing": "解决冲突以继续变基"
+    }
+  },
+  "ui/banners/successful-rebase.tsx": {
+    "jsx": {
+      "Successfully rebased ": "已成功变基 ",
+      " onto ": " 到 "
+    }
+  },
+  "ui/banners/branch-already-up-to-date-banner.tsx": {
+    "jsx": {
+      " is already up to date with ": " 已与以下分支同步：",
+      " is already up to date": " 已是最新状态"
+    }
+  },
+  "ui/banners/cherry-pick-conflicts-banner.tsx": {
+    "jsx": {
+      "View conflicts": "查看冲突",
+      "Resolve conflicts to continue cherry-picking onto": "解决冲突后，继续将提交选取到"
+    }
+  },
+  "ui/banners/cherry-pick-undone.tsx": {
+    "jsx": {
+      " from ": "，目标分支为 ",
+      "Cherry-pick undone. Successfully removed the ": "已撤销选取，移除了 ",
+      " copied ": " 个"
+    },
+    "copy": {
+      "commit": "提交",
+      "commits": "提交"
+    }
+  },
+  "ui/banners/open-thank-you-card.tsx": {
+    "jsx": {
+      "Open Your Card": "打开你的卡片",
+      "Throw It Away": "放弃",
+      "The Desktop team would like to thank you for your contributions.": "GitHub Desktop 团队感谢你的贡献。",
+      "or": "或"
+    }
+  },
+  "ui/banners/conflicts-found-banner.tsx": {
+    "jsx": {
+      "View conflicts": "查看冲突",
+      "Resolve conflicts to continue ": "解决冲突以继续 "
+    }
+  },
+  "ui/banners/os-version-no-longer-supported-banner.tsx": {
+    "jsx": {
+      "Support details": "支持详情",
+      "This operating system is no longer supported. Software updates have been disabled.": "此操作系统版本已不再受支持，软件更新已停用。"
+    }
+  },
+  "ui/preferences/accounts.tsx": {
+    "jsx": {
+      "Accounts": "账户",
+      "Sign in to GitHub.com or GitHub Enterprise to access your repositories.": "登录 GitHub.com 或 GitHub Enterprise 以访问你的仓库。",
+      "Add account": "添加账户",
+      "You are not signed in to any accounts.": "你尚未登录任何账户。"
+    },
+    "prop:ariaLabel": {
+      "Actions for @{0}": "@{0} 的账户操作"
+    },
+    "prop:tooltip": {
+      "Actions for @{0}": "@{0} 的账户操作"
+    },
+    "prop:label": {
+      "Manage repositories…": "管理仓库…",
+      "Sign out": "退出登录"
+    }
+  },
+  "ui/preferences/advanced.tsx": {
+    "jsx": {
+      "Help GitHub Desktop improve by submitting": "通过提交以下数据帮助改进 GitHub Desktop：",
+      "usage stats": "使用统计",
+      "Background updates": "后台更新",
+      "These icons indicate which repositories have local or remote changes, and require the periodic fetching of repositories that are not currently selected.": "这些图标表示哪些仓库存在本地或远程更改，需要定期获取未选中仓库的更新。",
+      "Turning this off will not stop the periodic fetching of your currently selected repository, but may improve overall app performance for users with many repositories.": "关闭此选项不会停止定期获取当前仓库的更新，但可能改善仓库较多时的应用性能。",
+      "Usage": "使用情况",
+      "Network and credentials": "网络与凭据",
+      "Use": "使用",
+      "for private repositories outside of GitHub.com. This feature is experimental and subject to change.": "管理 GitHub.com 以外的私有仓库凭据。此功能仍处于实验阶段，可能发生变化。"
+    },
+    "prop:label": {
+      "Show status icons in the repository list": "在仓库列表中显示状态图标",
+      "Use Git Credential Manager": "使用 Git Credential Manager",
+      "Use system OpenSSH (recommended)": "使用系统 OpenSSH（推荐）"
+    }
+  },
+  "ui/preferences/git.tsx": {
+    "prop:label": {
+      "Load Git hook environment variables from shell": "从终端加载 Git 钩子的环境变量",
+      "Shell to use when loading environment": "用于加载环境变量的终端",
+      "Cache Git hook environment variables": "缓存 Git 钩子的环境变量",
+      "Manage authorship for external applications": "管理外部应用的提交身份",
+      "Email": "邮箱",
+      "Name": "姓名"
+    },
+    "jsx": {
+      "When enabled, GitHub Desktop will attempt to load environment variables from your shell when executing Git hooks. This is useful if your Git hooks depend on environment variables set in your shell configuration files, a common practice for version managers such as nvm, rbenv, asdf, etc.": "开启后，执行 Git 钩子时会从终端加载环境变量。适用于依赖终端配置的钩子，例如使用 nvm、rbenv、asdf 等版本管理器的项目。",
+      "Cache hook environment variables to improve performance. Disable if your hooks rely on frequently changing environment variables.": "缓存钩子的环境变量以提高性能。如果钩子依赖经常变化的环境变量，请关闭此选项。",
+      "Author": "作者",
+      "Default branch": "默认分支",
+      "Hooks": "钩子",
+      "Default branch name for new repositories": "新仓库的默认分支名称",
+      "GitHub's default branch name is ": "GitHub 的默认分支名是 ",
+      ". You may want to change it due to different workflows, or because your integrations still require the historical default branch name of ": "。你可以根据工作流程调整此名称，或继续使用集成工具要求的旧默认分支名 ",
+      "These preferences will": "这些选项会",
+      "edit your global Git config file": "编辑全局 Git 配置文件",
+      "Commit name and email": "提交作者姓名和邮箱",
+      "Use these identities as Git defaults for repositories tracked by GitHub Desktop, including linked worktrees. Repository-specific Git settings still take precedence. When off, only GitHub Desktop uses these identities.": "将这些身份用作 GitHub Desktop 跟踪的仓库及其关联工作树的 Git 默认身份。仓库单独设置的 Git 配置仍优先。关闭后，只有 GitHub Desktop 使用这些身份。",
+      "Sign in to an account to configure its commit identity.": "请登录账户以配置提交身份。",
+      "Loading Git configuration...": "正在加载 Git 配置…",
+      "Global Git configuration": "全局 Git 配置",
+      "Done": "完成",
+      "Edit": "编辑",
+      "Signed out": "已退出登录",
+      "Needs a valid name and email": "需要有效的姓名和邮箱",
+      "No name": "未设置姓名",
+      "No email": "未设置邮箱",
+      "Custom": "自定义",
+      "From your profile": "来自个人资料"
+    },
+    "copy": {
+      "Use a separate identity for each account": "为每个账户单独设置提交身份",
+      "Commits use your Git name and email, including any repository-specific settings. Changes here update your global Git config, which other apps also use.": "提交使用你的 Git 姓名和邮箱，包括仓库的单独设置。此处的修改会更新全局 Git 配置，其他应用也会使用该配置。",
+      "Commits use the identity configured for the repository's assigned account. Unassigned repositories keep using Git configuration.": "提交使用为仓库指定的账户所配置的身份。未分配账户的仓库继续使用 Git 配置。",
+      "Use Git configuration": "使用 Git 配置"
+    },
+    "prop:ariaLabel": {
+      "Done editing global Git identity": "完成全局 Git 身份编辑",
+      "Edit global Git identity": "编辑全局 Git 身份",
+      "{0} @{1} on {2}": "{0} @{1}（{2}）"
+    },
+    "fragment": {
+      "Done editing": "完成编辑",
+      "Edit": "编辑"
+    }
+  },
+  "ui/preferences/appearance.tsx": {
+    "jsx": {
+      "Light": "浅色",
+      "Dark": "深色",
+      "System": "跟随系统",
+      "Loading system theme": "正在加载系统主题",
+      "Theme": "主题",
+      "Formatting": "格式",
+      "Miscellaneous": "其他",
+      "{0} (default)": "{0}（默认）"
+    },
+    "prop:label": {
+      "Date format": "日期格式",
+      "Time format": "时间格式",
+      "Number format": "数字格式",
+      "Prefer absolute dates over relative": "优先显示具体日期",
+      "Diff tab size": "差异视图制表符宽度",
+      "Always show worktree list": "始终显示工作树列表"
+    }
+  },
+  "ui/preferences/custom-integration-form.tsx": {
+    "prop:label": {
+      "Path": "路径",
+      "Arguments": "参数"
+    },
+    "prop:placeholder": {
+      "Path to executable": "可执行文件路径",
+      "Command line arguments": "命令行参数"
+    },
+    "jsx": {
+      "Choose…": "选择…"
+    },
+    "copy": {
+      "This path does not appear to be a valid executable.": "此路径不是有效的可执行文件。",
+      "These arguments are not valid.": "这些参数无效。",
+      "Arguments must include the target path placeholder ({0}).": "参数必须包含目标路径占位符（{0}）."
+    }
+  },
+  "ui/preferences/integrations.tsx": {
+    "prop:aria-label": {
+      "External editor": "外部编辑器",
+      "Shell": "终端"
+    },
+    "jsx": {
+      "Configure custom editor…": "配置自定义编辑器…",
+      "Configure custom shell…": "配置自定义终端…",
+      "Experience agent-driven development built natively on GitHub.": "体验 GitHub 原生的智能体开发方式。",
+      "Learn more about GitHub Copilot": "了解 GitHub Copilot",
+      "Choose…": "选择…",
+      "External editor": "外部编辑器",
+      "Shell": "终端",
+      "No other editors found.": "未找到其他编辑器。",
+      "Install ": "安装 "
+    },
+    "prop:title": {
+      "Choose GitHub Copilot": "选择 GitHub Copilot"
+    },
+    "prop:label": {
+      "App location": "应用位置"
+    },
+    "prop:placeholder": {
+      "path to github.exe": "github.exe 的路径"
+    }
+  },
+  "ui/preferences/prompts.tsx": {
+    "copy": {
+      "Ask me where I want the changes to go": "询问如何处理更改",
+      "Always bring my changes to my new branch": "始终将更改带到新分支",
+      "Always stash and leave my changes on the current branch": "始终将更改暂存在当前分支",
+      "Unknown uncommitted changes strategy: {0}": "未知的未提交更改处理方式：{0}"
+    },
+    "jsx": {
+      "If I have changes and I switch branches...": "切换分支时，如果存在未提交的更改…",
+      "Show a confirmation dialog before...": "在以下操作前显示确认对话框…",
+      "Commit Length": "提交信息长度"
+    },
+    "prop:label": {
+      "Committing changes hidden by filter": "提交被筛选隐藏的更改",
+      "Removing repositories": "移除仓库",
+      "Discarding changes": "放弃更改",
+      "Discarding changes permanently": "永久放弃更改",
+      "Discarding stash": "放弃暂存内容",
+      "Checking out a commit": "检出提交",
+      "Force pushing": "强制推送",
+      "Undo commit": "撤销提交",
+      "Overriding commit message with generated message": "用生成的信息覆盖提交信息",
+      "Removing worktrees": "移除工作树",
+      "Show commit length warning": "显示提交信息长度警告"
+    }
+  },
+  "ui/preferences/notifications.tsx": {
+    "jsx": {
+      "Notifications": "通知",
+      "Allows the display of notifications when high-signal events take place in the current repository.": "当前仓库发生重要事件时显示通知。",
+      "You need to": "你需要",
+      "grant permission": "授予权限",
+      "to display these notifications from GitHub Desktop.": "才能显示 GitHub Desktop 的通知。",
+      " GitHub Desktop has no permission to display notifications. Please, enable them in the": " GitHub Desktop 没有显示通知的权限，请在以下位置启用：",
+      "Notifications Settings": "通知设置",
+      "Make sure notifications are ": "请确保已",
+      " for GitHub Desktop in the": " GitHub Desktop 通知，设置入口："
+    },
+    "prop:label": {
+      "Enable notifications": "启用通知"
+    },
+    "copy": {
+      "properly configured": "正确配置",
+      "enabled": "启用"
+    }
+  },
+  "ui/preferences/accessibility.tsx": {
+    "jsx": {
+      "Accessibility": "无障碍",
+      "When enabled, GitHub Desktop will underline links in commit messages, comments, and other text fields. This can help make links easier to distinguish. ": "启用后，GitHub Desktop 会为提交信息、评论和其他文本中的链接添加下划线，让链接更容易辨认。",
+      "When enabled, check marks will be displayed along side the line numbers and groups of line numbers in the diff when committing. When disabled, the line number controls will be less prominent.": "开启后，提交时会在差异视图的行号旁显示勾选标记。关闭后，行号控件会更简洁。",
+      "This is an example link": "这是一个示例链接"
+    },
+    "prop:label": {
+      "Underline links": "为链接添加下划线",
+      "Show check marks in the diff": "在差异视图中显示勾选标记"
+    }
+  },
+  "ui/lib/popover-dropdown.tsx": {
+    "prop:aria-label": {
+      "Close": "关闭"
+    }
+  },
+  "ui/lib/copilot-model-picker.tsx": {
+    "copy": {
+      "Use of credits: {0}": "点数用量：{0}",
+      "{0} (default)": "{0}（默认）",
+      "Choose a model": "选择模型",
+      "Filter models": "筛选模型",
+      "{0} model. {1}": "{0} 模型。{1}",
+      "1 level": "1 个级别",
+      "{0} levels": "{0} 个级别"
+    },
+    "jsx": {
+      "No models found.": "未找到模型。",
+      "Configure custom providers…": "配置自定义提供商…"
+    }
+  },
+  "ui/preferences/copilot-model-selection-info.tsx": {
+    "jsx": {
+      "Unavailable": "不可用",
+      "AI credits per ": "AI 点数计费单位：每 ",
+      " tokens": " 个令牌"
+    },
+    "copy": {
+      "Context": "上下文",
+      "Reasoning": "推理",
+      "Input": "输入",
+      "Cached input": "缓存输入",
+      "Output": "输出"
+    },
+    "prop:ariaLabel": {
+      "Show Copilot model credit costs": "显示 Copilot 模型点数费用"
+    },
+    "prop:tooltip": {
+      "Show credit costs": "显示点数费用"
+    }
+  },
+  "ui/preferences/snapshot-card.tsx": {
+    "copy": {
+      "Chat messages": "聊天消息",
+      "Code completions": "代码补全",
+      "Premium requests": "高级请求",
+      "Session limits": "会话限制",
+      "Weekly limits": "每周限制",
+      "AI credits": "AI 点数",
+      "No usage limit": "无使用限制",
+      "{0} / {1} AI credits used": "{0} / {1} AI 点数已使用",
+      "{0} / {1} {2} used": "{0} / {1} {2} 已使用",
+      "resets in {0} {1}": "重置倒计时：{0} {1}"
+    },
+    "prop:aria-label": {
+      "No usage limit": "无使用限制",
+      "{0}% quota used": "{0}% 配额已使用"
+    },
+    "jsx": {
+      "(resets monthly)": "（每月重置）",
+      "Configure…": "配置…",
+      "Loading Copilot usage…": "正在加载 Copilot 使用情况…",
+      "No Copilot usage data available yet.": "暂无 Copilot 使用数据。"
+    }
+  },
+  "ui/preferences/copilot-user-settings.tsx": {
+    "jsx": {
+      "Loading available models…": "正在加载可用模型…",
+      "Tailor how Copilot behaves by using": "使用以下功能自定义 Copilot 的行为：",
+      "custom instructions": "自定义指令",
+      "Learn more about generating commit messages.": "了解提交信息生成。",
+      "Model changes apply to future conflict resolutions.": "模型更改将用于后续的冲突解决。",
+      "No Copilot models available.": "没有可用的 Copilot 模型。"
+    },
+    "copy": {
+      "Commit message generation": "提交信息生成",
+      "Assisted commits": "辅助提交",
+      "Conflict resolution": "冲突解决"
+    },
+    "prop:label": {
+      "Always use Copilot when conflicts are detected": "检测到冲突时始终使用 Copilot"
+    },
+    "dialog-error": {
+      "No models available": "没有可用的模型"
+    }
+  },
+  "ui/preferences/copilot.tsx": {
+    "copy": {
+      "Sign in to an account with a Copilot license to configure Copilot settings.": "请登录具有 Copilot 许可的账户以配置 Copilot。",
+      "Sign In": "登录",
+      "Copilot features in GitHub Desktop require a GitHub Copilot license.": "GitHub Desktop 中的 Copilot 功能需要 GitHub Copilot 许可。",
+      "View Copilot plans": "查看 Copilot 方案",
+      "A Copilot license is available for your account, but \"Copilot in GitHub Desktop\" is disabled in your Copilot feature settings.": "你的账户拥有 Copilot 许可，但 Copilot 功能设置中未启用“GitHub Desktop 中的 Copilot”。",
+      "Open Copilot feature settings": "打开 Copilot 功能设置"
+    },
+    "jsx": {
+      "Checking Copilot access…": "正在检查 Copilot 访问权限…"
+    }
+  },
+  "ui/preferences/preferences.tsx": {
+    "prop:title": {
+      "Options": "设置"
+    },
+    "jsx": {
+      "Accounts": "账户",
+      "Integrations": "集成",
+      "Appearance": "外观",
+      "Notifications": "通知",
+      "Prompts": "确认提示",
+      "Advanced": "高级",
+      "Accessibility": "无障碍"
+    },
+    "copy": {
+      "Save": "保存",
+      "Choose the GitHub Copilot executable (github.exe).": "请选择 GitHub Copilot 可执行文件（github.exe）。",
+      "Unknown tab type: {0}": "未知选项卡类型：{0}",
+      "Unknown tab index: {0}": "未知选项卡索引：{0}"
+    }
+  },
+  "ui/preferences/copilot-settings-dialog.tsx": {
+    "prop:title": {
+      "Copilot settings": "Copilot 设置"
+    },
+    "copy": {
+      "Done": "完成"
+    }
+  },
+  "ui/preferences/copilot-custom-providers-dialog.tsx": {
+    "prop:title": {
+      "Custom providers": "自定义提供商"
+    },
+    "jsx": {
+      "Add provider…": "添加提供商…",
+      "Add a custom provider to use your own API keys with OpenAI-compatible endpoints, Azure, Anthropic, or local providers like Ollama.": "添加自定义提供商，使用你自己的 API 密钥连接兼容 OpenAI 的服务、Azure、Anthropic 或 Ollama 等本地服务。",
+      "Local": "本地"
+    },
+    "copy": {
+      "Done": "完成",
+      "1 model": "1 个模型",
+      "{0} models": "{0} 个模型",
+      "OpenAI-compatible": "兼容 OpenAI"
+    },
+    "prop:ariaLabel": {
+      "Edit {0}": "编辑 {0}",
+      "Remove {0}": "移除 {0}"
+    }
+  },
+  "ui/copilot/edit-byok-provider-dialog.tsx": {
+    "copy": {
+      "Untitled model": "未命名模型",
+      "Reasoning: {0}": "推理强度：{0}",
+      "Edit custom provider": "编辑自定义提供商",
+      "Add custom provider": "添加自定义提供商",
+      "Save": "保存",
+      "Add": "添加",
+      "Please enter a name.": "请输入名称。",
+      "Please enter a base URL.": "请输入基础 URL。",
+      "Base URL must be an https URL, or an http URL pointing at the local machine.": "基础 URL 必须使用 HTTPS，或使用指向本机的 HTTP 地址。",
+      "Please add at least one model.": "请至少添加一个模型。",
+      "Duplicate model ID '{0}'.": "模型 ID 重复：“{0}'.",
+      "Please enter a bearer token.": "请输入 Bearer 令牌。",
+      "Please enter an API key.": "请输入 API 密钥。",
+      "Request timeout must be a positive number of seconds.": "请求超时必须是正数，单位为秒。"
+    },
+    "prop:ariaLabel": {
+      "Edit {0}": "编辑 {0}",
+      "Remove {0}": "移除 {0}"
+    },
+    "jsx": {
+      "Provider": "提供商",
+      "OpenAI / OpenAI-compatible": "OpenAI / 兼容 OpenAI",
+      "Chat completions (default)": "Chat Completions（默认）",
+      "Responses (GPT-5 series)": "Responses（GPT-5 系列）",
+      "API key": "API 密钥",
+      "Bearer token": "Bearer 令牌",
+      "None": "无",
+      "No credentials will be sent with requests to this provider.": "向此提供商发送请求时不会附带凭据。",
+      "Models": "模型",
+      "Tell Desktop which models this provider offers. Each one will appear in the model picker for Copilot features.": "配置此提供商提供的模型。每个模型都会显示在 Copilot 功能的模型选择器中。",
+      "No models yet. Add at least one to use this provider.": "尚无模型。请至少添加一个模型以使用此提供商。",
+      "Add model…": "添加模型…"
+    },
+    "prop:label": {
+      "Name": "名称",
+      "Type": "类型",
+      "Base URL": "基础 URL",
+      "API format": "API 格式",
+      "Azure API version": "Azure API 版本",
+      "Request timeout (seconds)": "请求超时（秒）",
+      "Authentication": "身份验证",
+      "Bearer token": "Bearer 令牌",
+      "API key": "API 密钥"
+    },
+    "prop:placeholder": {
+      "My provider": "我的提供商",
+      "(unchanged)": "（保持不变）"
+    }
+  },
+  "ui/copilot/edit-byok-model-dialog.tsx": {
+    "copy": {
+      "Edit model": "编辑模型",
+      "Add model": "添加模型",
+      "Save": "保存",
+      "Add": "添加",
+      "Please enter a model identifier.": "请输入模型标识符。",
+      "Another model with the identifier '{0}' already exists.": "已存在标识符为“{0}”的模型。"
+    },
+    "prop:label": {
+      "Display name": "显示名称",
+      "Model identifier": "模型标识符",
+      "Reasoning effort": "推理强度"
+    },
+    "jsx": {
+      "The friendly name shown in the Copilot model picker.": "在 Copilot 模型选择器中显示的名称。",
+      "Default (provider's choice)": "默认（由提供商决定）",
+      "Default": "默认",
+      "The exact name your provider expects (e.g. ": "请输入提供商要求的确切模型名称（例如 ",
+      "Reasoning models (o1, o3, GPT-5 reasoning variants, etc.) think before responding. Higher levels are slower but produce better answers on complex tasks. Leave on ": "推理模型（如 o1、o3 和 GPT-5 推理系列）会在回答前进行推理。推理级别越高，响应越慢，但复杂任务的回答质量通常越好。保留",
+      " for non-reasoning models or to let the provider pick.": "，适用于非推理模型，或让提供商自行选择。"
+    }
+  },
+  "ui/copilot/confirm-delete-byok-provider-dialog.tsx": {
+    "prop:title": {
+      "Remove custom provider": "移除自定义提供商"
+    },
+    "copy": {
+      "Remove": "移除",
+      "Its API key will also be removed from your keychain.": "其 API 密钥也将从系统钥匙串中移除。",
+      "Its bearer token will also be removed from your keychain.": "其 Bearer 令牌也将从系统钥匙串中移除。",
+      "Any models you have configured for it will no longer be available.": "为此提供商配置的模型将不再可用。"
+    },
+    "jsx": {
+      "Are you sure you want to remove the custom provider": "确定要移除自定义提供商"
+    }
+  },
+  "ui/open-with-external-editor/open-with-external-editor.tsx": {
+    "prop:label": {
+      "Select an editor": "选择编辑器"
+    },
+    "jsx": {
+      "Configure custom editor…": "配置自定义编辑器…"
+    },
+    "prop:title": {
+      "Open with…": "打开方式…"
+    },
+    "copy": {
+      "Open": "打开"
+    }
+  },
+  "ui/account-picker.tsx": {
+    "jsx": {
+      "Choose an account…": "选择账户…"
+    },
+    "copy": {
+      "Choose an account": "选择账户",
+      "No account": "不使用账户"
+    },
+    "prop:label": {
+      "Account": "账户"
+    }
+  },
+  "ui/repository-account/repository-account-dialog.tsx": {
+    "jsx": {
+      " is assigned to @": " 已关联账户 @",
+      " on ": " 所在的服务器为 ",
+      ". Sign in to continue using this account.": "。请登录以继续使用此账户。",
+      "Choose another account": "选择其他账户",
+      "Choose the account to use for GitHub API requests and HTTPS authentication for ": "请选择用于 GitHub API 请求和 HTTPS 身份验证的账户。仓库 ",
+      ". This does not change your Git author name or email.": "。此设置不会更改 Git 提交作者的姓名或邮箱。"
+    },
+    "prop:title": {
+      "Repository account": "仓库账户"
+    },
+    "copy": {
+      "Sign in": "登录",
+      "Use account": "使用此账户"
+    }
+  },
+  "ui/repository-account/confirm-account-sign-out.tsx": {
+    "prop:title": {
+      "Sign out of @{0}?": "是否退出账户 @{0}?"
+    },
+    "jsx": {
+      "repository is": "个仓库",
+      "repositories are": "个仓库",
+      "assigned to @": "已关联账户 @",
+      " on ": " 所在的服务器为 ",
+      "Keep these assignments to use this account when you sign in again, or clear them to choose an account the next time you use these repositories.": "保留关联，下次登录时即可继续使用此账户。清除关联后，下次使用这些仓库时可以重新选择账户。"
+    },
+    "prop:label": {
+      "Clear repository account assignments": "清除仓库的账户关联"
+    },
+    "copy": {
+      "Sign out": "退出登录"
+    }
+  },
+  "ui/app-error.tsx": {
+    "jsx": {
+      "Files that exceed the limit": "超过限制的文件",
+      "See": "请参阅",
+      "for more information on managing large files on GitHub": "，了解如何在 GitHub 上管理大文件",
+      "Would you like to retry cloning ": "是否重试克隆 "
+    },
+    "copy": {
+      "File size limit exceeded": "超出文件大小限制",
+      "Clone failed": "克隆失败",
+      "Commit failed": "提交失败",
+      "Error": "错误",
+      "Retry push": "重新推送",
+      "Retry clone": "重试克隆",
+      "Close": "关闭",
+      "Failed to push": "推送失败",
+      "Failed creating repository": "创建仓库失败"
+    },
+    "prop:cancelButtonText": {
+      "Close": "关闭",
+      "Open options": "打开设置"
+    }
+  },
+  "ui/missing-repository.tsx": {
+    "jsx": {
+      "Trust repository": "信任仓库",
+      "Locate…": "定位…",
+      "Clone Again": "重新克隆",
+      "Remove": "移除",
+      "If you trust the owner of the directory you can add an exception for this directory in order to continue.": "如果你信任此目录的所有者，可以将其添加为例外以继续。",
+      " is potentially unsafe": " 可能不安全",
+      "The Git repository at ": "位于 ",
+      " appears to be owned by another user on your machine. Adding untrusted repositories may automatically execute files in the repository.": " 的 Git 仓库似乎属于本机的其他用户。添加不受信任的仓库可能会自动执行仓库中的文件。",
+      "Can't find \"": "找不到“",
+      "It was last seen at": "上次所在位置为",
+      "Check again.": "重新检查。"
+    }
+  },
+  "ui/add-repository/add-existing-repository.tsx": {
+    "copy": {
+      "This directory appears to be a bare repository. Bare repositories are not currently supported.": "此目录似乎是裸仓库，目前不支持裸仓库。",
+      "The Git repository appears to be owned by another user on your machine.\n      Adding untrusted repositories may automatically execute files in the repository.\n      If you trust the owner of the directory you can add an exception for this directory in order to continue.": "此 Git 仓库似乎属于本机的其他用户。添加不受信任的仓库可能会自动执行其中的文件。如果你信任目录所有者，可以将其添加为例外以继续。",
+      "This directory does not appear to be a Git repository. Would you like to create a repository here instead?": "此目录不是 Git 仓库。是否在此创建仓库？",
+      "Add repository": "添加仓库"
+    },
+    "jsx": {
+      "This directory does not appear to be a Git repository.": "此目录不是 Git 仓库。",
+      "create a repository": "创建仓库",
+      "Choose…": "选择…",
+      "The Git repository": "Git 仓库",
+      " at ": " 位于 ",
+      "appears to be owned by another user on your machine. Adding untrusted repositories may automatically execute files in the repository.": "，似乎属于本机的其他用户。添加不受信任的仓库可能会自动执行仓库中的文件。",
+      "If you trust the owner of the directory you can": "如果你信任此目录的所有者，可以",
+      "add an exception for this directory": "将此目录添加为例外",
+      "in order to continue.": "以继续。",
+      "Would you like to": "是否改为",
+      "here instead?": "到此处？"
+    },
+    "prop:title": {
+      "Add local repository": "添加本地仓库"
+    },
+    "prop:label": {
+      "Local path": "本地路径"
+    },
+    "prop:placeholder": {
+      "repository path": "仓库路径"
+    }
+  },
+  "ui/lib/repository-path.tsx": {
+    "copy": {
+      "Will be created as {0}. Invalid characters have been replaced by hyphens.": "将创建为 {0}。无效字符已替换为连字符。"
+    },
+    "jsx": {
+      "Will be created as ": "将创建为 ",
+      "Invalid characters have been replaced by hyphens.": "无效字符已替换为连字符。",
+      "Choose…": "选择…"
+    },
+    "prop:label": {
+      "Name": "名称",
+      "Local path": "本地路径"
+    },
+    "prop:placeholder": {
+      "name": "名称",
+      "path": "路径"
+    }
+  },
+  "ui/add-repository/create-repository.tsx": {
+    "copy": {
+      "None": "无",
+      "The directory {0} appears to be a Git repository. Would you like to add this repository instead?": "此目录 {0} 似乎是 Git 仓库。是否添加此仓库？",
+      "The directory {0} appears to be a subfolder Git repository. Did you know about submodules?": "此目录 {0} 似乎是子目录中的 Git 仓库。你可以了解子模块的用法。",
+      "This directory contains a README.md file already. Checking\r\n          this box will result in the existing file being overwritten.": "此目录已有 README.md 文件。勾选此项将覆盖现有文件。",
+      "repository name": "仓库名称",
+      "repository path": "仓库路径",
+      "Create repository": "创建仓库"
+    },
+    "prop:label": {
+      "Git ignore": "Git 忽略规则",
+      "License": "许可证",
+      "Description": "描述",
+      "Initialize this repository with a README": "使用 README 初始化仓库"
+    },
+    "jsx": {
+      "Directory could not be created at this path. You may not have permissions to create a directory here.": "无法在此路径创建目录。你可能没有创建目录的权限。",
+      "The directory ": "此目录 ",
+      "add this repository": "添加此仓库",
+      "Learn about submodules.": "了解子模块。",
+      "Finish or cancel the assisted commit run before creating a repository in this directory.": "请先完成或取消辅助提交任务，再在此目录中创建仓库。",
+      "appears to be a Git repository. Would you like to": "似乎是一个 Git 仓库。是否改为",
+      "instead?": "？",
+      "appears to be a subfolder of Git repository.": "似乎是 Git 仓库的子文件夹。",
+      "This directory contains a ": "该目录已包含 ",
+      " file already. Checking this box will result in the existing file being overwritten.": " 文件。勾选此项会覆盖现有文件。",
+      "The repository will be created at ": "仓库将创建在 "
+    },
+    "prop:title": {
+      "Create a new repository": "创建新仓库"
+    }
+  },
+  "ui/clone-repository/clone-generic-repository.tsx": {
+    "prop:placeholder": {
+      "URL or username/repository": "URL 或 用户名/仓库",
+      "repository path": "仓库路径"
+    },
+    "jsx": {
+      "Repository URL or GitHub username and repository": "仓库 URL 或 GitHub 用户名和仓库名称",
+      "Choose…": "选择…"
+    },
+    "prop:label": {
+      "Local path": "本地路径"
+    }
+  },
+  "ui/clone-repository/cloneable-repository-filter-list.tsx": {
+    "copy": {
+      "Filter your repositories": "筛选你的仓库",
+      "Your repositories": "你的仓库",
+      "Refresh the list of repositories": "刷新仓库列表"
+    },
+    "jsx": {
+      "Archived": "已归档",
+      "Refresh this list": "刷新列表",
+      "Loading repositories from {0}…": "正在加载以下来源的仓库：{0}…",
+      "Sorry, I can't find any repository matching": "找不到匹配以下条件的仓库：",
+      "Looks like there are no repositories for": "未找到以下账户的仓库：",
+      " on ": "，平台为 ",
+      "if you've created a repository recently.": "（如果你刚创建了仓库）。"
+    }
+  },
+  "ui/clone-repository/clone-github-repository.tsx": {
+    "prop:label": {
+      "Local path": "本地路径"
+    },
+    "prop:placeholder": {
+      "repository path": "仓库路径"
+    },
+    "jsx": {
+      "Choose…": "选择…"
+    }
+  },
+  "ui/clone-repository/clone-repository.tsx": {
+    "prop:title": {
+      "Clone a repository": "克隆仓库"
+    },
+    "copy": {
+      "Clone": "克隆",
+      "Sign in": "登录",
+      "Select": "选择",
+      "Clone As:": "克隆为：",
+      "Unknown tab: {0}": "未知选项卡：{0}"
+    },
+    "jsx": {
+      "Sign in to your GitHub.com account to access your repositories.": "登录 GitHub.com 账户以访问你的仓库。",
+      "Sign in to GitHub Enterprise": "登录 GitHub Enterprise"
+    },
+    "dialog-error": {
+      "Unable to read path on disk. Please check the path and try again.": "无法读取磁盘上的路径。请检查路径后重试。",
+      "Finish or cancel the assisted commit run before cloning into this directory.": "克隆到此目录前，请先完成或取消辅助提交。",
+      "This folder contains files. Git can only clone to empty folders.": "此文件夹包含文件。Git 只能克隆到空文件夹。",
+      "There is already a file with this name. Git can only clone to a folder.": "已存在同名文件。Git 只能克隆到文件夹。",
+      "Directory could not be created at this path.": "无法在此路径创建目录。",
+      "We couldn't find that repository. Check that you are logged in, the network is accessible, and the URL or repository alias are spelled correctly.": "找不到仓库。请确认你已登录、网络可用，并检查网址或仓库别名是否拼写正确。"
+    }
+  },
+  "ui/create-branch/create-branch-dialog.tsx": {
+    "jsx": {
+      "Your current branch is unborn (does not contain any commits). Creating a new branch will rename the current branch.": "当前分支还没有提交。创建新分支将重命名当前分支。",
+      "fork behavior settings": "Fork 仓库行为设置",
+      "default branch": "默认分支",
+      "Your new branch will be based on the commit '": "新分支将基于仓库中的提交“",
+      ") from your repository.": "）创建。",
+      "You do not currently have any branch checked out (your HEAD reference is detached). As such your new branch will be based on your currently checked out commit (": "当前未检出任何分支（HEAD 处于分离状态）。新分支将基于当前检出的提交（",
+      "Your new branch will be based on your currently checked out branch (": "新分支将基于当前检出的分支（",
+      " is the ": " 是此仓库的",
+      " for your repository.": "。",
+      "Your new branch will be based on": "新分支将基于",
+      "Your default branch source is determined by your": "默认分支来源由以下设置决定：",
+      " as determined by your": "，依据为"
+    },
+    "prop:label": {
+      "Name": "名称",
+      "Create branch based on…": "基于以下分支创建…"
+    },
+    "copy": {
+      "Create a branch": "创建分支",
+      "Create branch": "创建分支",
+      "Unknown tip kind {0}": "未知分支顶端类型 {0}"
+    },
+    "prop:description": {
+      "The default branch in your repository. Pick this to start on something new that's not dependent on your current branch.": "仓库的默认分支。选择此项可开始不依赖当前分支的新工作。",
+      "The currently checked out branch. Pick this if you need to build on work done on this branch.": "当前检出的分支。选择此项可在此分支已有工作的基础上继续。",
+      "The default branch of the upstream repository. Pick this to start on something new that's not dependent on your current branch.": "上游仓库的默认分支。选择此项可开始不依赖当前分支的新工作。"
+    },
+    "dialog-error": {
+      "A branch named {0} already exists.": "分支 {0} 已存在。",
+      "Could not determine the default branch.": "无法确定默认分支。"
+    }
+  },
+  "ui/lib/branch-name-warnings.tsx": {
+    "jsx": {
+      "A branch named ": "名为 ",
+      "This branch is tracking ": "此分支正在跟踪 ",
+      " and renaming this branch will not change the branch name on the remote.": "，重命名此分支不会更改远程分支的名称。",
+      " already exists on the remote.": " 已存在于远程仓库中。"
+    }
+  },
+  "ui/sign-in/sign-in.tsx": {
+    "jsx": {
+      "Your browser will redirect you back to GitHub Desktop once you've signed in. If your browser asks for your permission to launch GitHub Desktop, please allow it.": "登录后，浏览器会返回 GitHub Desktop。如浏览器请求启动 GitHub Desktop，请允许。",
+      "Sign in as ": "请使用账户 ",
+      " on": " 登录",
+      " to continue.": " 以继续。"
+    },
+    "copy": {
+      "Continue": "继续",
+      "Continue with browser": "通过浏览器继续",
+      "Sign in using your browser": "使用浏览器登录",
+      "Sign in": "登录",
+      "Unknown sign in step {0}": "未知登录步骤 {0}"
+    },
+    "prop:label": {
+      "Enterprise address": "企业版地址"
+    }
+  },
+  "ui/install-git/install.tsx": {
+    "prop:title": {
+      "Unable to locate Git": "无法找到 Git"
+    },
+    "jsx": {
+      "command prompt": "命令提示符",
+      "To help you get Git installed and configured for your operating system, we have some external resources available.": "你可以参考相关外部资料，为当前操作系统安装并配置 Git。",
+      "We were unable to locate Git on your system. This means you won't be able to execute any Git commands in the": "在系统中找不到 Git，因此无法运行任何 Git 命令。请检查"
+    },
+    "copy": {
+      "Open without Git": "不安装 Git，直接打开"
+    },
+    "prop:cancelButtonText": {
+      "Install Git": "安装 Git"
+    }
+  },
+  "ui/editor/editor-error.tsx": {
+    "copy": {
+      "Close": "关闭"
+    },
+    "prop:cancelButtonText": {
+      "Open options": "打开设置",
+      "Download {0}": "下载 {0}"
+    },
+    "prop:title": {
+      "Unable to open external editor": "无法打开外部编辑器"
+    }
+  },
+  "ui/copilot-app/copilot-app-not-found-dialog.tsx": {
+    "jsx": {
+      "Couldn't find the GitHub Copilot App on your machine. Experience agent-driven development built natively on GitHub by": "未在本机找到 GitHub Copilot 应用。想体验 GitHub 原生的智能体开发方式，你可以",
+      "downloading GitHub Copilot": "下载 GitHub Copilot",
+      "Already installed it? Let us know where in": "如果已经安装，请在以下位置指定应用路径：",
+      "Preferences": "选项"
+    }
+  },
+  "ui/about/about.tsx": {
+    "jsx": {
+      "Quit and Install Update": "退出并安装更新",
+      "The application is currently running in development and will not receive any updates.": "当前运行的是开发版本，不会接收更新。",
+      "You have the latest version (last checked": "当前已是最新版本（上次检查于",
+      "This operating system is no longer supported. Software updates have been disabled.": "此操作系统已不再受支持，软件更新已禁用。",
+      "Supported operating systems": "支持的操作系统",
+      "Couldn't determine the last time an update check was performed. You may be running an old version. Please try manually checking for updates and contact GitHub Support if the problem persists": "无法确定上次检查更新的时间。你可能正在使用旧版本。请手动检查更新；如果问题仍然存在，请联系 GitHub 支持。",
+      "Looking for the latest features?": "想体验最新功能？",
+      "Check out the": "欢迎体验",
+      "Beta Channel": "测试版通道",
+      "release notes": "发行说明",
+      "About ": "关于 ",
+      "Terms and Conditions": "条款与条件",
+      "License and Open Source Notices": "许可证与开源声明",
+      "Responsible use of Copilot in GitHub Desktop": "负责任地使用 GitHub Desktop 中的 Copilot"
+    },
+    "copy": {
+      "Check for Updates": "检查更新",
+      "Version {0}": "版本 {0}",
+      "Unknown update status {0}": "未知更新状态 {0}"
+    },
+    "prop:message": {
+      "Checking for updates…": "正在检查更新…",
+      "Downloading update…": "正在下载更新…",
+      "You have the latest version (last checked {0})": "当前已是最新版本（上次检查于 {0}）",
+      "An update has been downloaded and is ready to be installed.": "更新已下载，可以安装。"
+    }
+  },
+  "ui/publish-repository/publish-repository.tsx": {
+    "jsx": {
+      "None": "无",
+      "Will be created as ": "将创建为 ",
+      "Keep this code private": "将此仓库设为私有"
+    },
+    "prop:label": {
+      "Organization": "组织",
+      "Name": "名称",
+      "Description": "描述"
+    }
+  },
+  "ui/publish-repository/publish.tsx": {
+    "prop:title": {
+      "Publish repository": "发布仓库"
+    },
+    "copy": {
+      "Sign in": "登录",
+      "Publish repository": "发布仓库"
+    },
+    "jsx": {
+      "Sign in to your GitHub.com account to publish your repository.": "请登录 GitHub.com 账户以发布仓库。",
+      "Sign in to GitHub Enterprise": "登录 GitHub Enterprise"
+    }
+  },
+  "ui/acknowledgements/acknowledgements.tsx": {
+    "copy": {
+      "Unknown license": "未知许可证",
+      "License: {0}": "许可证：{0}"
+    },
+    "prop:title": {
+      "License and Open Source Notices": "许可证与开源声明"
+    },
+    "jsx": {
+      "GitHub Desktop also distributes these libraries:": "GitHub Desktop 还包含以下库：",
+      " is an open source project published under the MIT License. You can view the source code and contribute to this project on": " 是一个根据 MIT 许可证发布的开源项目。你可以查看源码并参与贡献，项目托管于 "
+    }
+  },
+  "ui/untrusted-certificate/untrusted-certificate.tsx": {
+    "prop:title": {
+      "Untrusted server": "不受信任的服务器"
+    },
+    "jsx": {
+      "This may indicate attackers are trying to steal your data.": "这可能意味着攻击者正试图窃取你的数据。",
+      "In some cases, this may be expected. For example:": "在某些情况下，这可能符合预期。例如：",
+      "If this is a GitHub Enterprise trial.": "这是 GitHub Enterprise 试用环境。",
+      "If your GitHub Enterprise instance is run on an unusual top-level domain.": "GitHub Enterprise 使用不常见的顶级域名。",
+      "If you are unsure of what to do, cancel and contact your system administrator.": "如果不确定如何处理，请取消并联系系统管理员。",
+      "GitHub Desktop cannot verify the identity of ": "GitHub Desktop 无法验证以下服务器的身份：",
+      ". The certificate (": "。证书（",
+      ") is invalid or untrusted.": "）无效或不受信任。"
+    },
+    "copy": {
+      "Add certificate": "添加证书"
+    }
+  },
+  "ui/no-repositories/no-repositories-view.tsx": {
+    "prop:aria-label": {
+      "Let's get started!": "开始使用吧！"
+    },
+    "jsx": {
+      "Let's get started!": "开始使用吧！",
+      "Add a repository to GitHub Desktop to start collaborating": "将仓库添加到 GitHub Desktop，开始协作",
+      "Clone": "克隆",
+      "ProTip!": "提示！",
+      " You can drag & drop an existing repository folder here to add it to Desktop": " 将现有仓库文件夹拖到此处，即可将其添加到 GitHub Desktop。"
+    },
+    "copy": {
+      "Return to in progress tutorial": "继续未完成的教程",
+      "Create a tutorial repository…": "创建教程仓库…",
+      "Clone a repository from the Internet…": "从互联网克隆仓库…",
+      "Create a New Repository on your local drive…": "在本地磁盘创建新仓库…",
+      "Add an Existing Repository from your local drive…": "从本地磁盘添加现有仓库…"
+    }
+  },
+  "ui/remove-repository/confirm-remove-repository.tsx": {
+    "prop:title": {
+      "Remove repository": "移除仓库"
+    },
+    "jsx": {
+      "The repository will be removed from GitHub Desktop:": "以下仓库将从 GitHub Desktop 中移除：",
+      "Are you sure you want to remove the repository \"": "确定要从 GitHub Desktop 移除仓库“",
+      "\" from GitHub Desktop?": "”吗？"
+    },
+    "prop:label": {
+      "Also move this repository to ": "同时将此仓库移动到 "
+    },
+    "copy": {
+      "Remove": "移除"
+    }
+  },
+  "ui/cli-installed/cli-installed.tsx": {
+    "prop:title": {
+      "Command line tool installed": "命令行工具已安装"
+    },
+    "prop:buttonText": {
+      "Ok": "确定"
+    },
+    "jsx": {
+      "The command line tool has been installed at": "命令行工具已安装到"
+    }
+  },
+  "ui/lib/password-text-box.tsx": {
+    "prop:ariaLabel": {
+      "Toggle password visibility": "切换密码可见性"
+    },
+    "prop:tooltip": {
+      "Toggle password visibility": "切换密码可见性"
+    }
+  },
+  "ui/generic-git-auth/generic-git-auth.tsx": {
+    "prop:title": {
+      "Authentication failed": "身份验证失败"
+    },
+    "jsx": {
+      "your username and password": "你的用户名和密码",
+      "integration docs": "集成文档",
+      "We were unable to authenticate with": "无法通过以下服务的身份验证：",
+      ". Please enter": "。请输入",
+      "the password for the user ": "以下用户的密码：",
+      "to try again.": "以重试。",
+      "Depending on your repository's hosting service, you might need to use a Personal Access Token (PAT) as your password. Learn more about creating a PAT in our": "视仓库托管服务而定，你可能需要使用个人访问令牌（PAT）作为密码。有关如何创建 PAT，请参阅"
+    },
+    "prop:label": {
+      "Username": "用户名",
+      "Password": "密码"
+    }
+  },
+  "ui/shell/shell-error.tsx": {
+    "prop:title": {
+      "Unable to open shell": "无法打开终端"
+    },
+    "copy": {
+      "Close": "关闭"
+    },
+    "prop:cancelButtonText": {
+      "Open options": "打开设置"
+    }
+  },
+  "ui/lfs/initialize-lfs.tsx": {
+    "prop:title": {
+      "Initialize Git LFS": "初始化 Git LFS"
+    },
+    "copy": {
+      "Initialize Git LFS": "初始化 Git LFS",
+      "The repositories use": "这些仓库使用",
+      "This repository uses": "此仓库使用"
+    },
+    "prop:cancelButtonText": {
+      "Not now": "暂不"
+    },
+    "jsx": {
+      " repositories use": " 个仓库使用 ",
+      ". To contribute to them, Git LFS must first be initialized. Would you like to do so now?": "。要参与这些仓库的开发，必须先初始化 Git LFS。现在初始化吗？",
+      ". To contribute to": "。要参与以下仓库的开发：",
+      ", Git LFS must first be initialized. Would you like to do so now?": "，必须先初始化 Git LFS。现在初始化吗？"
+    }
+  },
+  "ui/lfs/attribute-mismatch.tsx": {
+    "prop:title": {
+      "Update existing Git LFS filters?": "更新现有 Git LFS 筛选器？"
+    },
+    "jsx": {
+      "your global git config": "你的全局 Git 配置",
+      "Git LFS filters are already configured in": "已在以下位置配置 Git LFS 筛选器：",
+      "but are not the values it expects. Would you like to update them now?": "，但配置值与预期不符。现在更新吗？"
+    },
+    "copy": {
+      "Update existing filters": "更新现有筛选器"
+    },
+    "prop:cancelButtonText": {
+      "Not now": "暂不"
+    }
+  },
+  "ui/upstream-already-exists/upstream-already-exists.tsx": {
+    "prop:title": {
+      "Upstream already exists": "上游远程已存在"
+    },
+    "jsx": {
+      "Would you like to update the remote to use the expected URL?": "是否将远程地址更新为预期的 URL？",
+      "The repository ": "仓库 ",
+      " is a fork of": " 的上游仓库为",
+      ", but its ": "，但其 ",
+      "remote points elsewhere.": " 远程仓库指向其他位置。",
+      "Current: ": "当前地址：",
+      "Expected: ": "预期地址："
+    },
+    "copy": {
+      "Update": "更新"
+    },
+    "prop:cancelButtonText": {
+      "Ignore": "忽略"
+    }
+  },
+  "ui/release-notes/release-notes-dialog.tsx": {
+    "copy": {
+      "Bugfixes": "问题修复",
+      "Enhancements": "功能改进",
+      "Other": "其他",
+      "{0} to {1}": "{0} 到 {1}",
+      "Install and restart": "安装并重启"
+    },
+    "jsx": {
+      "Close": "关闭",
+      "Version ": "版本 ",
+      "View all release notes": "查看所有发行说明"
+    },
+    "prop:cancelButtonText": {
+      "Close": "关闭"
+    },
+    "prop:title": {
+      "Release notes generated from markdown": "由 Markdown 生成的发行说明"
+    }
+  },
+  "ui/delete-branch/delete-pull-request-dialog.tsx": {
+    "prop:title": {
+      "Delete branch": "删除分支"
+    },
+    "jsx": {
+      "This branch may have an open pull request associated with it.": "此分支可能关联着尚未关闭的拉取请求。",
+      "If": "如果",
+      "has been merged, you can also go to GitHub to delete the remote branch.": "已合并，你还可以前往 GitHub 删除远程分支。"
+    },
+    "copy": {
+      "Delete": "删除"
+    }
+  },
+  "ui/merge-conflicts/commit-conflicts-warning.tsx": {
+    "prop:title": {
+      "Confirm committing conflicted files": "确认提交存在冲突的文件"
+    },
+    "jsx": {
+      "If you choose to commit, you’ll be committing the following conflicted files into your repository:": "如果继续提交，以下存在冲突的文件将被提交到仓库：",
+      "Are you sure you want to commit these conflicted files?": "确定要提交这些存在冲突的文件吗？"
+    },
+    "copy": {
+      "Yes, commit files": "是，提交文件"
+    }
+  },
+  "ui/changes/oversized-files-warning.tsx": {
+    "prop:title": {
+      "Files too large": "文件过大"
+    },
+    "jsx": {
+      "If you commit these files, you will no longer be able to push this repository to GitHub.com.": "如果提交这些文件，将无法将此仓库推送到 GitHub.com。",
+      "The following files are over 100MB.": "以下文件超过 100 MB。",
+      "We recommend you avoid committing these files or use": "建议不要提交这些文件，或使用 ",
+      " to store large files on GitHub.": " 在 GitHub 上存储大文件。"
+    },
+    "copy": {
+      "Commit anyway": "仍然提交"
+    }
+  },
+  "ui/push-needs-pull/push-needs-pull-warning.tsx": {
+    "prop:title": {
+      "Newer commits on remote": "远程存在更新的提交"
+    },
+    "jsx": {
+      "GitHub Desktop is unable to push commits to this branch because there are commits on the remote that are not present on your local branch. Fetch these new commits before pushing in order to reconcile them with your local commits.": "远程分支存在本地尚未获取的提交，暂时无法推送。请先获取这些提交，与本地提交同步后再推送。"
+    },
+    "fragment": {
+      "Fetch": "获取"
+    }
+  },
+  "ui/stash-changes/stash-and-switch-branch-dialog.tsx": {
+    "prop:title": {
+      "Switch branch": "切换分支",
+      "Leave my changes on {0}": "将更改保留在 {0}",
+      "Bring my changes to {0}": "将更改带到 {0}"
+    },
+    "copy": {
+      "Switch branch": "切换分支"
+    },
+    "prop:description": {
+      "Your in-progress work will be stashed on this branch for you to return to later": "你的更改将暂存在此分支，以便稍后继续",
+      "Your in-progress work will follow you to the new branch": "正在进行的工作将随你转移到新分支"
+    },
+    "prop:label": {
+      "You have changes on this branch. What would you like to do with them?": "此分支存在未提交的更改。你希望如何处理？"
+    },
+    "jsx": {
+      " Your current stash will be overwritten by creating a new stash": " 暂存新的更改将覆盖已有的暂存内容"
+    }
+  },
+  "ui/stash-changes/overwrite-stashed-changes-dialog.tsx": {
+    "prop:title": {
+      "Overwrite stash?": "覆盖暂存内容？"
+    },
+    "jsx": {
+      "Are you sure you want to proceed? This will overwrite your existing stash with your current changes.": "确定继续吗？此操作将用当前更改覆盖已有的暂存内容。"
+    },
+    "copy": {
+      "Overwrite": "覆盖"
+    }
+  },
+  "ui/stashing/confirm-discard-stash.tsx": {
+    "prop:title": {
+      "Discard stash?": "放弃暂存内容？"
+    },
+    "jsx": {
+      "Are you sure you want to discard these stashed changes?": "确定要放弃这些已暂存的更改吗？"
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    },
+    "copy": {
+      "Discard": "放弃"
+    }
+  },
+  "ui/checkout/confirm-checkout-commit.tsx": {
+    "prop:title": {
+      "Checkout commit?": "检出提交？"
+    },
+    "jsx": {
+      "Checking out a commit will create a detached HEAD, and you will no longer be on any branch. Are you sure you want to checkout this commit?": "检出提交会进入分离 HEAD 状态，不再位于任何分支。确定要检出此提交吗？"
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    },
+    "copy": {
+      "Checkout": "检出"
+    }
+  },
+  "ui/no-repositories/create-tutorial-repository-dialog.tsx": {
+    "prop:title": {
+      "Start tutorial": "开始教程"
+    },
+    "copy": {
+      "Continue": "继续"
+    },
+    "jsx": {
+      "This will create a repository on your local machine, and push it to your account ": "这会在本机创建一个仓库，并将其推送到你的账户 ",
+      " on": "，托管于",
+      ". This repository will only be visible to you, and not visible publicly.": "。此仓库仅对你可见，不会公开。"
+    }
+  },
+  "ui/workflow-push-rejected/workflow-push-rejected.tsx": {
+    "prop:title": {
+      "Push rejected": "推送被拒绝"
+    },
+    "jsx": {
+      "Would you like to open a browser to grant GitHub Desktop permission to update workflow files?": "是否打开浏览器，授权 GitHub Desktop 更新工作流文件？",
+      "The push was rejected by the server for containing a modification to the workflow file ": "服务器拒绝了此次推送，因为它修改了工作流文件 ",
+      ". In order to be able to push to workflow files GitHub Desktop needs to request additional permissions.": "。要推送工作流文件的更改，GitHub Desktop 需要申请额外权限。"
+    },
+    "copy": {
+      "Continue in browser": "在浏览器中继续"
+    }
+  },
+  "ui/saml-reauth-required/saml-reauth-required.tsx": {
+    "prop:title": {
+      "Re-authorization required": "需要重新授权"
+    },
+    "jsx": {
+      "Would you like to open a browser to grant GitHub Desktop permission to access the repository?": "是否打开浏览器，授权 GitHub Desktop 访问此仓库？",
+      "The \"": "组织“",
+      "\" organization has enabled or enforced SAML SSO. To access this repository, you must sign in again and grant GitHub Desktop permission to access the organization's repositories.": "”已启用或强制使用 SAML 单点登录。要访问此仓库，必须重新登录并授权 GitHub Desktop 访问该组织的仓库。"
+    },
+    "copy": {
+      "Continue in browser": "在浏览器中继续"
+    }
+  },
+  "ui/forks/create-fork-dialog.tsx": {
+    "prop:title": {
+      "Do you want to fork this repository?": "是否为此仓库创建 Fork？"
+    },
+    "jsx": {
+      "You can try ": "你可以尝试 ",
+      "creating the fork manually on GitHub": "在 GitHub 上手动创建 Fork",
+      "Creating your fork ": "正在创建 Fork ",
+      "Error details": "错误详情",
+      "It looks like you don’t have write access to ": "你似乎没有以下仓库的写入权限：",
+      ". If you should, please check with a repository administrator.": "。如果你应当拥有此权限，请联系仓库管理员。",
+      " Do you want to create a fork of this repository at ": " 是否要在以下位置创建此仓库的 Fork 仓库：",
+      " to continue?": " 以继续？",
+      " failed. ": "失败。"
+    },
+    "copy": {
+      "Fork this repository": "为此仓库创建 Fork"
+    }
+  },
+  "ui/create-tag/create-tag-dialog.tsx": {
+    "prop:title": {
+      "Create a tag": "创建标签"
+    },
+    "prop:label": {
+      "Name": "名称"
+    },
+    "copy": {
+      "Create tag": "创建标签"
+    },
+    "jsx": {
+      "Previous tags": "已有标签",
+      "No matches found for '{0}'": "未找到匹配项：“{0}'",
+      "The tag name cannot be longer than ": "标签名称不能超过 ",
+      " characters": " 个字符",
+      "A tag named ": "名为 ",
+      " already exists": " 的标签已存在"
+    }
+  },
+  "ui/delete-tag/delete-tag-dialog.tsx": {
+    "prop:title": {
+      "Delete tag": "删除标签"
+    },
+    "copy": {
+      "Delete": "删除"
+    },
+    "jsx": {
+      "Are you sure you want to delete the tag": "确定要删除标签"
+    }
+  },
+  "ui/choose-fork-settings/choose-fork-settings-dialog.tsx": {
+    "prop:title": {
+      "To contribute to the parent project": "为上游项目贡献代码",
+      "For my own purposes": "用于自己的项目",
+      "How are you planning to use this fork?": "你准备如何使用此 Fork？"
+    },
+    "prop:label": {
+      "This repository is a fork. How do you plan to use it?": "此仓库是 Fork 仓库。你准备如何使用它？"
+    },
+    "copy": {
+      "Continue": "继续"
+    },
+    "jsx": {
+      "We will help you contribute to the": "我们将帮助你参与以下项目的开发："
+    }
+  },
+  "ui/discard-changes/discard-selection-dialog.tsx": {
+    "copy": {
+      "Discard changes": "放弃更改"
+    },
+    "prop:title": {
+      "Confirm discard changes": "确认放弃更改"
+    },
+    "jsx": {
+      "Are you sure you want to discard the selected changes to:": "确定要放弃以下文件中所选的更改吗："
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    }
+  },
+  "ui/local-changes-overwritten/local-changes-overwritten-dialog.tsx": {
+    "copy": {
+      " The following files would be overwritten:": " 以下文件将被覆盖：",
+      "Stash changes and continue": "暂存更改并继续",
+      "This will create a stash with your current changes. You can recover them by restoring the stash afterwards.": "此操作会暂存当前更改。之后可通过恢复暂存内容来找回这些更改。",
+      "Unknown retryAction: {0}": "未知的重试操作：{0}",
+      "checkout": "检出",
+      "pull": "拉取",
+      "merge": "合并",
+      "rebase": "变基",
+      "clone": "克隆",
+      "fetch": "获取",
+      "push": "推送",
+      "cherry-pick": "选取",
+      "squash": "压缩合并",
+      "reorder": "重新排列",
+      "discard changes": "放弃更改",
+      "restore stashed changes": "恢复已暂存的更改"
+    },
+    "prop:title": {
+      "Error": "错误"
+    },
+    "jsx": {
+      "You can stash your changes now and recover them afterwards.": "你可以先暂存更改，之后再恢复。",
+      "Unable to ": "无法执行",
+      " when changes are present on your branch.": "，因为当前分支上有未提交的更改。"
+    },
+    "prop:cancelButtonText": {
+      "Close": "关闭"
+    }
+  },
+  "ui/move-to-applications-folder.tsx": {
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    },
+    "prop:cancelButtonText": {
+      "Not Now": "暂不"
+    },
+    "prop:title": {
+      "Move GitHub Desktop to the Applications folder?": "将 GitHub Desktop 移至“应用程序”文件夹？"
+    },
+    "jsx": {
+      "We've detected that you're not running GitHub Desktop from the Applications folder of your machine. This could cause problems with the app, including impacting your ability to sign in.": "检测到 GitHub Desktop 并非从本机的“应用程序”文件夹运行。这可能会引起问题，包括无法登录。",
+      "Do you want to move GitHub Desktop to the Applications folder now? This will also restart the app.": "现在将 GitHub Desktop 移至“应用程序”文件夹吗？应用也将重新启动。"
+    },
+    "copy": {
+      "Move and Restart": "移动并重启",
+      "This will move GitHub Desktop to the Applications folder in your machine and restart the app.": "此操作将把 GitHub Desktop 移至本机的“应用程序”文件夹并重启应用。"
+    }
+  },
+  "ui/change-repository-alias/change-repository-alias-dialog.tsx": {
+    "copy": {
+      "Create": "创建",
+      "Change": "更改",
+      "{0} alias": "{0}别名"
+    },
+    "prop:title": {
+      "{0} repository alias": "{0} 仓库别名"
+    },
+    "prop:ariaLabel": {
+      "Alias": "别名"
+    },
+    "jsx": {
+      "This will not affect the original repository name on GitHub.": "此操作不会影响 GitHub 上的原始仓库名称。",
+      "Choose a new alias for the repository \"": "为以下仓库选择新别名：“"
+    }
+  },
+  "ui/thank-you/thank-you.tsx": {
+    "prop:title": {
+      "Thank you {0}! 🎉": "谢谢你 {0}! 🎉"
+    },
+    "jsx": {
+      "You contributed:": "你的贡献：",
+      "Thanks so much for all your hard work on GitHub Desktop": "非常感谢你为 GitHub Desktop 付出的努力",
+      ". We're so grateful for your willingness to contribute and make the app better for everyone!": "。感谢你愿意参与贡献，让每位用户都能用上更好的应用！"
+    }
+  },
+  "ui/lib/conflicts/unmerged-file.tsx": {
+    "copy": {
+      "No conflicts remaining": "已无剩余冲突",
+      "Manual conflict": "手动解决冲突",
+      "No editor configured in Options > Advanced": "尚未在“设置 > 高级”中配置编辑器",
+      "target branch": "目标分支",
+      "File does not exist on {0}.": "文件不存在于 {0}.",
+      "1 conflict": "1 处冲突",
+      "{0} conflicts": "{0} 处冲突"
+    },
+    "jsx": {
+      "Open in {0}": "在 {0} 中打开",
+      "Undo": "撤销",
+      "Resolve": "解决冲突"
+    },
+    "prop:ariaLabel": {
+      "File resolution options": "文件冲突解决选项"
+    }
+  },
+  "ui/lib/conflicts/render-functions.tsx": {
+    "jsx": {
+      "All conflicts resolved": "所有冲突已解决",
+      "Open in command line,": "在命令行中打开，",
+      "your tool of choice, or close to resolve manually.": "选择你常用的工具，或关闭此窗口后手动解决。"
+    },
+    "copy": {
+      "1 conflicted file": "1 个冲突文件",
+      "{0} conflicted files": "{0} 个冲突文件"
+    }
+  },
+  "ui/multi-commit-operation/dialog/conflicts-dialog.tsx": {
+    "jsx": {
+      "All resolutions have been undone.": "所有冲突解决操作已撤销。",
+      "All conflicted files have been resolved. ": "所有文件冲突已解决。",
+      " conflicted ": " 个存在冲突的 ",
+      " Resolve with Copilot": " 使用 Copilot 解决",
+      "New": "新建",
+      " been resolved.": "已解决。"
+    },
+    "copy": {
+      "file has": "个文件存在",
+      "files have": "个文件存在",
+      "Resolve all changes before continuing": "请先解决所有更改，再继续"
+    },
+    "prop:tooltip": {
+      "Use Copilot to suggest resolutions for conflicted files": "使用 Copilot 为冲突文件建议解决方案",
+      "Cannot resolve while operation is being aborted": "操作正在中止，无法解决冲突"
+    }
+  },
+  "ui/multi-commit-operation/dialog/confirm-abort-dialog.tsx": {
+    "prop:title": {
+      "Confirm abort {0}": "确认中止 {0}"
+    },
+    "jsx": {
+      "This will take you back to the original branch state and the conflicts you have already resolved will be discarded.": "此操作将恢复原始分支状态，并放弃已经解决的冲突。",
+      "Are you sure you want to abort this ": "确定要中止此次"
+    },
+    "copy": {
+      "Abort {0}": "中止 {0}"
+    }
+  },
+  "ui/multi-commit-operation/dialog/progress-dialog.tsx": {
+    "prop:title": {
+      "{0} in progress": "{0} 正在进行"
+    },
+    "jsx": {
+      "Commit ": "提交 ",
+      " of ": " / "
+    }
+  },
+  "ui/multi-commit-operation/dialog/warn-force-push-dialog.tsx": {
+    "copy": {
+      "{0} will require force push": "{0} 将需要强制推送",
+      "Begin {0}": "开始 {0}"
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    },
+    "jsx": {
+      "Are you sure you want to ": "确定要",
+      "At the end of the ": "完成",
+      " flow, GitHub Desktop will enable you to force push the branch to update the upstream branch. Force pushing will alter the history on the remote and potentially cause problems for others collaborating on this branch.": "后，GitHub Desktop 将允许你强制推送此分支来更新上游分支。强制推送会改写远程历史记录，可能给此分支的其他协作者带来问题。"
+    }
+  },
+  "ui/multi-commit-operation/dialog/copilot-conflicts-loading-dialog.tsx": {
+    "copy": {
+      "Gathering context…": "正在收集上下文…",
+      "Analyzing conflicts…": "正在分析冲突…",
+      "Cross-referencing related files": "正在交叉检查相关文件",
+      "Considering both sides of each conflict": "正在检查冲突双方的内容",
+      "Analyzing {0}": "正在分析 {0}",
+      "…and {0} more": "…以及 {0} 个其他项目",
+      "Reviewing the changes from each side": "正在检查双方的更改",
+      "Reading recent commit history": "正在读取最近的提交历史",
+      "Looking for related context": "正在查找相关上下文",
+      "Reading {0}": "正在读取 {0}"
+    },
+    "prop:title": {
+      "Resolving conflicts for {0}": "正在解决以下项目的冲突：{0}"
+    },
+    "jsx": {
+      "Abort ": "中止 ",
+      "Stop": "停止"
+    }
+  },
+  "ui/multi-commit-operation/dialog/copilot-conflicts-resolution-summary.tsx": {
+    "jsx": {
+      " into ": " 到 ",
+      "Rebasing ": "正在变基 ",
+      " onto ": " 到 ",
+      "Resolution summary": "解决方案摘要",
+      "Context": "上下文",
+      "local only": "仅本地",
+      "Merging ": "正在合并 ",
+      "Cherry-picking from ": "正在选取提交，从 ",
+      "Squashing into ": "正在压缩合并到 ",
+      "Reordering ": "正在重新排列 "
+    },
+    "prop:title": {
+      "Copilot conflict resolution summary": "Copilot 冲突解决摘要"
+    },
+    "prop:ariaLabel": {
+      "Copy the full SHA": "复制完整 SHA"
+    },
+    "copy": {
+      "Unknown operation kind: {0}": "未知操作类型：{0}",
+      "Unknown reference kind: {0}": "未知引用类型：{0}"
+    }
+  },
+  "ui/multi-commit-operation/dialog/copilot-resolution-helpers.ts": {
+    "prop:label": {
+      "Current": "当前",
+      "Incoming": "传入"
+    },
+    "copy": {
+      "Delete file": "删除文件",
+      "Keep file": "保留文件",
+      " from {0}": "，来源：{0}",
+      "Use current file from {0}": "使用以下分支的当前文件：{0}",
+      "Use current file": "使用当前文件",
+      "Use incoming file from {0}": "使用以下分支的传入文件：{0}",
+      "Use incoming file": "使用传入文件",
+      " on {0}": "（位于 {0}）"
+    }
+  },
+  "ui/multi-commit-operation/dialog/copilot-conflicts-changes.tsx": {
+    "copy": {
+      "Using changes from {0}": "使用来自以下分支的更改：{0}",
+      "No Copilot resolution available": "没有可用的 Copilot 解决方案",
+      "Using Copilot's merged resolution": "使用 Copilot 的合并方案"
+    },
+    "prop:tooltip": {
+      "Collapse": "收起",
+      "Expand": "展开"
+    },
+    "prop:ariaLabel": {
+      "Collapse description": "收起描述",
+      "Expand description": "展开描述",
+      "Change resolution choice": "更改解决方案"
+    },
+    "jsx": {
+      "No Copilot resolution available for this file.": "此文件没有可用的 Copilot 解决方案。",
+      "Unable to load the diff for this file.": "无法加载此文件的差异。",
+      " files changed": " 个文件已更改"
+    }
+  },
+  "ui/multi-commit-operation/dialog/copilot-conflicts-dialog.tsx": {
+    "prop:label": {
+      "Use Copilot's suggestion": "使用 Copilot 的建议",
+      "Open in {0}": "在 {0} 中打开"
+    },
+    "jsx": {
+      "No conflicts remaining": "已无剩余冲突",
+      "Summary": "摘要",
+      "Changes": "更改",
+      "Switch to manual": "切换为手动处理",
+      " Conflicted files": " 个冲突文件",
+      " Skipped by Copilot": " 个被 Copilot 跳过"
+    },
+    "copy": {
+      "Deleting file (deleted on {0})": "删除文件（已删除于 {0})",
+      "Keeping modified file": "保留已修改的文件",
+      "Using changes from {0}": "使用来自以下分支的更改：{0}",
+      "Choose a resolution": "选择解决方案",
+      "Continue {0}": "继续 {0}",
+      "Some files were skipped by Copilot. Those need to be resolved manually.": "Copilot 跳过了部分文件，需要手动解决这些文件的冲突。",
+      "Unknown tab: {0}": "未知选项卡：{0}"
+    },
+    "prop:ariaLabel": {
+      "File options": "文件选项",
+      "Choose a resolution for this file": "为此文件选择解决方案",
+      "Configure Copilot in app settings": "在应用设置中配置 Copilot"
+    },
+    "prop:title": {
+      "Resolve conflicts before {0}": "请先解决冲突，再进行 {0}"
+    },
+    "prop:tooltip": {
+      "Configure Copilot in app settings": "在应用设置中配置 Copilot"
+    },
+    "prop:cancelButtonText": {
+      "Abort {0}": "中止 {0}"
+    }
+  },
+  "ui/multi-commit-operation/base-multi-commit-operation.tsx": {
+    "copy": {
+      "Continue {0}": "继续 {0}",
+      "Abort {0}": "中止 {0}",
+      "Resolve conflicts before {0}": "请先解决冲突，再进行 {0}",
+      "Unknown multi commit operation step found: {0}": "未知的多提交操作步骤：{0}"
+    }
+  },
+  "ui/multi-commit-operation/squash.tsx": {
+    "copy": {
+      "Squash": "压缩合并",
+      "squashing commits on": "正在压缩合并以下分支的提交："
+    }
+  },
+  "ui/multi-commit-operation/choose-branch/base-choose-branch-dialog.tsx": {
+    "copy": {
+      "Merge options": "合并选项",
+      "Unknown operation value: {0}": "未知操作值：{0}"
+    }
+  },
+  "ui/multi-commit-operation/choose-branch/merge-choose-branch-dialog.tsx": {
+    "copy": {
+      "Squash and ": "压缩并 ",
+      "commit": "个提交",
+      "commits": "个提交",
+      "file": "文件",
+      "files": "文件"
+    },
+    "jsx": {
+      "Checking for ability to merge automatically...": "正在检查能否自动合并…",
+      " from ": "，来源：",
+      " into ": " 到 ",
+      "Unable to merge unrelated histories in this repository": "无法合并此仓库中不相关的历史",
+      " {0} conflicted {1}": " {0} 个冲突{1}",
+      " when merging ": "，在合并以下分支时：",
+      "Merge into ": "合并到 ",
+      "is already up to date with ": " 已包含以下分支的最新更改：",
+      "This will merge": "将合并",
+      "There will be": "将有"
+    }
+  },
+  "ui/multi-commit-operation/merge.tsx": {
+    "copy": {
+      "merge into": "合并到",
+      "Squash": "压缩合并"
+    }
+  },
+  "ui/multi-commit-operation/reorder.tsx": {
+    "copy": {
+      "Reorder": "重新排列",
+      "reordering commits on": "正在重新排列以下分支的提交："
+    }
+  },
+  "ui/multi-commit-operation/choose-branch/choose-target-branch.tsx": {
+    "copy": {
+      "Cherry-pick to new branch": "选取到新分支",
+      "Cherry-pick {0} {1}": "选取 {0} {1}",
+      "You are not able to cherry-pick from and to the same branch": "不能将提交选取到原分支",
+      "commits": "个提交",
+      "commit": "个提交"
+    },
+    "jsx": {
+      " to ": " 到 ",
+      "Cherry-pick ": "选取 ",
+      " to a branch": " 到分支"
+    }
+  },
+  "ui/multi-commit-operation/cherry-pick.tsx": {
+    "copy": {
+      "Create branch and cherry-pick": "创建分支并选取提交",
+      "Cherry-pick to new branch": "选取到新分支"
+    }
+  },
+  "ui/multi-commit-operation/choose-branch/rebase-choose-branch-dialog.tsx": {
+    "copy": {
+      "You are not able to rebase this branch onto itself.": "不能将分支变基到自身。",
+      "The current branch is already up to date with the selected branch.": "当前分支已与所选分支同步。",
+      "commit": "个提交",
+      "commits": "个提交"
+    },
+    "jsx": {
+      "Checking for ability to rebase automatically…": "正在检查能否自动变基…",
+      "Unable to start rebase. Check you have chosen a valid branch.": "无法开始变基。请确认所选分支有效。",
+      " to match ": " 以匹配 ",
+      " by applying its ": "，应用其 ",
+      " on top of ": " 到以下分支之上：",
+      "Rebase ": "变基 ",
+      "This will fast-forward ": "将快进 ",
+      " by": "，前进",
+      "This will update ": "将更新 ",
+      "is already up to date with ": " 已包含以下分支的最新更改："
+    }
+  },
+  "ui/undo/warn-local-changes-before-undo.tsx": {
+    "prop:title": {
+      "Undo commit": "撤销提交"
+    },
+    "copy": {
+      "Continue": "继续",
+      "Undoing a merge commit will apply the changes from the merge into\n    your working directory, and committing again will create an entirely new\n    commit. This means you will lose the merge commit and, as a result, commits\n    from the merged branch could disappear from this branch.": "撤销合并提交会将该提交的更改应用到工作目录。再次提交时将创建一个全新的提交。原合并提交会丢失，因此被合并分支上的提交可能从此分支消失。"
+    },
+    "jsx": {
+      "You have changes in progress. Undoing the commit might result in some of these changes being lost. Do you want to continue anyway?": "你有尚未提交的更改。撤销提交可能导致部分更改丢失。是否仍要继续？",
+      "Do you want to continue anyway?": "是否仍要继续？",
+      "You have changes in progress. Undoing the merge commit might result in some of these changes being lost.": "你有尚未提交的更改。撤销合并提交可能导致部分更改丢失。"
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    }
+  },
+  "ui/reset/warning-before-reset.tsx": {
+    "prop:title": {
+      "Reset to commit": "重置到此提交"
+    },
+    "jsx": {
+      "You have changes in progress. Resetting to a previous commit might result in some of these changes being lost. Do you want to continue anyway?": "你有尚未提交的更改。重置到先前提交可能导致部分更改丢失。是否仍要继续？"
+    },
+    "copy": {
+      "Continue": "继续"
+    }
+  },
+  "ui/invalidated-token/invalidated-token.tsx": {
+    "prop:title": {
+      "Invalidated account token": "账户授权已失效"
+    },
+    "jsx": {
+      "Your account token is no longer valid and you have been signed out from your ": "账户令牌已失效。你已退出账户 ",
+      " account on": "，所在服务器为",
+      ". Do you want to sign in again?": "。是否重新登录？"
+    },
+    "copy": {
+      "Yes": "是"
+    },
+    "prop:cancelButtonText": {
+      "No": "否"
+    }
+  },
+  "ui/ssh/add-ssh-host.tsx": {
+    "jsx": {
+      "Are you sure you want to continue connecting?": "确定要继续连接吗？",
+      "The authenticity of host '": "无法确认主机“",
+      ")' can't be established. ": ")”的真实性。",
+      " key fingerprint is": " 密钥指纹为"
+    },
+    "copy": {
+      "Yes": "是"
+    },
+    "prop:cancelButtonText": {
+      "No": "否"
+    },
+    "prop:title": {
+      "SSH Host": "SSH 主机"
+    }
+  },
+  "ui/ssh/ssh-key-passphrase.tsx": {
+    "prop:title": {
+      "SSH Key Passphrase": "SSH 密钥口令"
+    },
+    "prop:label": {
+      "Enter passphrase for key '{0}':": "请输入以下密钥的口令：“{0}':",
+      "Remember passphrase": "记住口令"
+    }
+  },
+  "ui/rebase/confirm-force-push.tsx": {
+    "prop:title": {
+      "Are you sure you want to force push?": "确定要强制推送吗？"
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    },
+    "jsx": {
+      "A force push will rewrite history on": "强制推送会改写以下位置的历史记录：",
+      ". Any collaborators working on this branch will need to reset their own local branch to match the history of the remote.": "。此分支的所有协作者都需要重置自己的本地分支，使其与远程历史记录一致。"
+    },
+    "copy": {
+      "I'm sure": "确认强制推送"
+    }
+  },
+  "ui/notifications/pull-request-checks-failed.tsx": {
+    "copy": {
+      "Switch to pull request": "切换到拉取请求",
+      "Switch to repository and pull request": "切换到仓库和拉取请求",
+      "them": "这些问题",
+      "it": "此问题"
+    },
+    "prop:cancelButtonText": {
+      "Dismiss": "关闭"
+    },
+    "jsx": {
+      "Stand By": "请稍候",
+      "Check run steps incoming!": "正在加载检查步骤！",
+      " failed in your pull request": "失败，涉及你的拉取请求",
+      "Do you want to switch to that Pull Request now and start fixing": "现在切换到该拉取请求并开始修复"
+    }
+  },
+  "ui/check-runs/ci-check-run-rerun-dialog.tsx": {
+    "copy": {
+      "There are no {0}checks that can be re-run": "没有可重新运行的{0}检查",
+      "Re-run {0}check{1}": "重新运行{0}检查{1}",
+      "these workflows": "这些工作流",
+      "its": "相关",
+      "their": "相关",
+      "check": "检查",
+      "are": "有",
+      "is": "有",
+      "There {0} {1} {2}{3} that cannot be re-run": "{0} {1} 项{2}{3}无法重新运行",
+      "single ": "单项",
+      "failed ": "失败的"
+    },
+    "jsx": {
+      "Please wait": "请稍候",
+      "Determining which checks can be re-run.": "正在确定可以重新运行的检查。",
+      "A new attempt of ": "即将重新运行 ",
+      " will be started, including all of ": "，同时重新运行其所有",
+      "dependents:": "依赖项：",
+      "{0}. A check run cannot be re-run if the check is more than one month old,\n          the check or its dependent has not completed, or the check is not configured to be\n          re-run.": "{0}。如果检查已超过一个月、检查本身或依赖该检查的任务尚未完成，或者未配置为允许重新运行，则无法重新运行此检查。"
+    },
+    "fragment": {
+      "s": "",
+      "failed ": "失败的"
+    }
+  },
+  "ui/discard-changes/discard-changes-retry-dialog.tsx": {
+    "prop:title": {
+      "Discarded changes will be unrecoverable": "放弃的更改将无法恢复"
+    },
+    "jsx": {
+      "Restricted access to move the file(s).": "没有移动这些文件的权限。",
+      "Failed to discard changes to ": "无法放弃对以下文件的更改：",
+      "Common reasons are:": "常见原因包括：",
+      "The ": "系统的",
+      " is configured to delete items immediately.": "已配置为立即删除文件。",
+      "These changes will be unrecoverable from the ": "这些更改将无法从以下位置恢复："
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    },
+    "copy": {
+      "Permanently discard changes": "永久放弃更改",
+      "This will discard changes and they will be unrecoverable.": "此操作将放弃更改，且无法恢复。"
+    },
+    "prop:cancelButtonText": {
+      "Cancel": "取消"
+    }
+  },
+  "ui/notifications/pull-request-review.tsx": {
+    "copy": {
+      "Switch to repository and pull request": "切换到仓库和拉取请求",
+      "Switch to pull request": "切换到拉取请求"
+    },
+    "prop:cancelButtonText": {
+      "Dismiss": "关闭"
+    },
+    "jsx": {
+      "Open in browser": "在浏览器中打开"
+    }
+  },
+  "ui/ssh/ssh-user-password.tsx": {
+    "prop:title": {
+      "SSH User Password": "SSH 用户密码"
+    },
+    "prop:label": {
+      "Enter password for '{0}':": "请输入以下用户的密码：“{0}':",
+      "Remember password": "记住密码"
+    }
+  },
+  "ui/branches/branch-select.tsx": {
+    "copy": {
+      "Choose a base branch": "选择基础分支"
+    },
+    "jsx": {
+      "base:": "目标分支："
+    }
+  },
+  "ui/open-pull-request/open-pull-request-header.tsx": {
+    "prop:title": {
+      "Open a pull request": "创建拉取请求"
+    },
+    "jsx": {
+      "Sorry, I can't find that remote branch.": "未找到此远程分支。",
+      "You can only open pull requests against remote branches.": "只能针对远程分支创建拉取请求。",
+      "Lines changed:": "更改行数：",
+      " added lines": " 行新增",
+      " removed lines": " 行删除",
+      "Merge ": "合并 ",
+      " into": " 到",
+      "from ": "来自 "
+    },
+    "copy": {
+      "{0} commit{1}": "{0} 个提交{1}"
+    },
+    "fragment": {
+      "s": ""
+    }
+  },
+  "ui/open-pull-request/pull-request-files-changed.tsx": {
+    "prop:label": {
+      "File does not exist on disk": "磁盘上不存在此文件",
+      "View on GitHub": "在 GitHub 上查看"
+    },
+    "copy": {
+      "Open in {0}": "在 {0} 中打开"
+    },
+    "jsx": {
+      "Showing changes from all commits": "显示所有提交的更改"
+    },
+    "prop:description": {
+      "Pull request file list": "拉取请求文件列表"
+    }
+  },
+  "ui/open-pull-request/pull-request-merge-status.tsx": {
+    "jsx": {
+      "Checking mergeability…": "正在检查能否合并…",
+      "Error checking merge status.": "检查合并状态时出错。",
+      " Don’t worry, you can still create the pull request.": " 你仍然可以创建拉取请求。",
+      " Unable to merge unrelated histories in this repository": " 此仓库中互不相关的历史记录无法合并",
+      " Able to merge.": " 可以合并。",
+      "These branches can be automatically merged.": "这些分支可以自动合并。",
+      " Can't automatically merge.": " 无法自动合并。",
+      "Don’t worry, you can still create the pull request.": "你仍然可以创建拉取请求。"
+    },
+    "copy": {
+      "Unknown merge status kind of {0}.": "未知的合并状态类型：{0}。"
+    }
+  },
+  "ui/open-pull-request/open-pull-request-dialog.tsx": {
+    "jsx": {
+      "There are no changes.": "没有更改。",
+      "Could not find a default branch to compare against.": "未找到可供比较的默认分支。",
+      "{0} pull request": "{0} 个拉取请求",
+      " is up to date with all commits from": " 已包含以下分支的所有提交：",
+      " and ": " 与 ",
+      " are entirely different commit histories.": " 的提交历史完全不同。",
+      "Select a base branch above.": "请在上方选择目标分支。"
+    },
+    "copy": {
+      "View": "查看",
+      "{0} pull request on GitHub{1}.": "{0} 拉取请求于 GitHub{1}."
+    },
+    "prop:cancelButtonText": {
+      "Cancel": "取消"
+    }
+  },
+  "ui/installing-update/installing-update.tsx": {
+    "prop:title": {
+      "Installing update…": "正在安装更新…"
+    },
+    "jsx": {
+      "Do not close GitHub Desktop while the update is in progress. Closing now may break your installation.": "更新期间请不要关闭 GitHub Desktop，否则可能损坏安装。"
+    },
+    "copy": {
+      "Quit anyway": "仍然退出"
+    }
+  },
+  "ui/notifications/pull-request-comment.tsx": {
+    "copy": {
+      "commented on": "评论了",
+      "Switch to repository and pull request": "切换到仓库和拉取请求",
+      "Switch to pull request": "切换到拉取请求"
+    },
+    "prop:cancelButtonText": {
+      "Dismiss": "关闭"
+    },
+    "jsx": {
+      "Open in browser": "在浏览器中打开"
+    }
+  },
+  "ui/unknown-authors/unknown-authors-dialog.tsx": {
+    "copy": {
+      "Commit anyway": "仍然提交"
+    },
+    "jsx": {
+      "These users weren't found and won't be added as co-authors of this commit. Are you sure you want to commit?": "未找到这些用户，他们不会被添加为此提交的共同作者。确定要提交吗？",
+      " users weren't found and won't be added as co-authors of this commit. Are you sure you want to commit?": " 位用户未找到，无法将其添加为此次提交的共同作者。确定要提交吗？"
+    },
+    "prop:title": {
+      "Unknown co-authors": "未知共同作者"
+    }
+  },
+  "ui/changes/confirm-commit-filtered-changes-dialog.tsx": {
+    "prop:title": {
+      "Commit filtered changes?": "提交被筛选隐藏的更改？"
+    },
+    "jsx": {
+      "hidden changes": "隐藏的更改",
+      "You have a filter applied. There are": "你已应用筛选条件。还有",
+      "that will be committed. Are you sure you want to commit these changes?": "将一并提交。确定要提交这些更改吗？"
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    },
+    "copy": {
+      "Commit anyway": "仍然提交"
+    },
+    "prop:cancelButtonText": {
+      "Cancel": "取消"
+    }
+  },
+  "ui/secret-scanning/push-protection-error-location.tsx": {
+    "prop:ariaLabel": {
+      "Copy the full SHA": "复制完整 SHA"
+    },
+    "copy": {
+      "Show Less Locations": "显示更少位置",
+      "Show More locations": "显示更多位置"
+    },
+    "jsx": {
+      "at line ": "所在行："
+    }
+  },
+  "ui/secret-scanning/push-protection-error-dialog.tsx": {
+    "prop:title": {
+      "Push blocked: secret detected": "推送已阻止：检测到密钥"
+    },
+    "jsx": {
+      "Secret Scanning": "密钥扫描",
+      "removing the secret from your commit and commit history.": "从提交及提交历史中移除密钥。",
+      "Verify the identity of the secret(s)": "验证密钥的身份",
+      "Know which resources the secret(s) can access": "了解密钥可访问的资源",
+      "Act on behalf of the secret's owner": "以密钥所有者的身份执行操作",
+      "Push the secret(s) to this repository without being blocked": "允许向此仓库推送密钥",
+      "Bypass": "跳过",
+      "Bypassed": "已跳过",
+      "found secret(s) in the commit(s) you attempted to push.": "在你尝试推送的提交中发现了机密信息。",
+      "Allowing secrets risks exposure. Consider": "允许推送机密信息会带来泄露风险。建议",
+      "Exposing this secret can allow someone to:": "泄露此机密信息可能会使他人能够："
+    },
+    "prop:ariaLabel": {
+      "Bypass {0}": "跳过 {0}"
+    },
+    "prop:aria-label": {
+      "Secrets": "密钥"
+    }
+  },
+  "ui/generate-commit-message/generate-commit-message-override-warning.tsx": {
+    "prop:title": {
+      "Commit message override": "覆盖提交信息"
+    },
+    "jsx": {
+      "The commit message you have entered will be overridden by the generated commit message.": "你填写的提交信息将被生成的提交信息覆盖。",
+      "Copilot Instructions": "Copilot 指令",
+      "Tip: You can use": "提示：你可以使用",
+      "to customize how commit messages are generated.": "自定义提交信息的生成方式。"
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    },
+    "copy": {
+      "Override": "覆盖"
+    }
+  },
+  "ui/copilot/copilot-disclaimer.tsx": {
+    "jsx": {
+      "Learn more about Copilot in GitHub Desktop.": "了解 GitHub Desktop 中的 Copilot。",
+      "Copilot is powered by AI, so mistakes are possible.": "Copilot 由 AI 驱动，可能会出错。"
+    },
+    "copy": {
+      "I understand": "我已了解"
+    }
+  },
+  "ui/multi-commit-operation/dialog/copilot-conflict-resolution-always-nudge.tsx": {
+    "prop:title": {
+      "Always use Copilot for conflict resolution?": "始终使用 Copilot 解决冲突？"
+    },
+    "jsx": {
+      "File → Options → Copilot": "文件 → 设置 → Copilot",
+      "Would you like to automatically start with Copilot whenever conflicts are detected? You can change this anytime in": "每次检测到冲突时，是否自动启动 Copilot？你可以随时修改此设置，入口位于"
+    },
+    "copy": {
+      "Yes": "是"
+    },
+    "prop:cancelButtonText": {
+      "No": "否"
+    }
+  },
+  "ui/secret-scanning/bypass-push-protection-dialog.tsx": {
+    "prop:title": {
+      "It's used in tests": "它用于测试",
+      "It's a false positive": "这是误报",
+      "I'll fix it later": "我会稍后修复",
+      "Bypass push detection": "跳过推送检测"
+    },
+    "prop:description": {
+      "The secret poses no risk. If anyone finds it, they cannot do any damage or gain access to sensitive information.": "此密钥不构成风险。即使被发现，也无法造成损害或访问敏感信息。",
+      "The detected string is not a secret": "检测到的字符串不是密钥",
+      "The secret is real, I understand the risk, and I will need to revoke it. This will open a security alert and notify admins of this repository.": "此密钥真实有效，我了解风险并将撤销它。此操作会创建安全警报并通知仓库管理员。"
+    },
+    "prop:label": {
+      "Why are you bypassing this {0}?": "为什么要跳过此 {0}?"
+    },
+    "copy": {
+      "Allow me to expose this secret": "允许我公开此密钥"
+    }
+  },
+  "ui/hook-failed/hook-failed.tsx": {
+    "copy": {
+      "Ignore and Continue": "忽略并继续",
+      "{0} failed": "{0} 失败"
+    },
+    "prop:cancelButtonText": {
+      "Abort": "中止"
+    },
+    "jsx": {
+      "The ": "以下",
+      " hook failed. What would you like to do?": " 钩子运行失败。请选择下一步操作。"
+    }
+  },
+  "ui/commit-progress/commit-progress.tsx": {
+    "prop:title": {
+      "Committing changes": "正在提交更改"
+    },
+    "copy": {
+      "Close": "关闭"
+    }
+  },
+  "ui/worktrees/add-worktree-dialog.tsx": {
+    "prop:title": {
+      "Add worktree": "添加工作树"
+    },
+    "copy": {
+      "Worktree name": "工作树名称",
+      "worktree name": "工作树名称",
+      "worktree path": "工作树路径",
+      "Create worktree": "创建工作树"
+    },
+    "prop:label": {
+      "Branch name": "分支名称"
+    },
+    "jsx": {
+      "Will check out remote branch ": "将检出远程分支 ",
+      "Will check out existing branch ": "将检出现有分支 ",
+      "Worktree will be created at ": "工作树将创建在 "
+    }
+  },
+  "ui/worktrees/rename-worktree-dialog.tsx": {
+    "prop:title": {
+      "Rename worktree": "重命名工作树"
+    },
+    "prop:label": {
+      "Name": "名称"
+    },
+    "copy": {
+      "Rename {0}": "重命名 {0}"
+    }
+  },
+  "ui/worktrees/delete-worktree-dialog.tsx": {
+    "copy": {
+      "Remove missing worktree": "移除已缺失的工作树",
+      "Delete worktree": "删除工作树",
+      "Remove": "移除",
+      "Delete": "删除"
+    },
+    "jsx": {
+      "The folder for the worktree ": "工作树 ",
+      " no longer exists. Remove it from this repository?": " 的文件夹已不存在。是否从此仓库中移除该工作树？",
+      "Are you sure you want to delete the worktree ": "确定要删除工作树 "
+    },
+    "prop:label": {
+      "Do not show this message again": "不再显示此消息"
+    }
+  },
+  "ui/worktrees/delete-worktree-failed-dialog.tsx": {
+    "prop:title": {
+      "Delete worktree failed": "删除工作树失败"
+    },
+    "copy": {
+      "Forcefully delete": "强制删除"
+    },
+    "jsx": {
+      "Deleting the worktree ": "删除工作树 ",
+      " failed.": " 失败。",
+      "Would you like to forcefully delete the worktree ": "是否强制删除工作树 "
+    }
+  },
+  "ui/app.tsx": {
+    "jsx": {
+      "Review and edit the generated message carefully before use.": "使用前请仔细检查并编辑生成的提交信息。",
+      "Copilot will plan your selected changes, and GitHub Desktop will create one or more local commits with their generated messages. Copilot will not edit your files. You can cancel before local acceptance to undo commits created by this run. If Push after committing is enabled, all local commits are kept once pushing starts, even if the push fails.": "Copilot 会规划如何拆分所选更改，GitHub Desktop 会使用生成的提交信息创建一个或多个本地提交。Copilot 不会修改你的文件。在确认本地提交前，你可以取消并撤销本次创建的提交。如果启用了“提交后推送”，一旦开始推送，所有本地提交都会保留，即使推送失败也是如此。",
+      "Review the suggested resolutions carefully before applying them to your files.": "将建议的解决方案应用到文件前，请仔细检查。",
+      "No repository selected": "未选择仓库"
+    },
+    "copy": {
+      "Select a repository": "选择仓库",
+      "No repositories": "没有仓库",
+      "Unknown menu event name: {0}": "未知菜单事件名称：{0}",
+      "Could not securely connect to the server, because its certificate is not trusted. Attackers might be trying to steal your information.\n\nTo connect unsafely, which may put your data at risk, you can “Always trust” the certificate and try again.": "服务器证书不受信任，无法安全连接。攻击者可能正在尝试窃取你的信息。\n\n你可以选择“始终信任”此证书并重试，但这种连接方式并不安全，可能使你的数据面临风险。",
+      "Unknown popup type: {0}": "未知弹窗类型：{0}",
+      "Unknown drag element type: {0}": "未知拖动元素类型：{0}",
+      "Unknown state: {0}": "未知状态：{0}"
+    },
+    "prop:description": {
+      "Current repository": "当前仓库"
+    }
+  },
+  "main-process/show-uncaught-exception.ts": {
+    "prop:title": {
+      "Unrecoverable error": "无法恢复的错误"
+    },
+    "prop:message": {
+      "GitHub Desktop has encountered an unrecoverable error and will need to restart.\n\nThis has been reported to the team, but if you encounter this repeatedly please report this issue to the GitHub Desktop issue tracker.\n\n{0}": "GitHub Desktop 遇到无法恢复的错误，需要重启。错误已报告给开发团队。如果问题反复出现，请反馈至 GitHub Desktop 的问题跟踪页面。\n\n{0}"
+    }
+  },
+  "ui/window/full-screen-info.tsx": {
+    "jsx": {
+      "Press ": "按 ",
+      "to exit fullscreen": "退出全屏"
+    }
+  },
+  "ui/check-runs/ci-check-run-no-steps.tsx": {
+    "jsx": {
+      "There are no steps to display for this check.": "此检查没有可显示的步骤。",
+      "View check details": "查看检查详情"
+    }
+  },
+  "ui/changes/multiple-selection.tsx": {
+    "jsx": {
+      " files selected": " 个文件已选中"
+    }
+  },
+  "ui/lib/commit-attribution.tsx": {
+    "jsx": {
+      " people": " 人"
+    }
+  },
+  "ui/cloning-repository.tsx": {
+    "jsx": {
+      "Cloning ": "正在克隆 "
+    }
+  },
+  "ui/banners/successful-cherry-pick.tsx": {
+    "jsx": {
+      "Successfully copied ": "已选取 ",
+      " to": " 到"
+    },
+    "copy": {
+      "commit": "个提交",
+      "commits": "个提交"
+    }
+  },
+  "ui/banners/successful-squash.tsx": {
+    "jsx": {
+      "Successfully squashed ": "已成功压缩合并 "
+    },
+    "copy": {
+      "commit": "个提交",
+      "commits": "个提交"
+    }
+  },
+  "crash/crash-app.tsx": {
+    "copy": {
+      "GitHub Desktop failed to launch": "GitHub Desktop 启动失败",
+      "GitHub Desktop encountered an error": "GitHub Desktop 遇到了错误",
+      "Exit and restart": "退出并重启"
+    },
+    "jsx": {
+      "GitHub Desktop encountered a catastrophic error that prevents it from launching. This has been reported to the team, but if you encounter this repeatedly please report this issue to the GitHub Desktop": "GitHub Desktop 遇到严重错误，无法启动。错误已报告给开发团队。如果问题反复出现，请反馈至 GitHub Desktop 的",
+      "issue tracker": "问题跟踪页面",
+      "GitHub Desktop has encountered an unrecoverable error and will need to restart. This has been reported to the team, but if you encounter this repeatedly please report this issue to the GitHub Desktop": "GitHub Desktop 遇到无法恢复的错误，需要重启。错误已报告给开发团队。如果问题反复出现，请反馈至 GitHub Desktop 的",
+      "Exit and restart": "退出并重启"
+    }
+  },
+  "ui/repository-account/manage-account-repositories-dialog.tsx": {
+    "jsx": {
+      "There are no repositories on ": "在 ",
+      " to assign to @": " 上没有可分配给 @",
+      "Choose the repositories on ": "请选择 ",
+      " that should use @": " 上的仓库，使用 @",
+      " for GitHub API requests and HTTPS authentication. This does not change your Git remotes. If you've configured a separate commit name and email for each account in Git settings, this also determines the name and email used for commits in these repositories.": " 进行 GitHub API 请求和 HTTPS 身份验证。此操作不会更改 Git 远程仓库。如果你在 Git 设置中为每个账户单独配置了提交姓名和邮箱，此处的选择也将决定这些仓库使用的提交姓名和邮箱。",
+      " selected": " 已选中",
+      "Select all": "全选",
+      "Select none": "取消全选",
+      "No repositories match your filter.": "没有符合筛选条件的仓库。",
+      "Unselecting a repository assigned to @": "取消选择已分配给 @",
+      " leaves it unassigned; other unselected repositories keep their current account.": " 的仓库会解除该分配。其他未选中的仓库将保留当前账户。",
+      " of ": " / "
+    },
+    "prop:placeholder": {
+      "Filter repositories": "筛选仓库"
+    },
+    "prop:ariaLabel": {
+      "Filter repositories": "筛选仓库"
+    },
+    "prop:aria-label": {
+      "Repositories on {0}": "{0} 上的仓库"
+    },
+    "prop:title": {
+      "Manage repositories for @{0}": "管理 @{0} 的仓库"
+    },
+    "copy": {
+      "Assign selected": "分配选中的仓库",
+      "Unassigned": "未分配",
+      "@{0} (this account)": "@{0}（当前账户）",
+      "@{0} (signed out)": "@{0}（已退出登录）"
+    }
+  },
+  "main-process/menu/build-test-menu.ts": {
+    "prop:label": {
+      "Command Line Tool": "命令行工具",
+      "Install": "安装",
+      "Uninstall": "卸载",
+      "Confirm Committing Conflicted Files": "确认提交存在冲突的文件",
+      "Discarded Changes Will Be Unrecoverable": "放弃后将无法恢复更改",
+      "Do you want to fork this repository?": "要为此仓库创建 Fork 吗？",
+      "Newer Commits On Remote": "远程仓库有更新的提交",
+      "Files Too Large": "文件过大",
+      "Generic Git Authentication": "Git 通用身份验证",
+      "Invalidated Account Token": "账户令牌已失效",
+      "Push Rejected": "推送被拒绝",
+      "Re-Authorization Required": "需要重新授权",
+      "Unable to Locate Git": "找不到 Git",
+      "Unable to Open External Editor": "无法打开外部编辑器",
+      "Unable to Open Shell": "无法打开终端",
+      "Untrusted Server": "不受信任的服务器",
+      "Update Existing Git LFS Filters?": "更新现有的 Git LFS 筛选器？",
+      "Upstream Already Exists": "上游仓库已存在",
+      "Crash main process…": "使主进程崩溃…",
+      "Crash renderer process…": "使渲染进程崩溃…",
+      "Prune branches": "清理分支",
+      "Show notification": "显示通知",
+      "Dispatch CLI action": "执行命令行操作",
+      "Send stats": "发送统计数据",
+      "Show popup": "显示弹窗",
+      "Release notes": "发行说明",
+      "Thank you": "致谢",
+      "Show App Error": "显示应用错误",
+      "Octicons": "Octicons 图标",
+      "About dialog (test mode)": "关于对话框（测试模式）",
+      "Copilot snapshot card": "Copilot 用量概览卡片",
+      "Token expiration": "令牌到期时间",
+      "Show banner": "显示横幅",
+      "Update banner": "更新横幅",
+      "Update banner (priority)": "重要更新横幅",
+      "Showcase Update banner": "新功能更新横幅",
+      "Arm64 banner": "Arm64 横幅",
+      "Reorder Successful": "提交重新排序成功",
+      "Reorder Undone": "已撤销重新排序",
+      "Cherry Pick Conflicts": "选取提交时发生冲突",
+      "Merge Successful": "合并成功",
+      "OS Version No Longer Supported": "不再支持当前操作系统版本",
+      "Show Error Dialogs": "显示错误对话框"
+    }
+  },
+  "main-process/main.ts": {
+    "prop:title": {
+      "Reveal Repository in Finder?": "在访达中显示仓库？"
+    },
+    "prop:message": {
+      "This repository might be an application.": "此仓库可能是一个应用程序。"
+    },
+    "prop:detail": {
+      "Opening it directly could run software. You can reveal and select it in Finder without opening it.": "直接打开可能会运行软件。可以在访达中显示并选中它，避免直接打开。"
+    },
+    "copy": {
+      "Reveal in Finder": "在访达中显示",
+      "Cancel": "取消"
+    }
+  },
+  "lib/progress/lfs.ts": {
+    "prop:text": {
+      "{0} {1} ({2} out of an estimated {3} completed, {4})": "{0} {1}（已完成 {2}，预计共 {3}，{4}）"
+    },
+    "copy": {
+      "Checking out": "正在检出"
+    }
+  },
+  "lib/stores/app-store.ts": {
+    "prop:title": {
+      "Refreshing repository": "正在刷新仓库"
+    },
+    "prop:description": {
+      "Checking out": "正在检出",
+      "Fast-forwarding branches": "正在快进分支"
+    },
+    "copy": {
+      "Pushing to {0}": "正在推送到 {0}",
+      "Refreshing repository": "正在刷新仓库",
+      "No suitable editors installed for GitHub Desktop to launch. Install {0} for your platform and restart GitHub Desktop to try again.": "没有适用于 GitHub Desktop 的编辑器。请安装适用于本平台的 {0}，重启 GitHub Desktop 后重试。",
+      "The following paths aren't Git repositories:\n\n{0}{1}": "以下路径不是 Git 仓库：\n\n{0}{1}",
+      "Unable to initialize cherry-pick progress. No commits provided.": "未提供要选取的提交，无法初始化进度。"
+    }
+  },
+  "lib/stores/notifications-store.ts": {
+    "prop:title": {
+      "Pull Request checks failed": "拉取请求检查失败"
+    }
+  },
+  "ui/lib/tooltip.tsx": {
+    "copy": {
+      "Unknown direction {0}": "未知方向 {0}"
+    }
+  },
+  "ui/octicons/status.ts": {
+    "copy": {
+      "Unknown file status {0}": "未知文件状态 {0}"
+    }
+  },
+  "ui/repositories-list/group-repositories.ts": {
+    "copy": {
+      "Unknown repository group kind {0}": "未知仓库分组类型 {0}"
+    }
+  },
+  "ui/lib/rich-text.tsx": {
+    "copy": {
+      "Unknown token type: {0}": "未知标记类型：{0}"
+    }
+  },
+  "ui/lib/popover.tsx": {
+    "copy": {
+      "Unknown anchor position": "未知锚点位置"
+    }
+  },
+  "ui/changes/commit-warning.tsx": {
+    "copy": {
+      "Unexpected icon value {0}": "未预期的图标值 {0}"
+    }
+  },
+  "ui/repository-settings/fork-contribution-target-description.tsx": {
+    "jsx": {
+      "Pull requests targeting ": "目标仓库为 ",
+      "will be shown in the pull request list.": "的拉取请求将显示在拉取请求列表中。",
+      "Issues will be created in ": "议题将创建在 ",
+      "\"View on GitHub\" will open ": "“在 GitHub 上查看”将在浏览器中打开 ",
+      "in the browser.": "。",
+      "New branches will be based on": "新分支将基于",
+      "'s default branch.": "的默认分支创建。",
+      "Autocompletion of user and issues will be based on": "用户和议题的自动补全将基于"
+    }
+  },
+  "ui/app-menu/menu-pane.tsx": {
+    "copy": {
+      "Unsupported key": "不支持的按键"
+    }
+  },
+  "ui/toolbar/button.tsx": {
+    "copy": {
+      "Unknown button style: {0}": "未知按钮样式：{0}"
+    }
+  },
+  "ui/toolbar/dropdown.tsx": {
+    "copy": {
+      "Unknown dropdown state {0}": "未知下拉列表状态 {0}"
+    }
+  },
+  "ui/copilot-animation/copilot-animation.tsx": {
+    "copy": {
+      "Unknown animation phase: {0}": "未知动画阶段：{0}"
+    }
+  },
+  "ui/diff/syntax-highlighting/index.ts": {
+    "copy": {
+      "Unknown file change type": "未知文件更改类型"
+    }
+  },
+  "ui/lib/action-status-icon.tsx": {
+    "copy": {
+      "Unknown state: {0}": "未知状态：{0}"
+    }
+  },
+  "ui/lib/input-description/input-description.tsx": {
+    "copy": {
+      "Unknown input type  {0}": "未知输入类型 {0}"
+    }
+  },
+  "ui/lib/sign-in.tsx": {
+    "copy": {
+      "Unknown sign-in step: {0}": "未知登录步骤：{0}"
+    }
+  },
+  "ui/terms-and-conditions/terms-and-conditions.tsx": {
+    "prop:title": {
+      "GitHub Open Source Applications Terms and Conditions": "GitHub 开源应用程序条款和条件（非官方中文译文）"
+    },
+    "jsx": {
+      "Connecting to GitHub": "连接到 GitHub",
+      "If you configure the Software to work with one or more accounts on the GitHub.com website or with an instance of GitHub Enterprise Server, your use of the Software will also be governed your applicable GitHub.com website Terms of Service and/or the license agreement applicable to your instance of GitHub Enterprise (\"GitHub Terms\").": "如果你将本软件配置为与 GitHub.com 网站上的一个或多个账户或 GitHub Enterprise Server 实例配合使用，你对本软件的使用还受适用的 GitHub.com 网站服务条款和／或适用于你的 GitHub Enterprise 实例的许可协议（“GitHub 条款”）约束。",
+      "Any use of the Software that violates your applicable GitHub Terms will also be a violation of these Application Terms.": "任何违反适用 GitHub 条款的软件使用行为，也将构成对本应用程序条款的违反。",
+      "Open Source Licenses and Notices": "开源许可证和声明",
+      "The open source license for the Software is included in the \"Open Source Notices\" documentation that is included with the Software. That documentation also includes copies of all applicable open source licenses.": "本软件的开源许可证载于随软件提供的“开源声明”文档中。该文档还包含所有适用开源许可证的副本。",
+      "To the extent the terms of the licenses applicable to open source components require GitHub to make an offer to provide source code in connection with the Software, such offer is hereby made, and you may exercise it by contacting GitHub:": "若开源组件适用的许可证要求 GitHub 提出提供源代码的要约，GitHub 特此提出该要约。你可以通过以下方式联系 GitHub 以行使此项权利：",
+      "contact": "联系我们",
+      "Unless otherwise agreed to in writing with GitHub, your agreement with GitHub will always include, at a minimum, these Application Terms. Open source software licenses for the Software's source code constitute separate written agreements. To the limited extent that the open source software licenses expressly supersede these Application Terms, the open source licenses govern your agreement with GitHub for the use of the Software or specific included components of the Software.": "除非与 GitHub 另有书面约定，你与 GitHub 之间的协议始终至少包含本应用程序条款。适用于本软件源代码的开源软件许可证构成独立的书面协议。仅在开源软件许可证明确取代本应用程序条款的范围内，你与 GitHub 就本软件或其中特定组件的使用所达成的协议以开源许可证为准。",
+      "GitHub's Logos": "GitHub 标志",
+      "The license grant included with the Software is not for GitHub's trademarks, which include the Software logo designs. GitHub reserves all trademark and copyright rights in and to all GitHub trademarks. GitHub's logos include, for instance, the stylized designs that include \"logo\" in the file title in the \"logos\" folder.": "本软件附带的许可授权不涵盖 GitHub 的商标，包括本软件的标志设计。GitHub 保留对其所有商标的全部商标权和著作权。例如，GitHub 的标志包括“logos”文件夹内文件名中含有“logo”的图形设计。",
+      "The names GitHub, GitHub Desktop, GitHub for Mac, GitHub for Windows, Atom, the Octocat, and related GitHub logos and/or stylized names are trademarks of GitHub. You agree not to display or use these trademarks in any manner without GitHub's prior, written permission, except as allowed by GitHub's Logos and Usage Policy:": "GitHub、GitHub Desktop、GitHub for Mac、GitHub for Windows、Atom、Octocat 这些名称以及相关的 GitHub 标志和／或艺术化名称均为 GitHub 的商标。除 GitHub 标志及使用政策所允许的情形外，你同意未经 GitHub 事先书面许可，不以任何方式展示或使用这些商标。请参阅",
+      "logos": "标志及使用政策",
+      "Privacy": "隐私",
+      "The Software may collect personal information. You may control what information the Software collects in the settings panel. If the Software does collect personal information on GitHub's behalf, GitHub will process that information in accordance with the": "本软件可能收集个人信息。你可以在设置面板中控制软件收集哪些信息。如果本软件代表 GitHub 收集个人信息，GitHub 将依据以下声明处理这些信息：",
+      "GitHub Privacy Statement": "GitHub 隐私声明",
+      "Additional Services": "附加服务",
+      "Auto-Update Services": "自动更新服务",
+      "The Software may include an auto-update service (\"Service\"). If you choose to use the Service or you download Software that automatically enables the Service, GitHub will automatically update the Software when a new version is available.": "本软件可能包含自动更新服务（“服务”）。如果你选择使用该服务，或下载了自动启用该服务的软件，GitHub 将在有新版本可用时自动更新本软件。",
+      "Disclaimers and Limitations of Liability": "免责声明与责任限制",
+      "GitHub reserves the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Service (or any part thereof) with or without notice. GitHub shall not be liable to you or to any third-party for any price change, suspension or discontinuance of the Service.": "GitHub 保留随时修改、暂时中止或永久终止本服务或其中任何部分的权利，无论是否另行通知。对于服务的任何价格变动、暂停或终止，GitHub 均不对你或任何第三方承担责任。",
+      "Miscellanea": "其他条款",
+      "No Waiver. The failure of GitHub to exercise or enforce any right or provision of these Application Terms shall not constitute a waiver of such right or provision.": "不放弃权利。GitHub 未行使任何权利或未执行本应用程序条款中的任何规定，不构成对该权利或规定的放弃。",
+      "Entire Agreement. These Application Terms, together with any applicable Privacy Notices, constitutes the entire agreement between you and GitHub and governs your use of the Software, superseding any prior agreements between you and GitHub (including, but not limited to, any prior versions of the Application Terms).": "完整协议。本应用程序条款与任何适用的隐私声明共同构成你与 GitHub 之间的完整协议，约束你对本软件的使用，并取代你与 GitHub 之前达成的任何协议，包括但不限于本应用程序条款的任何先前版本。",
+      "Governing Law. You agree that these Application Terms and your use of the Software are governed under California law and any dispute related to the Software must be brought in a tribunal of competent jurisdiction located in or near San Francisco, California.": "适用法律。你同意，本应用程序条款及你对本软件的使用受加利福尼亚州法律管辖。与本软件有关的任何争议必须提交至位于加利福尼亚州旧金山市或附近具有管辖权的审判机构。",
+      "Third-Party Packages. The Software supports third-party \"Packages\" which may modify, add, remove, or alter the functionality of the Software. These Packages are not covered by these Application Terms and may include their own license which governs your use of that particular package.": "第三方软件包。本软件支持第三方“软件包”，这些软件包可能修改、增加、移除或改变本软件的功能。本应用程序条款不适用于这些软件包。它们可能各自附有许可协议，约束你对相应软件包的使用。",
+      "License to GitHub Policies. These Application Terms are licensed under the": "GitHub 政策的许可。本应用程序条款采用",
+      "Creative Commons Attribution license": "知识共享署名许可协议",
+      ". You may use it freely under the terms of the Creative Commons license.": "。你可以根据该知识共享许可协议的条款自由使用本应用程序条款。",
+      "Contact Us. Please send any questions about these Application Terms to ": "联系我们。如对本应用程序条款有任何疑问，请发送邮件至 ",
+      "These GitHub Open Source Applications Terms and Conditions (\"Application Terms\") are a legal agreement between you (either as an individual or on behalf of an entity) and GitHub, Inc. regarding your use of GitHub's applications, such as GitHub Desktop™ and associated documentation (\"Software\"). These Application Terms apply to the executable code version of the Software. Source code for the Software is available separately and free of charge under open source software license agreements. If you do not agree to all of the terms in these Application Terms, do not download, install, use, or copy the Software.": "本《GitHub 开源应用程序条款和条件》（“应用程序条款”）是你（个人或代表某一实体）与 GitHub, Inc. 就使用 GitHub 应用程序（如 GitHub Desktop™）及相关文档（“软件”）订立的法律协议。本应用程序条款适用于软件的可执行代码版本。软件源代码可依据开源软件许可协议另行免费获取。如果你不同意本应用程序条款的全部内容，请勿下载、安装、使用或复制本软件。",
+      "THE SERVICE IS PROVIDED ON AN \"AS IS\" BASIS, AND NO WARRANTY, EITHER EXPRESS OR IMPLIED, IS GIVEN. YOUR USE OF THE SERVICE IS AT YOUR SOLE RISK. GitHub does not warrant that (i) the Service will meet your specific requirements; (ii) the Service is fully compatible with any particular platform; (iii) your use of the Service will be uninterrupted, timely, secure, or error-free; (iv) the results that may be obtained from the use of the Service will be accurate or reliable; (v) the quality of any products, services, information, or other material purchased or obtained by you through the Service will meet your expectations; or (vi) any errors in the Service will be corrected.": "服务按“现状”提供，不附带任何明示或默示的保证。使用本服务的风险完全由你自行承担。GitHub 不保证以下事项：（一）服务能满足你的特定需求；（二）服务与任何特定平台完全兼容；（三）你使用服务时不会中断、延迟、出现安全问题或错误；（四）使用服务所得的结果准确可靠；（五）通过服务购买或获得的任何产品、服务、信息或其他材料的质量符合你的期望；（六）服务中的任何错误都将得到纠正。",
+      "YOU EXPRESSLY UNDERSTAND AND AGREE THAT GITHUB SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA OR OTHER INTANGIBLE LOSSES (EVEN IF GITHUB HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RELATED TO THE SERVICE, including, for example: (i) the use or the inability to use the Service; (ii) the cost of procurement of substitute goods and services resulting from any goods, data, information or services purchased or obtained or messages received or transactions entered into through or from the Service; (iii) unauthorized access to or alteration of your transmissions or data; (iv) statements or conduct of any third-party on the Service; (v) or any other matter relating to the Service.": "你明确理解并同意，GitHub 不对与本服务有关的任何直接、间接、附带、特殊、后果性或惩罚性损害承担责任，包括但不限于利润、商誉、使用机会、数据或其他无形损失造成的损害，即使 GitHub 已被告知可能发生此类损害。相关情形包括但不限于：（一）使用或无法使用本服务；（二）因通过本服务或从本服务购买或获取商品、数据、信息或服务，接收消息或达成交易而产生的采购替代商品和服务的费用；（三）未经授权访问或更改你的传输内容或数据；（四）任何第三方在本服务上的言论或行为；（五）与本服务有关的任何其他事项。",
+      "No Modifications; Complete Agreement. These Application Terms may only be modified by a written amendment signed by an authorized representative of GitHub, or by the posting by GitHub of a revised version. These Application Terms, together with any applicable Open Source Licenses and Notices and GitHub's Privacy Statement, represent the complete and exclusive statement of the agreement between you and us. These Application Terms supersede any proposal or prior agreement oral or written, and any other communications between you and GitHub relating to the subject matter of these terms.": "修改限制与完整协议。本应用程序条款只能通过 GitHub 授权代表签署书面修订文件或由 GitHub 发布修订版本的方式修改。本应用程序条款与任何适用的开源许可证和声明以及 GitHub 隐私声明共同构成你与我们之间协议的完整且唯一的表述。本应用程序条款取代与其主题相关的任何提议、先前的口头或书面协议以及你与 GitHub 之间的任何其他沟通。"
+    }
+  },
+  "ui/multi-commit-operation/multi-commit-operation.tsx": {
+    "copy": {
+      "Unknown multi commit operation kind of {0}.": "未知的多提交操作类型：{0}。"
+    }
+  },
+  "ui/notifications/pull-request-comment-like.tsx": {
+    "jsx": {
+      " your pull request": "你的拉取请求"
+    },
+    "prop:title": {
+      "Pull request markdown comment": "拉取请求的 Markdown 评论"
+    }
+  },
+  "ui/test-notifications/test-notifications.tsx": {
+    "jsx": {
+      "You need to": "你需要",
+      "grant permission": "授予权限",
+      "to display these notifications from GitHub Desktop.": "才能显示 GitHub Desktop 发出的这些通知。",
+      " GitHub Desktop has no permission to display notifications. Please, enable them in the": " GitHub Desktop 没有显示通知的权限，请在以下位置启用：",
+      "Notifications Settings": "通知设置",
+      "Make sure notifications are ": "请确保已",
+      " for GitHub Desktop in the": " GitHub Desktop 的通知，设置入口：",
+      "Select the type of notification to display:": "选择要显示的通知类型：",
+      "Done!": "完成！",
+      "No pull requests found": "未找到拉取请求",
+      "Pull requests for ": "以下仓库的拉取请求：",
+      "No reviews found": "未找到审查记录",
+      "Reviews:": "审查记录：",
+      "No comments found": "未找到评论",
+      "Comments:": "评论：",
+      "by ": "作者：",
+      "Review without body": "无正文的审查",
+      " (Draft)": "（草稿）"
+    },
+    "copy": {
+      "Unknown flow type: {0}": "未知流程类型：{0}",
+      "Unknown step: {0}": "未知步骤：{0}",
+      "Open in browser: {0}": "在浏览器中打开：{0}",
+      "Open pull request #{0} in browser": "在浏览器中打开拉取请求 #{0}",
+      "properly configured": "正确配置",
+      "enabled": "启用",
+      "Pull Request Review": "拉取请求审查",
+      "Pull Request Comment": "拉取请求评论",
+      "Pull Request Checks Failed": "拉取请求检查失败",
+      "Close": "关闭"
+    },
+    "prop:title": {
+      "Test Notifications": "测试通知"
+    },
+    "prop:cancelButtonText": {
+      "Back": "返回"
+    }
+  },
+  "ui/octicons/icon-preview-dialog.tsx": {
+    "prop:title": {
+      "Icon Preview": "图标预览"
+    }
+  },
+  "ui/cli-action/test-cli-action-dialog.tsx": {
+    "prop:title": {
+      "Dispatch CLI Action": "执行命令行操作"
+    },
+    "jsx": {
+      "Open repository": "打开仓库",
+      "Clone URL": "克隆 URL"
+    },
+    "prop:label": {
+      "Path": "路径",
+      "Branch (optional)": "分支（可选）"
+    },
+    "copy": {
+      "Dispatch": "执行"
+    }
+  },
+  "ui/preferences/test-copilot-snapshot-card-dialog.tsx": {
+    "prop:label": {
+      "Chat messages": "聊天消息",
+      "Code completions": "代码补全",
+      "Premium requests / AI credits": "高级请求／AI 点数",
+      "Session limits": "会话限制",
+      "Weekly limits": "每周限制",
+      "Login": "登录名",
+      "Name": "姓名",
+      "Endpoint": "服务地址",
+      "Avatar URL": "头像 URL",
+      "Enabled": "已启用",
+      "Token-based billing": "按令牌计费",
+      "Unlimited": "无限制",
+      "Entitlement requests": "配额内请求数",
+      "Used requests": "已使用请求数",
+      "Remaining percentage": "剩余百分比",
+      "Overage": "超额用量",
+      "Reset date": "重置日期",
+      "Usage allowed with exhausted quota": "配额耗尽后允许继续使用",
+      "Overage allowed with exhausted quota": "配额耗尽后允许超额使用"
+    },
+    "prop:title": {
+      "Test Copilot Snapshot Card": "测试 Copilot 用量概览卡片"
+    },
+    "jsx": {
+      "AI credits preset": "AI 点数预设",
+      "Rate limit preset": "速率限制预设",
+      "Fake account": "模拟账户"
+    },
+    "copy": {
+      "Done": "完成"
+    }
+  },
+  "ui/preferences/test-token-expiration-dialog.tsx": {
+    "prop:label": {
+      "Expired": "已过期",
+      "In 10 min": "10 分钟后",
+      "In 1h": "1 小时后",
+      "In 62 min": "62 分钟后",
+      "In 8h": "8 小时后",
+      "Account": "账户"
+    },
+    "prop:title": {
+      "Test Token Expiration": "测试令牌到期时间"
+    },
+    "jsx": {
+      "Change Desktop's local access-token expiration, not GitHub's actual token lifetime. Overrides reset on token renewal or app restart. No credentials are displayed or saved by this dialog.": "修改 GitHub Desktop 本地记录的访问令牌到期时间，不影响 GitHub 上令牌的实际有效期。令牌续期或应用重启后，覆盖设置会重置。此对话框不会显示或保存任何凭据。",
+      "Sign in to an account with a refreshable token to test expiration.": "请登录使用可刷新令牌的账户，以测试令牌到期行为。",
+      "Current local expiry:": "当前本地到期时间：",
+      " (overridden)": "（已覆盖）",
+      "Original expiry:": "原到期时间：",
+      "This account does not have a refreshable token. Sign in again with short-lived tokens enabled to test expiration.": "此账户没有可刷新的令牌。请启用短期令牌并重新登录后再测试。",
+      "Expiration (local time)": "到期时间（本地时间）",
+      "Ordinary requests refresh within 10 minutes of expiry. Copilot session creation refreshes within 61 minutes and 1 second. Renewal happens when authenticated work next requests a token.": "普通请求会在令牌到期前 10 分钟内刷新令牌，创建 Copilot 会话时则为到期前 61 分 1 秒内。下次需要身份验证的操作请求令牌时才会续期。",
+      "Reset override": "重置覆盖设置",
+      "Reload details": "重新加载详情"
+    },
+    "copy": {
+      "Apply expiry": "应用到期时间",
+      "Unable to read token expiration. See the log for details.": "无法读取令牌到期时间。详情请查看日志。",
+      "Choose a valid token expiration date and time.": "请选择有效的令牌到期日期和时间。",
+      "Select a signed-in account.": "请选择已登录的账户。",
+      "Unable to change token expiration. See the log for details.": "无法更改令牌到期时间。详情请查看日志。"
+    },
+    "prop:message": {
+      "Original expiration restored.": "已恢复原到期时间。",
+      "Expiration override applied.": "已应用新的到期时间。"
+    }
+  },
+  "ui/lib/test-ui-components/test-ui-components.ts": {
+    "prop:summary": {
+      "Test summary": "测试摘要"
+    },
+    "prop:description": {
+      "Test description": "测试描述"
+    },
+    "copy": {
+      "No suitable editors installed for GitHub Desktop to launch. Install {0} for your platform and restart GitHub Desktop to try again.": "未安装可供 GitHub Desktop 启动的编辑器。请安装适用于你所在平台的 {0}，然后重启 GitHub Desktop 再试。",
+      "Could not find executable for 'Command Prompt' at path 'some/invalid/path'.  Please open Options and select an available shell.": "在路径“some/invalid/path”中找不到“命令提示符”的可执行文件。请打开设置并选择可用的终端。",
+      "Unknown menu event name: {0}": "未知菜单事件名称：{0}"
+    },
+    "prop:message": {
+      "A totally awesome fix that fixes something - #123. Thanks!": "修复了一个问题 - #123。感谢贡献！",
+      "You can now do this new thing that was added here - #456. Thanks!": "现在可以使用新增的功能 - #456。感谢贡献！",
+      "[New] Added fake thank you dialog": "[新增] 添加了模拟致谢对话框"
+    }
+  },
+  "ui/banners/render-banner.tsx": {
+    "jsx": {
+      "Squash of ": "已撤销对以下提交的压缩合并：",
+      " undone.": "。",
+      "Successfully reordered ": "已成功重新排列 ",
+      "Reorder of ": "已撤销对以下提交的重新排序："
+    },
+    "copy": {
+      "Unknown popup type: {0}": "未知弹窗类型：{0}",
+      "commit": "个提交",
+      "commits": "个提交"
+    }
+  },
+  "lib/stores/notifications-debug-store.ts": {
+    "prop:title": {
+      "Pull Request checks failed": "拉取请求检查失败"
+    }
+  },
+  "lib/api.ts": {
+    "copy": {
+      "Rate limited, retry after {0} seconds.": "请求过于频繁，请在 {0} 秒后重试。",
+      "Rate limited, try again in a few minutes.": "请求过于频繁，请几分钟后重试。",
+      "Integration does not have GitHub chat enabled.": "此集成尚未启用 GitHub 聊天功能。",
+      "Client issue: unsupported API version.": "客户端不支持此 API 版本。",
+      "Internal server error, code: {0}, request ID: {1}.": "服务器内部错误，错误码：{0}，请求 ID：{1}。",
+      "Something went wrong. Please, try again later.": "出现错误，请稍后重试。",
+      "Unable to create push protection bypass.\n\n    Repository: {0}/{1}\n    Reason: {2}\n    Placeholder Id: {3}.\n\n    Try again at: {4}": "无法创建推送保护例外。\n\n仓库：{0}/{1}\n原因：{2}\n占位符 ID：{3}\n\n重试地址：{4}"
+    }
+  },
+  "lib/credential-sessions.ts": {
+    "copy": {
+      "Your GitHub session could not be renewed. Please sign in again.": "无法续期 GitHub 会话，请重新登录。"
+    }
+  },
+  "lib/editors/lookup.ts": {
+    "copy": {
+      "The editor '{0}' could not be found. Please open Options and choose an available editor.": "找不到编辑器“{0}”。请打开设置并选择可用的编辑器。"
+    }
+  },
+  "lib/format-date.ts": {
+    "copy": {
+      "Invalid date": "无效日期"
+    }
+  },
+  "lib/managed-commit-identity.ts": {
+    "copy": {
+      "Enter a name.": "请输入姓名。",
+      "Name can’t contain line breaks.": "姓名不能包含换行符。",
+      "Name can’t consist only of punctuation.": "姓名不能只包含标点符号。",
+      "Enter an email.": "请输入邮箱。",
+      "Email can’t contain angle brackets or line breaks.": "邮箱不能包含尖括号或换行符。"
+    }
+  },
+  "lib/oauth-token.ts": {
+    "copy": {
+      "The OAuth token response is invalid.": "OAuth 令牌响应无效。",
+      "The OAuth refresh token was rejected.": "OAuth 刷新令牌被拒绝。",
+      "The OAuth token request timed out.": "OAuth 令牌请求超时。",
+      "The OAuth token request failed.": "OAuth 令牌请求失败。"
+    }
+  },
+  "lib/shells/shared.ts": {
+    "copy": {
+      "Could not find executable for '{0}' at path '{1}'.  Please open {2} and select an available shell.": "找不到“{0}”的可执行文件，路径为“{1}”。请打开{2}并选择可用的终端。",
+      "Platform not currently supported for launching shells: win32": "当前平台不支持启动终端：win32",
+      "Could not find executable for custom shell at path '{0}'.  Please open {1} and select an available shell.": "在“{0}”中找不到自定义终端的可执行文件。请打开{1}并选择可用的终端。"
+    }
+  },
+  "lib/shells/win32.ts": {
+    "copy": {
+      "Unknown shell: {0}": "未知终端：{0}"
+    }
+  },
+  "lib/status.ts": {
+    "copy": {
+      "Using the added file{0}": "已使用新增的文件{0}",
+      "Using the modified file{0}": "已使用修改后的文件{0}",
+      "Using the deleted file{0}": "已使用删除的文件{0}",
+      "Use the added file{0}": "使用新增的文件{0}",
+      "Use the modified file{0}": "使用修改后的文件{0}",
+      "Do not include this file": "不包含此文件",
+      "New": "新增",
+      "Modified": "已修改",
+      "Deleted": "已删除",
+      "Renamed": "已重命名",
+      "Conflicted": "存在冲突",
+      "Resolved": "已解决",
+      "Copied": "已复制",
+      " from {0}": "（来自 {0}）",
+      " on {0}": "（位于 {0}）"
+    }
+  },
+  "lib/assisted-commit/selection.ts": {
+    "copy": {
+      "Restored selected changes no longer match their verified diff. Review and reselect current changes.": "恢复的选择与已验证的差异不再一致。请检查并重新选择当前更改。",
+      "Restored selected files changed before refresh or commit admission. Review and reselect current changes.": "刷新或提交前，恢复选择的文件已发生变化。请检查并重新选择当前更改。",
+      "Restored selected changes changed before manual commit admission. Review and reselect current changes.": "手动提交前，恢复的选择已发生变化。请检查并重新选择当前更改。",
+      "The original partial selection became whole-file selection during refresh. Review and reselect current changes.": "刷新时，原先选择的部分内容变为整个文件。请检查并重新选择当前更改。",
+      "The selected partial diff no longer matches its original basis. Review and reselect current changes.": "所选部分差异已与原始内容不符。请检查并重新选择当前更改。",
+      "Selected files changed while their selection was being verified. Review and reselect current changes.": "验证选择时文件发生了变化。请检查并重新选择当前更改。",
+      "Selected files changed while waiting. Retry refresh and reselect current changes.": "等待时所选文件发生了变化。请重新刷新并选择当前更改。",
+      "The original partial diff could not be verified. Review and reselect current changes.": "无法验证原先选中的部分差异。请检查并重新选择当前更改。",
+      "Selected files changed while checking cancellation. Retry refresh and reselect current changes.": "检查取消状态时所选文件发生了变化。请重新刷新并选择当前更改。",
+      "Repository or selected files changed during refresh. Retry refresh before committing.": "刷新时仓库或所选文件发生了变化。请在提交前重新刷新。",
+      "Selected files changed while restoring selection. Retry refresh after editing stops.": "恢复选择时所选文件发生了变化。请在停止编辑后再次刷新。",
+      "The intended branch or HEAD changed before capture. Review the repository and try again.": "创建快照前目标分支或 HEAD 已改变。请检查仓库后重试。"
+    }
+  },
+  "lib/assisted-commit/context.ts": {
+    "copy": {
+      "Assisted commit run was replaced": "辅助提交任务已被替换",
+      "The selected changes or commit options changed. Review your selection and try again.": "所选更改或提交选项发生了变化。请检查选择后重试。",
+      "Select changes or enable Allow empty commit": "请选择更改，或启用“允许空提交”",
+      "Selected files changed while waiting. Review your selection and try again.": "等待时所选文件发生了变化。请检查选择后重试。"
+    }
+  },
+  "lib/assisted-commit/readers.ts": {
+    "copy": {
+      "Assisted commit selection refresh failed": "无法刷新辅助提交的选择"
+    }
+  },
+  "lib/assisted-commit/selection-display.ts": {
+    "copy": {
+      "The original partial diff changed during display refresh. Review and reselect current changes.": "刷新显示时原先选中的部分差异发生了变化。请检查并重新选择当前更改。",
+      "The selected diff changed during refresh. Review and reselect current changes.": "刷新时所选差异发生了变化。请检查并重新选择当前更改。",
+      "Selected files changed while their diff was being verified. Review and reselect current changes.": "验证差异时所选文件发生了变化。请检查并重新选择当前更改。"
+    }
+  },
+  "lib/assisted-commit/state.ts": {
+    "copy": {
+      "Assisted commit run was replaced": "辅助提交任务已被替换",
+      "Assisted commit run needs attention": "辅助提交需要你处理",
+      "Finish or cancel the assisted commit run before changing this repository": "请先完成或取消辅助提交任务，再修改此仓库",
+      "Assisted commit selections are still being verified": "正在验证辅助提交的选择",
+      "An assisted commit run depends on files or Git metadata in this directory": "辅助提交任务正在使用此目录中的文件或 Git 元数据"
+    }
+  },
+  "lib/assisted-commit/recovery.ts": {
+    "copy": {
+      "Selected files changed before the assisted run could start": "辅助提交启动前，所选文件已发生变化",
+      "Assisted commit failed and recovery needs attention": "辅助提交失败，恢复操作需要你处理",
+      "Assisted commit stopped, but Desktop could not refresh the changes": "辅助提交已停止，但 GitHub Desktop 无法刷新更改"
+    }
+  },
+  "lib/assisted-commit/coordinator.ts": {
+    "copy": {
+      "Finish the current Git operation before starting assisted commits": "开始辅助提交前，请先完成当前 Git 操作",
+      "Another assisted run uses these working files or shared Git metadata": "另一项辅助提交正在使用这些工作文件或共享的 Git 元数据",
+      "Assisted commit settlement failed": "辅助提交收尾失败"
+    }
+  },
+  "lib/assisted-commit/execution.ts": {
+    "copy": {
+      "The first-click commit request changed. Review your selection and try again.": "首次点击时的提交请求已改变。请检查选择后重试。",
+      "Selected files changed after the first-click request. Review and reselect current changes.": "首次点击后所选文件发生了变化。请检查并重新选择当前更改。",
+      "Assisted commit consent was declined": "未同意辅助提交",
+      "The commit author, committer or branch does not meet this repository's rules": "提交作者、提交者或分支不符合此仓库的规则",
+      "The generated commit message \"{0}\" does not meet this repository's rules": "生成的提交信息“{0}”不符合此仓库的规则",
+      "The created commit message, author or committer does not meet repository rules": "生成的提交信息、作者或提交者不符合仓库规则"
+    }
+  },
+  "lib/editors/launch.ts": {
+    "copy": {
+      "Could not find executable for {0} at path '{1}'. Please open {2} and select an available editor.": "找不到 {0} 的可执行文件，路径为“{1}”。请打开{2}并选择可用的编辑器。",
+      "Something went wrong while trying to start {0}. Please open {1} and try another editor.": "启动 {0} 时出错。请打开{1}并尝试其他编辑器。"
+    }
+  },
+  "lib/stores/helpers/create-tutorial-repository.ts": {
+    "copy": {
+      "Creating repository on {0}": "正在 {0} 上创建仓库",
+      "Initializing local repository": "正在初始化本地仓库",
+      "Pushing repository to {0}": "正在推送仓库到 {0}",
+      "Finalizing tutorial repository": "正在完成教程仓库设置"
+    }
+  },
+  "lib/stores/copilot-store.ts": {
+    "copy": {
+      "Extra high": "极高",
+      "Commit message generation was cancelled": "已取消生成提交信息",
+      "Copilot conflict resolution aborted": "已中止 Copilot 冲突解决"
+    }
+  },
+  "lib/stores/git-store.ts": {
+    "copy": {
+      "Reverting first commit": "正在还原首次提交"
+    }
+  },
+  "lib/stores/cloning-repositories-store.ts": {
+    "copy": {
+      "Cloning into {0}": "正在克隆到 {0}"
+    }
+  },
+  "lib/stores/upstream-already-exists-error.ts": {
+    "copy": {
+      "The remote '{0}' already exists": "远程仓库“{0}”已存在"
+    }
+  },
+  "ui/lib/plural.ts": {
+    "fragment": {
+      "s": ""
+    }
+  },
+  "ui/multi-commit-operation/base-rebase.tsx": {
+    "copy": {
+      "{0} commit": "{0} 次提交"
+    }
+  },
+  "ui/multi-commit-operation/rebase.tsx": {
+    "copy": {
+      "rebasing": "正在变基"
+    }
+  },
+  "lib/git/apply.ts": {
+    "git-message": {
+      "File diff is too large to generate a partial commit: {0}": "文件差异过大，无法生成部分提交：{0}"
+    }
+  },
+  "lib/git/checkout.ts": {
+    "git-message": {
+      "Checking out branch {0}": "正在检出分支 {0}",
+      "Switching to branch": "正在切换分支",
+      "Checking out commit": "正在检出提交"
+    }
+  },
+  "lib/git/config.ts": {
+    "git-message": {
+      "Unable to locate the logical global Git configuration path.": "无法定位全局 Git 配置路径。",
+      "A directory exception requires an absolute path.": "添加目录例外必须使用绝对路径。",
+      "A directory exception must refer to a single directory.": "目录例外只能指向一个目录。"
+    }
+  },
+  "lib/git/core.ts": {
+    "git-message": {
+      "Authentication failed. Some common reasons include:\n\n- You are not logged in to your account: see File > Options.\n- You may need to log out and log back in to refresh your token.\n- You do not have permission to access this repository.\n- The repository is archived on GitHub. Check the repository settings to confirm you are still permitted to push commits.\n- If you use SSH authentication, check that your key is added to the ssh-agent and associated with your account.\n- If you use SSH authentication, ensure the host key verification passes for your repository hosting service.\n- If you used username / password authentication, you might need to use a Personal Access Token instead of your account password. Check the documentation of your repository hosting service.": "身份验证失败。常见原因如下：\n\n- 账户尚未登录，请查看“文件 > 设置”。\n- 可能需要退出并重新登录以刷新令牌。\n- 你没有访问此仓库的权限。\n- 仓库已在 GitHub 上归档。请检查仓库设置，确认你仍有权推送提交。\n- 使用 SSH 验证时，请确保密钥已添加到 ssh-agent 并关联到你的账户。\n- 使用 SSH 验证时，请确保仓库托管服务的主机密钥验证通过。\n- 如果使用用户名和密码验证，可能需要改用个人访问令牌代替账户密码。请参阅仓库托管服务的文档。",
+      "Unsupported git configuration value.": "不支持此 Git 配置值。",
+      "Unsupported value '{0}' for git config key '{1}'": "值“{0}”不适用于 Git 配置项“{1}”。",
+      "The SSH key is unverified.": "SSH 密钥尚未验证。",
+      "The remote disconnected. Check your Internet connection and try again.": "远程连接已断开。请检查网络连接后重试。",
+      "The host is down. Check your Internet connection and try again.": "主机无法访问。请检查网络连接后重试。",
+      "We found some conflicts while trying to rebase. Please resolve the conflicts before continuing.": "变基时发生冲突。请先解决冲突再继续。",
+      "We found some conflicts while trying to merge. Please resolve the conflicts and commit the changes.": "合并时发生冲突。请解决冲突并提交更改。",
+      "The repository does not seem to exist anymore. You may not have access, or it may have been deleted or renamed.": "找不到该仓库。你可能没有访问权限，或者仓库已被删除或重命名。",
+      "The repository has been updated since you last pulled. Try pulling before pushing.": "自上次拉取以来仓库已有更新。请先拉取再推送。",
+      "Could not delete the branch. It was probably already deleted.": "无法删除分支。该分支可能已被删除。",
+      "The branch is the repository's default branch and cannot be deleted.": "无法删除仓库的默认分支。",
+      "To finish reverting, please merge and commit the changes.": "请合并并提交更改以完成还原。",
+      "There aren’t any changes left to apply.": "没有剩余的更改可以应用。",
+      "There aren’t any remote branches that match the current branch.": "没有与当前分支匹配的远程分支。",
+      "There are no changes to commit.": "没有可提交的更改。",
+      "A submodule was removed from .gitmodules, but the folder still exists in the repository. Delete the folder, commit the change, then try again.": "子模块已从 .gitmodules 移除，但其文件夹仍在仓库中。请删除该文件夹、提交更改，然后重试。",
+      "A submodule points to a location which does not exist.": "子模块指向的位置不存在。",
+      "A submodule points to a commit which does not exist.": "子模块指向的提交不存在。",
+      "Permission denied.": "权限不足。",
+      "This is not something we can merge.": "无法合并此项。",
+      "This is not something we can rebase.": "无法对此项进行变基。",
+      "The merge you attempted is not a fast-forward, so it cannot be performed on an empty branch.": "本次合并不是快进合并，无法在空分支上执行。",
+      "The requested changes conflict with one or more files in the repository.": "请求的更改与仓库中的一个或多个文件冲突。",
+      "A branch with that name already exists.": "已存在同名分支。",
+      "Bad revision.": "无效的修订版本。",
+      "This is not a git repository.": "这不是 Git 仓库。",
+      "This branch is protected from force-push operations.": "此分支受保护，无法强制推送。",
+      "This branch is protected and any changes requires an approved review. Open a pull request with changes targeting this branch instead.": "此分支受保护，更改必须通过审查。请改为创建以此分支为目标的拉取请求。",
+      "The push operation includes a file which exceeds GitHub's file size restriction of 100MB. Please remove the file from history and try again.": "推送的文件超过 GitHub 的 100 MB 大小限制。请从历史记录中移除该文件后重试。",
+      "The branch name cannot be a 40-character string of hexadecimal characters, as this is the format that Git uses for representing objects.": "分支名不能是由 40 个十六进制字符组成的字符串，因为 Git 使用该格式表示对象。",
+      "The force push has been rejected for the current branch.": "当前分支的强制推送被拒绝。",
+      "A ref cannot be longer than 255 characters.": "引用名称不能超过 255 个字符。",
+      "Unable to merge unrelated histories in this repository.": "无法合并此仓库中互不相关的历史记录。",
+      "Cannot push these commits as they contain an email address marked as private on GitHub. To push anyway, visit https://github.com/settings/emails, uncheck \"Keep my email address private\", then switch back to GitHub Desktop to push your commits. You can then enable the setting again.": "无法推送这些提交，因为其中包含在 GitHub 上标为私密的邮箱。若仍要推送，请访问 https://github.com/settings/emails ，取消勾选“将我的邮箱地址设为私密”，然后返回 GitHub Desktop 推送提交。之后可重新启用此设置。",
+      "Git LFS attribute found in global Git configuration does not match expected value.": "全局 Git 配置中的 Git LFS 属性与预期值不符。",
+      "This branch cannot be deleted from the remote repository because it is marked as protected.": "此分支受保护，无法从远程仓库删除。",
+      "The push was rejected by the remote server because a required status check has not been satisfied.": "由于未通过必要的状态检查，远程服务器拒绝了推送。",
+      "The branch could not be renamed.": "无法重命名分支。",
+      "The path does not exist on disk.": "磁盘上不存在该路径。",
+      "The object was not found in the Git repository.": "在 Git 仓库中找不到该对象。",
+      "This path is not a valid path inside the repository.": "此路径不是仓库内的有效路径。",
+      "A lock file already exists in the repository, which blocks this operation from completing.": "仓库中已存在锁文件，无法完成此操作。",
+      "There is no merge in progress, so there is nothing to abort.": "当前没有正在进行的合并，无需中止。",
+      "The remote branch does not exist.": "远程分支不存在。",
+      "Unable to switch branches as there are working directory changes which would be overwritten. Please commit or stash your changes.": "无法切换分支，因为这会覆盖工作目录中的更改。请先提交或暂存更改。",
+      "There are unresolved conflicts in the working directory.": "工作目录中有尚未解决的冲突。",
+      "A tag with that name already exists": "已存在同名标签"
+    }
+  },
+  "lib/git/diff.ts": {
+    "git-message": {
+      "No commits to diff...": "没有可比较的提交…",
+      "Diff is too large to render": "差异过大，无法显示"
+    }
+  },
+  "lib/git/rev-parse.ts": {
+    "git-message": {
+      "Unable to determine the repository directory for the ownership exception.": "无法确定要添加所有权例外的仓库目录。"
+    }
+  },
+  "lib/git/worktree.ts": {
+    "git-message": {
+      "Could not determine the main worktree of the repository": "无法确定仓库的主工作树"
+    }
+  },
+  "lib/git/clone.ts": {
+    "git-message": {
+      "Cloning into {0}": "正在克隆到 {0}"
+    }
+  },
+  "lib/git/fetch.ts": {
+    "git-message": {
+      "Fetching {0}": "正在获取 {0}"
+    }
+  },
+  "lib/git/pull.ts": {
+    "git-message": {
+      "Pulling {0}": "正在从 {0} 拉取"
+    }
+  },
+  "lib/git/push.ts": {
+    "git-message": {
+      "Pushing to {0}": "正在推送到 {0}"
+    }
+  },
+  "lib/git/remote.ts": {
+    "git-message": {
+      "Remote URL configuration is missing a value": "远程仓库 URL 配置缺少值"
+    }
+  },
+  "lib/git/gitignore.ts": {
+    "git-message": {
+      "Cannot use a symbolic link as the root .gitignore file": "仓库根目录下的 .gitignore 不能是符号链接"
+    }
+  },
+  "lib/git/rebase.ts": {
+    "git-message": {
+      "Unable to rebase these branches because one or both of the refs do not exist in the repository": "一个或两个引用在仓库中不存在，无法对这些分支进行变基。",
+      "Unable to interactively rebase if no commits": "没有提交，无法进行交互式变基"
+    }
+  },
+  "lib/git/submodule.ts": {
+    "git-message": {
+      "Updating submodules": "正在更新子模块",
+      "Updating submodules: {0}": "正在更新子模块：{0}",
+      "Submodules updated": "子模块已更新"
+    }
+  },
+  "ui/lib/enterprise-validate-url.ts": {
+    "dialog-error": {
+      "Unknown address": "未知地址",
+      "Invalid URL": "无效的网址",
+      "Invalid protocol": "无效的协议"
+    }
+  },
+  "ui/lib/branch-name-rule-validation.tsx": {
+    "dialog-error": {
+      "Branch name '{0}' is restricted by repo rules.": "仓库规则限制使用分支名“{0}”。",
+      "Branch name '{0}' is restricted by repo rules, but you can bypass them. Proceed with caution!": "仓库规则限制使用分支名“{0}”，但你可以跳过这些规则。请谨慎操作！"
+    }
+  }
+}

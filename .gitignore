@@ -1,0 +1,18 @@
+# 本机安装包、解包副本、英文备份及生成文件
+/local/
+/backups/
+/samples/
+/reports/
+/dist/
+/node_modules/
+*.exe
+*.nupkg
+*.zip
+*.log
+*.tmp
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
