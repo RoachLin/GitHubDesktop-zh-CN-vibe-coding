@@ -1,3 +1,5 @@
+# ！！！下面的都不用看，纯AI生成的，直接去 [Releases](https://github.com/RoachLin/GitHubDesktop-zh-CN-vibe-coding/releases)，找到对应版本，根据文字说明汉化即可！！！
+
 # GitHubDesktop-zh-CN-vibe-coding
 
 为 **GitHub Desktop 4.0.0（Windows x64）** 提供简体中文界面。保留官方客户端，离线替换本机界面文案，支持备份和还原英文。社区维护，与 GitHub 官方无隶属关系。
