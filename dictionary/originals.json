@@ -12,5 +12,19 @@
       "js": "81c3620dea23234fab93872c8db6556042186d844bca0678a7557b8ebf4ce58a",
       "map": "a873b8affbb7d28298cc61c19b25fe40ca0b53e14779e96ef80598add43289d4"
     }
+  },
+  "4.0.1": {
+    "main.js": {
+      "js": "ed7b5643a4c802c666e4cadbed4751ef7d57b846b6da2df70d35cbd52c4aa15d",
+      "map": "b32cdf2220c41e6851502faebf7a5ec0885cf3fced78a71e009b6f153f617c42"
+    },
+    "renderer.js": {
+      "js": "df3eb963fd15715825a73f28309f16f559885dba9c1400c80b7baffaa4884bff",
+      "map": "196acf33f0bedb3810c0a47460fdb4d0b9688ebe845443cb0fb9badc105c0e9b"
+    },
+    "crash.js": {
+      "js": "ce6b4b3b26dcd6d77ee2d0695e4900778a61dfdd9a27d0f041ec5d706e85b09f",
+      "map": "13848032dcfb40ebd1fbbe5d70449dc833f710b84a22749ff187eb5239b7f3b3"
+    }
   }
 }

@@ -4,11 +4,12 @@ const assert = require('node:assert/strict')
 const path = require('node:path')
 const { json, read, dict, sha, editsFor, rewrite } = require('../src/lib.cjs')
 const { translate,rules } = require('../src/translate.cjs')
-const dir = process.argv[2] || path.join(__dirname,'../local/GitHubDesktopSetup-x64.exe')
-const files = /\.(exe|nupkg)$/i.test(dir) ? require('../src/installer.cjs').resources(dir) : null
+const { resources, defaultInstaller } = require('../src/installer.cjs')
+const dir = process.argv[2] || defaultInstaller
+const files = /\.(exe|nupkg)$/i.test(dir) ? resources(dir) : null
 const resource = name => files ? files.get(name).toString('utf8') : read(path.join(dir,name))
 const version = JSON.parse(resource('package.json')).version
-assert.equal(version,'4.0.0')
+assert(['4.0.0','4.0.1'].includes(version))
 const hashes = json(dict('originals'))[version]
 const used = new Set()
 for (const file of ['main.js','renderer.js','crash.js']) {
@@ -22,6 +23,34 @@ for (const file of ['main.js','renderer.js','crash.js']) {
   assert(hits>0)
   if (file==='main.js') assert(output.includes('文件(&F)'))
   if (file==='renderer.js') {
+    // Status identifiers must still reach the original theme selectors.
+    const labels = {New:'新增',Modified:'已修改',Deleted:'已删除',Renamed:'已重命名',
+      Conflicted:'存在冲突',Resolved:'已解决',Copied:'已复制'}
+    const selectors = /className:"status status-"\+[\w$]+\.toLowerCase\(\)/g
+    assert.equal(source.match(selectors).length,3)
+    assert.deepEqual(output.match(selectors),source.match(selectors))
+    const statusBody = /case \w+\.\w+\.New:case \w+\.\w+\.Untracked:return"New";[^}]*?return"Copied"/
+    const original = source.match(statusBody)?.[0]
+    assert(original && output.includes(original),'mapStatus 必须保留英文状态值')
+    const tables = [...output.matchAll(/\((\{"New":"[^{}]+?\})\)\[([^\]]+)\]/g)]
+    assert.equal(tables.length,5)
+    for (const [,table] of tables) assert.deepEqual(JSON.parse(table),labels)
+    assert.equal(tables.filter(m=>m[2].startsWith('(0,')).length,2)
+    for (const [match] of output.matchAll(selectors)) {
+      const id = match.split('+')[1].split('.')[0]
+      assert(['tooltip','title'].some(prop=>output.includes(prop+':('+JSON.stringify(labels)+')['+id+']')))
+    }
+    assert.match(output,/const \w+="No conflicts remaining"/)
+    assert(output.includes('==="No conflicts remaining"?"已无剩余冲突":'))
+    const enums = /\.([\w$]+)="\1"/g
+    assert.deepEqual(output.match(enums),source.match(enums))
+    assert.match(output,/key:(\w+),value:\1\},"其他"/)
+    assert.match(output,/const \w+="Other";class /)
+    assert.match(output,/const \w+="None",\w+=\{name:"None"/)
+    assert.equal(output.match(/==="None"\?"无":/g)?.length,2)
+    assert.match(output,/renderRuleFailureList\(\w+\.bypassed,"Bypassed"\)/)
+    assert(output.includes('{"Bypassed":"已跳过","Failed":"失败"}'))
+    console.log('CSS / 5 status displays / enum values / option values / rule ids OK')
     assert(output.includes('选取提交…'))
     for (const label of ['工作树','个文件','正在检出分支','已有锁文件','没有可提交的更改','为每个账户单独设置提交身份','管理仓库…','确认主机','正在刷新仓库','单点登录','适用法律']) {
       assert(output.includes(label),label)
@@ -35,11 +64,14 @@ for (const file of ['main.js','renderer.js','crash.js']) {
     assert.match(output,/选取 \$\{[^}]+\} 个提交…/)
     assert.match(output,/压缩合并 \$\{[^}]+\} 个提交…/)
     assert(!output.includes('汉化作者：'))
-    if (version === '4.0.0') {
-      assert(output.includes('为每个账户单独设置提交身份'))
-      assert(output.includes('Copilot 会将选中的'))
-      assert(output.includes('管理仓库…'))
-      assert(output.includes('无法确认主机'))
+    assert(output.includes('Copilot 会将选中的'))
+    assert(output.includes('无法确认主机'))
+    assert.match(output,/请在 \$\{[\w$]+\} \$\{1===[\w$]+\?"秒":"秒"\}后重试。/)
+    if (version === '4.0.1') {
+      for (const marker of ['open-in-browser','open-notification-settings','locations:','request an exemption']) {
+        const count = source.split('"'+marker+'"').length-1
+        assert(count>0 && output.split('"'+marker+'"').length===count+1,marker)
+      }
     }
     for (const regex of [/case"Cherry-pick"/g,/case"Merge"/g,/\x60(?:Create|Update|Delete) \$\{[^}]+\}\x60/g,
       /[,{](?:className|accelerator|role|id):"[^"]+"/g]) {
@@ -54,5 +86,5 @@ const row = {text:'Open {0}',template:true,ranges:[[1,6],[10,10]]}
 assert.throws(()=>editsFor(row,'打开'))
 assert.throws(()=>editsFor(row,'打开 {1}'))
 assert.equal(rewrite('\x60Open $'+'{a}\x60',editsFor(row,'打开 {0}')),'\x60打开 $'+'{a}\x60')
-assert.deepEqual([...rules.keys()].filter(key=>!used.has(key)),[], '词典存在 4.0.0 未使用的规则')
+assert.deepEqual([...rules.keys()].filter(key=>!used.has(key)),[], '词典存在 '+version+' 未使用的规则')
 console.log('匹配规则',used.size,'/',rules.size)

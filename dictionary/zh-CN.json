@@ -136,15 +136,6 @@
       "en-US": "zh-CN"
     }
   },
-  "ui/diff/diff-helpers.tsx": {
-    "copy": {
-      "Context": "上下文",
-      "Hunk": "差异块",
-      "Added": "已添加",
-      "Deleted": "已删除",
-      "Modified": "已修改"
-    }
-  },
   "ui/lib/context-menu.ts": {
     "copy": {
       "Recycle Bin": "回收站",
@@ -165,9 +156,9 @@
   },
   "ui/resizable/resizable.tsx": {
     "copy": {
-      "Increase": "增大",
-      "Decrease": "减小",
-      "{0} width {1}. Set to {2}%": "{0} 宽度 {1}。设置为 {2}%"
+      "{0} width {1}. Set to {2}%": "{0} 宽度 {1}。设置为 {2}%",
+      "increased": "已增大",
+      "decreased": "已减小"
     },
     "prop:aria-label": {
       "Resize handle": "调整大小控件"
@@ -333,8 +324,7 @@
   },
   "ui/repository-rules/repo-rules-failure-list.tsx": {
     "copy": {
-      ", but you can bypass {0}. Proceed with caution!": "，但你可以跳过 {0}。请谨慎操作！",
-      "Bypassed": "已跳过"
+      ", but you can bypass {0}. Proceed with caution!": "，但你可以跳过 {0}。请谨慎操作！"
     },
     "jsx": {
       "View all rulesets for this branch.": "查看此分支的所有规则集。",
@@ -346,6 +336,10 @@
       "it": "该规则",
       "them": "这些规则",
       "s": ""
+    },
+    "display": {
+      "Bypassed": "已跳过",
+      "Failed": "失败"
     }
   },
   "ui/changes/commit-message-avatar.tsx": {
@@ -459,7 +453,6 @@
   },
   "ui/lib/git-config-user-form.tsx": {
     "copy": {
-      "Other": "其他",
       "Email": "邮箱"
     },
     "prop:label": {
@@ -469,12 +462,13 @@
     "jsx": {
       "(GitHub.com)": "（GitHub.com）",
       "(GitHub Enterprise)": "（GitHub Enterprise）"
+    },
+    "display": {
+      "Other": "其他"
     }
   },
   "ui/repository-settings/git-config.tsx": {
     "copy": {
-      "Global": "全局",
-      "Local": "本地",
       "Use my global Git config": "使用全局 Git 配置",
       "Use a local Git config": "使用本地 Git 配置",
       "Unknown git config location: {0}": "未知的 Git 配置位置：{0}"
@@ -975,7 +969,8 @@
   "ui/changes/changed-file.tsx": {
     "copy": {
       "partially included": "部分已包含",
-      "not included": "未包含"
+      "not included": "未包含",
+      "included": "已包含"
     }
   },
   "ui/changes/continue-rebase.tsx": {
@@ -1802,7 +1797,6 @@
   },
   "ui/welcome/welcome.tsx": {
     "copy": {
-      "Start": "开始",
       "Unknown welcome step: {0}": "未知的欢迎页面步骤：{0}"
     }
   },
@@ -2496,7 +2490,6 @@
   },
   "ui/add-repository/create-repository.tsx": {
     "copy": {
-      "None": "无",
       "The directory {0} appears to be a Git repository. Would you like to add this repository instead?": "此目录 {0} 似乎是 Git 仓库。是否添加此仓库？",
       "The directory {0} appears to be a subfolder Git repository. Did you know about submodules?": "此目录 {0} 似乎是子目录中的 Git 仓库。你可以了解子模块的用法。",
       "This directory contains a README.md file already. Checking\r\n          this box will result in the existing file being overwritten.": "此目录已有 README.md 文件。勾选此项将覆盖现有文件。",
@@ -2525,6 +2518,9 @@
     },
     "prop:title": {
       "Create a new repository": "创建新仓库"
+    },
+    "display": {
+      "None": "无"
     }
   },
   "ui/clone-repository/clone-generic-repository.tsx": {
@@ -3236,7 +3232,6 @@
   },
   "ui/lib/conflicts/unmerged-file.tsx": {
     "copy": {
-      "No conflicts remaining": "已无剩余冲突",
       "Manual conflict": "手动解决冲突",
       "No editor configured in Options > Advanced": "尚未在“设置 > 高级”中配置编辑器",
       "target branch": "目标分支",
@@ -3251,6 +3246,9 @@
     },
     "prop:ariaLabel": {
       "File resolution options": "文件冲突解决选项"
+    },
+    "display": {
+      "No conflicts remaining": "已无剩余冲突"
     }
   },
   "ui/lib/conflicts/render-functions.tsx": {
@@ -4588,15 +4586,17 @@
       "Use the added file{0}": "使用新增的文件{0}",
       "Use the modified file{0}": "使用修改后的文件{0}",
       "Do not include this file": "不包含此文件",
+      " from {0}": "（来自 {0}）",
+      " on {0}": "（位于 {0}）"
+    },
+    "display": {
       "New": "新增",
       "Modified": "已修改",
       "Deleted": "已删除",
       "Renamed": "已重命名",
       "Conflicted": "存在冲突",
       "Resolved": "已解决",
-      "Copied": "已复制",
-      " from {0}": "（来自 {0}）",
-      " on {0}": "（位于 {0}）"
+      "Copied": "已复制"
     }
   },
   "lib/assisted-commit/selection.ts": {

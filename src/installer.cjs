@@ -5,9 +5,18 @@ const path = require('node:path')
 const { inflateRawSync } = require('node:zlib')
 const assert = require('node:assert/strict')
 const { sha, json, dict } = require('./lib.cjs')
-const version = '4.0.0'
-const expectedSetup = '83b52decb7be64eac69e8ed641b320c1f26ad5b4958923411c8744e1f3b7886a'
-const expectedPackage = '7b75cb617900cc0a825db979947736d58a5273f39bac5739c74b8fbfd94dc47d'
+const targetVersion = '4.0.1'
+const defaultInstaller = path.join(__dirname,'../local/GitHubDesktopSetup-x64-'+targetVersion+'.exe')
+const packages = {
+  "4.0.0": {
+    "setup": "83b52decb7be64eac69e8ed641b320c1f26ad5b4958923411c8744e1f3b7886a",
+    "pack": "7b75cb617900cc0a825db979947736d58a5273f39bac5739c74b8fbfd94dc47d"
+  },
+  "4.0.1": {
+    "setup": "49f7ea69467dfcdd8e7deb5ef18ad59eada567e70e33f2b63cdca88dc2f36f9f",
+    "pack": "358b7fd6fbb3733996b0bddf96e54b42e4bacc9d21d9de31dd8afa1851d660b3"
+  }
+}
 
 // Squirrel embeds a ZIP after a PE prefix. Central directory offsets are relative to the ZIP.
 function entry(bytes, name, limit) {
@@ -38,9 +47,11 @@ function entry(bytes, name, limit) {
 function resources(input) {
   const bytes = fs.readFileSync(input)
   const hash = sha(bytes)
-  assert(hash === expectedSetup || hash === expectedPackage, '仅支持已核验的官方 4.0.0 Windows x64 安装器或完整包')
-  const pack = hash === expectedSetup ? entry(bytes, 'GitHubDesktop-4.0.0-full.nupkg', 320000000) : bytes
-  assert(sha(pack) === expectedPackage,'内嵌完整包校验失败')
+  const version = Object.keys(packages).find(v=>[packages[v].setup,packages[v].pack].includes(hash))
+  assert(version, '仅支持已核验的官方 4.0.0 或 4.0.1 Windows x64 安装器或完整包')
+  const expected = packages[version]
+  const pack = hash === expected.setup ? entry(bytes, 'GitHubDesktop-'+version+'-full.nupkg', 320000000) : bytes
+  assert(sha(pack) === expected.pack,'内嵌完整包校验失败')
   const files = new Map()
   function add(name) {
     const data = entry(pack, 'lib/net45/resources/app/' + name, 64000000)
@@ -57,8 +68,9 @@ function resources(input) {
   return files
 }
 if (require.main === module) {
-  const files = resources(process.argv[2] || path.join(__dirname,'../local/GitHubDesktopSetup-x64.exe'))
+  const files = resources(process.argv[2] || defaultInstaller)
   if (process.argv[3] === '--copy') {
+    const version = JSON.parse(files.get('package.json')).version
     const dir = path.join(__dirname,'../samples',version)
     fs.mkdirSync(dir,{recursive:true})
     assert.equal(fs.realpathSync(dir),dir)
@@ -67,4 +79,4 @@ if (require.main === module) {
     console.log(dir)
   } else console.log('校验通过，已在内存中读取', files.size, '个资源文件。')
 }
-module.exports = { resources }
+module.exports = { resources, defaultInstaller, targetVersion }

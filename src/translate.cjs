@@ -1,9 +1,10 @@
 'use strict'
 const { json, dict, collect, markers, protectedText, editsFor, rewrite, sha, pretty } = require('./lib.cjs')
+const { displayEdits } = require('./display.cjs')
 const translations = json(dict('zh-CN'))
 const glossary = json(dict('glossary'))
 const terms = new Map(Object.entries(glossary).map(([a,b])=>[a.toLowerCase(),b]))
-const rulesHash = sha(pretty([translations,glossary,1]))
+const rulesHash = sha(pretty([translations,glossary,3]))
 const keyFor = (file, tag, text) => JSON.stringify([file,tag,text])
 const rules = new Map()
 for (const [file,groups] of Object.entries(translations)) {
@@ -19,7 +20,7 @@ for (const [file,groups] of Object.entries(translations)) {
     }
   }
 }
-// Report deliberately preserved 4.0.0 strings separately from new English UI.
+// Report deliberately preserved strings separately from new English UI.
 function keepReason({ file, text }) {
   if (file === 'lib/source-map-support.ts' && /^(null|undefined|function \{0\}|anonymous function)$/.test(text)) return '异常堆栈诊断值'
   if (/^lib\/progress\/(checkout|clone|fetch|pull|push)\.ts$/.test(file) &&
@@ -33,9 +34,12 @@ function keepReason({ file, text }) {
 function translate(source,map,used = new Set()) {
   const edits = [], pending = new Map()
   let hits = 0, glossaryHits = 0
-  for (const row of collect(source,map)) {
+  const display = map.file === 'renderer.js' ? displayEdits(source,translations) : null
+  for (const row of collect(source,map,display?.inspect)) {
     if (protectedText(row)) continue
     const {file,tag,text,line} = row
+    // Shared identifiers stay unchanged even when they look like English UI.
+    if (tag === 'copy' && rules.has(keyFor(file,'display',text))) continue
     const key = keyFor(file,tag,text)
     const ui = tag === 'jsx' || tag.startsWith('prop:')
     const direct = rules.get(key)
@@ -54,6 +58,11 @@ function translate(source,map,used = new Set()) {
     edits.push(...editsFor(row,value))
     hits++
     if (!direct) glossaryHits++
+  }
+  if (display) {
+    const extra = display.finish(used)
+    edits.push(...extra)
+    hits += extra.length
   }
   const output = rewrite(source,edits)
   const untranslated = [], preserved = []

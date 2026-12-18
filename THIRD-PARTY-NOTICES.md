@@ -2,8 +2,8 @@
 
 本项目由社区独立维护，与 GitHub 官方无隶属关系。GitHub 和 GitHub Desktop 名称仅用于标明适用产品。
 
-- 界面英文原文来自 [GitHub Desktop 4.0.0](https://github.com/desktop/desktop/tree/release-4.0.0)，遵循 [MIT 许可证](https://github.com/desktop/desktop/blob/release-4.0.0/LICENSE)。
-- 初始词典的部分中文译文提取自带有 Johnserf-Seed 署名的 3.7.2 汉化文件，之后针对 4.0.0 补译、审核并调整术语。感谢 [Johnserf-Seed/GitHub-Desktop-Chinese-Language-Pack](https://github.com/Johnserf-Seed/GitHub-Desktop-Chinese-Language-Pack)，该项目采用 [MIT 许可证](https://github.com/Johnserf-Seed/GitHub-Desktop-Chinese-Language-Pack/blob/main/LICENSE)。
+- 界面英文原文来自 [GitHub Desktop 4.0.1](https://github.com/desktop/desktop/tree/release-4.0.1)，遵循 [MIT 许可证](https://github.com/desktop/desktop/blob/release-4.0.1/LICENSE)。
+- 初始词典的部分中文译文提取自带有 Johnserf-Seed 署名的 3.7.2 汉化文件，之后针对 4.0.0、4.0.1 补译、审核并调整术语。感谢 [Johnserf-Seed/GitHub-Desktop-Chinese-Language-Pack](https://github.com/Johnserf-Seed/GitHub-Desktop-Chinese-Language-Pack)，该项目采用 [MIT 许可证](https://github.com/Johnserf-Seed/GitHub-Desktop-Chinese-Language-Pack/blob/main/LICENSE)。
 - 构建时使用 [Acorn](https://github.com/acornjs/acorn)（MIT）解析 JavaScript。用户版压缩包不含 Acorn、Node.js 或 GitHub Desktop 安装文件。
 
 ## GitHub Desktop 与上述汉化项目的 MIT 声明

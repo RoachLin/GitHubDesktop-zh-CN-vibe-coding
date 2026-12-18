@@ -37,7 +37,7 @@ const displayFragments = {
   'main-process/menu/build-default-menu.ts': { 350: ['shell'], 368: ['external editor'] },
   'ui/preferences/git.tsx': { 475: ['Done editing','Edit'] },
   'ui/lib/git-email-not-found-warning.tsx': { 50: ['does not match','matches'] },
-  'lib/copilot-error.ts': { 191: ['second','seconds'] },
+  'lib/copilot-error.ts': { 191: ['second','seconds'], 195: ['second','seconds'] },
   'ui/changes/commit-message.tsx': { 1946: ['Commit'], 1985: ['file','files'] },
   'ui/changes/no-changes.tsx': { 573: ['commit','commits'], 630: [' and '], 631: ['the remote'], 640: [' and '] },
   'ui/push-needs-pull/push-needs-pull-warning.tsx': { 53: ['Fetch'] },
@@ -112,6 +112,9 @@ function classify(node, parents, file) {
         current.alternate.value === 'files' && [current.consequent,current.alternate].includes(node)) {
       return 'file-count'
     }
+    // Compiled TypeScript string enums, e.g. e.Modified="Modified".
+    if (p.type === 'AssignmentExpression' && p.left.type === 'MemberExpression' &&
+        p.right === node && p.left.property.name === node.value) return ''
     if ((p.type === 'SwitchCase' && current === p.test) ||
         (p.type === 'ConditionalExpression' && current === p.test) ||
         (p.type === 'BinaryExpression' && p.operator !== '+') ||
@@ -123,10 +126,11 @@ function classify(node, parents, file) {
 }
 
 // Source-map columns and Acorn offsets are UTF-16 units. Only keep ranges of string contents.
-function collect(source, mapData) {
+function collect(source, mapData, inspect) {
   const map = new SourceMap(mapData)
   const rows = [], stack = []
   function visit(n) {
+    if (inspect) inspect(n, map)
     const template = n.type === 'TemplateLiteral'
     if (template || (n.type === 'Literal' && typeof n.value === 'string')) {
       const pieces = template ? n.quasis.map(q => q.value.cooked) : [n.value]

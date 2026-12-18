@@ -2,13 +2,15 @@
 
 # GitHubDesktop-zh-CN-vibe-coding
 
-为 **GitHub Desktop 4.0.0（Windows x64）** 提供简体中文界面。保留官方客户端，离线替换本机界面文案，支持备份和还原英文。社区维护，与 GitHub 官方无隶属关系。
+为 **GitHub Desktop 4.0.1（Windows x64）** 提供简体中文界面。保留官方客户端，离线替换本机界面文案，支持备份和还原英文。社区维护，与 GitHub 官方无隶属关系。
 
 ## 下载与使用
 
-1. 在本仓库的 **Releases** 中下载名称包含 `4.0.0-win-x64` 的 ZIP。GitHub 自动生成的 `Source code` 是开发源码。
-2. 确认已安装官方 [GitHub Desktop 4.0.0](https://github.com/desktop/desktop/releases/tag/release-4.0.0)，完全退出程序。
+1. 在本仓库的 **Releases** 中下载名称包含 `4.0.1-win-x64` 的 ZIP。GitHub 自动生成的 `Source code` 是开发源码。
+2. 确认已安装官方 [GitHub Desktop 4.0.1](https://github.com/desktop/desktop/releases/tag/release-4.0.1)，完全退出程序。
 3. 将 ZIP **全部解压**，保留 `data` 目录。双击 **一键汉化.cmd**，看到成功提示后重新打开 GitHub Desktop。
+
+本版适配 GitHub Desktop 4.0.1，保留原版文件状态图标颜色，修正 Copilot 重试提示中的时间单位。客户端升级后请重新运行对应版本的 **一键汉化.cmd**。
 
 用户版仅使用系统自带的 CMD 和 Windows PowerShell 5.1，无需安装 Node.js、VS Code、Git 或其他依赖。默认安装路径通常无需管理员权限。只运行来源可信、校验值相符的包。CMD 为本次 PowerShell 进程指定 `-ExecutionPolicy Bypass`，不更改系统或用户的长期执行策略。受管理设备可能限制脚本运行。
 
@@ -20,9 +22,9 @@
 
 ## 适用范围和备份
 
-工具在 `%LOCALAPPDATA%\GitHubDesktop` 中按版本号选择最新稳定版，仅接受本包对应的 4.0.0 资源。只替换 `resources\app` 中的 `main.js`、`renderer.js`、`crash.js`。不会读写用户仓库、启动客户端、联网下载或常驻后台。
+工具在 `%LOCALAPPDATA%\GitHubDesktop` 中按版本号选择最新稳定版，仅接受本包对应的 4.0.1 资源。只替换 `resources\app` 中的 `main.js`、`renderer.js`、`crash.js`。不会读写用户仓库、启动客户端、联网下载或常驻后台。
 
-用户版英文备份位于 `%LOCALAPPDATA%\GitHubDesktop-zh-CN-vibe-coding\backups\4.0.0`。更换解压目录不影响备份。如果文件与本包的中文版逐字节匹配，缺少备份时也能通过可逆词典重建原文并校验 SHA-256。
+用户版英文备份位于 `%LOCALAPPDATA%\GitHubDesktop-zh-CN-vibe-coding\backups\4.0.1`。更换解压目录不影响备份。如果文件与本包的中文版逐字节匹配，缺少备份时也能通过可逆词典重建原文并校验 SHA-256。
 
 - **客户端已经更新**：下载与新版本匹配的汉化包。旧版补丁会停止，不会尝试覆盖新版。
 - **使用过其他汉化**：请先使用原来的工具还原。遇到校验失败时保留备份和错误信息。
@@ -43,7 +45,7 @@
 
 源码根目录的 CMD 是 **开发版**，需要 Node.js 和 Acorn，备份仍保存在项目的 `backups/` 目录。下载 Release 的普通用户不需要配置开发环境。
 
-开发者使用 Windows、Node.js 22.12 或以上版本和 Acorn 8.16.0。将官方 x64 安装器放入 `local/GitHubDesktopSetup-x64.exe` 后，在项目根目录执行以下命令。
+开发者使用 Windows、Node.js 22.12 或以上版本和 Acorn 8.16.0。将官方 x64 安装器放入 `local/GitHubDesktopSetup-x64-4.0.1.exe` 后，在项目根目录执行以下命令。
 
 ```powershell
 npm install --ignore-scripts

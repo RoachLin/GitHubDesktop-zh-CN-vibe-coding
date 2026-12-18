@@ -4,7 +4,7 @@ const fs = require('node:fs')
 const path = require('node:path')
 const { execFileSync } = require('node:child_process')
 const { sha, json, read, dict } = require('../src/lib.cjs')
-const { resources } = require('../src/installer.cjs')
+const { resources, defaultInstaller } = require('../src/installer.cjs')
 const { translate, rules } = require('../src/translate.cjs')
 const root = path.resolve(__dirname, '..')
 const dist = path.join(root, 'dist')
@@ -18,8 +18,8 @@ const userFiles = [...Object.keys(commands), '使用说明.txt', 'LICENSE', 'THI
 const sourceFiles = ['README.md', 'LICENSE', 'THIRD-PARTY-NOTICES.md', '.gitignore', '.gitattributes',
   'package.json', 'docs/RELEASING.md', 'release/patch.ps1', 'release/使用说明.txt',
   ...Object.keys(commands), '扫描待翻译文本.cmd', '预演汉化.cmd', '生成汉化包.cmd',
-  'src/desktop.cjs', 'src/installer.cjs', 'src/lib.cjs', 'src/package-hashes.ps1', 'src/translate.cjs',
-  'dictionary/zh-CN.json', 'dictionary/glossary.json', 'dictionary/originals.json',
+  'src/desktop.cjs', 'src/display.cjs', 'src/installer.cjs', 'src/lib.cjs', 'src/package-hashes.ps1', 'src/translate.cjs',
+  'dictionary/zh-CN.json', 'dictionary/glossary.json', 'dictionary/originals.json', 'dictionary/previous.json',
   'scripts/build-release.cjs', 'scripts/check.cjs', 'scripts/extract.cjs', 'scripts/zip.ps1', 'tests/release.cjs']
 
 function zip(base, prefix, files, dest) {
@@ -54,6 +54,7 @@ function build(input) {
     }
   }
   assert.equal(used.size, rules.size)
+  if (version === '4.0.0') files['renderer.js'].previous = json(dict('previous'))
   const name = project + '-' + version + '-win-x64-v' + release
   fs.mkdirSync(dist, {recursive:true})
   const stage = fs.mkdtempSync(path.join(dist, 'stage-'))
@@ -68,12 +69,13 @@ function build(input) {
         'set "result=%errorlevel%"', 'pause', 'exit /b %result%', ''
       ].join('\r\n'))
     }
-    for (const file of ['LICENSE', 'THIRD-PARTY-NOTICES.md']) write(file,read(path.join(root,file)).replaceAll('\r\n','\n'))
+    for (const file of ['LICENSE', 'THIRD-PARTY-NOTICES.md']) write(file,windows(read(path.join(root,file))))
     for (const file of ['patch.ps1','使用说明.txt']) {
       const body = read(path.join(root, 'release', file)).replace(/^\uFEFF/, '')
-      write(file === 'patch.ps1' ? 'data/'+file : file, '\uFEFF' + windows(body))
+      if (file === 'patch.ps1') write('data/'+file, '\uFEFF' + windows(body))
+      else write(file, windows(body.replaceAll('{{version}}',version)))
     }
-    write('data/zh-CN.json', JSON.stringify({version, release, files})+'\n')
+    write('data/zh-CN.json', JSON.stringify({version, release, files})+'\r\n')
     const archive = path.join(stage, name+'.zip')
     zip(stage, name, userFiles, archive)
     fs.writeFileSync(archive+'.sha256', sha(fs.readFileSync(archive))+'  '+path.basename(archive)+'\n')
@@ -95,5 +97,5 @@ function build(input) {
     fs.rmSync(stage, {recursive:true, force:true})
   }
 }
-if (require.main === module) build(path.resolve(process.argv[2] || path.join(root,'local/GitHubDesktopSetup-x64.exe')))
+if (require.main === module) build(path.resolve(process.argv[2] || defaultInstaller))
 module.exports = { userFiles, sourceFiles }

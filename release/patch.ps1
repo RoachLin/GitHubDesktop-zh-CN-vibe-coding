@@ -124,18 +124,29 @@ try {
         }
         $current = Get-Digest $path
         $zh = $current -eq $rules.translated
-        if (!$zh -and $current -ne $rules.original) { throw "$name 校验失败，文件已被其他程序修改或不适用。" }
+        $previous = $name -eq 'renderer.js' -and $null -ne $rules.PSObject.Properties['previous'] -and
+            $current -eq $rules.previous.translated
+        if (!$zh -and !$previous -and $current -ne $rules.original) { throw "$name 校验失败，文件已被其他程序修改或不适用。" }
         if ($Mode -eq 'Patch' -and (Get-Digest "$path.map") -ne $rules.map) { throw "$name.map 校验失败。" }
         if ([IO.File]::Exists($saved) -and (Get-Digest $saved) -ne $rules.original) { throw "备份校验失败 $saved" }
-        $state = if ($zh) { '已汉化' } else { '英文原版' }
+        $state = if ($previous) { '旧版汉化，可直接升级' } elseif ($zh) { '已汉化' } else { '英文原版' }
         Write-Host "$name    $state"
         if ($Mode -eq 'Status') { continue }
 
         # A matching earlier installation may already be translated without a local backup.
         $english = if ([IO.File]::Exists($saved)) {
             [IO.File]::ReadAllText($saved, $utf8)
-        } elseif ($zh) {
-            Convert-Bundle ([IO.File]::ReadAllText($path, $utf8)) $rules $true
+        } elseif ($zh -or $previous) {
+            $reverse = $rules
+            if ($previous) {
+                # Both editions use offsets in the same verified English bundle.
+                $old = $rules.previous
+                $shared = foreach ($edit in $rules.edits) {
+                    if ($edit[0] -notin $old.newOnly) { ,$edit }
+                }
+                $reverse = @{ edits = ($shared + $old.edits) | Sort-Object { [int]$_[0] } }
+            }
+            Convert-Bundle ([IO.File]::ReadAllText($path, $utf8)) $reverse $true
         } else { [IO.File]::ReadAllText($path, $utf8) }
         if ((Get-TextDigest $english) -ne $rules.original) { throw "$name 英文原文校验失败。" }
         $output = $english
